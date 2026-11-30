@@ -44,6 +44,16 @@ describe("live search page", () => {
     for (const preset of ["vedolizumab", "diet", "fecal microbiota transplantation"]) expect(html).toContain(`>${preset}<`);
   });
 
+  it("offers a country for trials, starting with any", () => {
+    const select = /<select[^>]*id="live-country"[\s\S]*?<\/select>/.exec(html)![0];
+    expect(select).toMatch(/<option value="" selected="">Any country<\/option>/);
+    expect(select).toContain(">India</option>");
+    expect(select).not.toContain("name=");
+    expect(html).toContain("a site there may not be taking new people");
+    expect(text(render(<Sends tab="trials" />))).toContain("your term, any country you choose and your IP address");
+    expect(text(render(<Sends tab="papers" />))).not.toContain("country");
+  });
+
   it("says who receives the term before it is sent", () => {
     expect(html).toContain("US National Library of Medicine");
     expect(html).toContain("IP address");
@@ -57,6 +67,14 @@ describe("live search page", () => {
     expect(input).not.toContain("name=");
     expect(input).toContain('autoComplete="off"');
   });
+});
+
+describe("link to the same search on ClinicalTrials.gov", () => {
+  const params = (over: Partial<Query>) => new URL(sourceLinks(query(over))[0]!.href).searchParams;
+
+  it("keeps the chosen country", () => expect(params({ country: "Canada" }).get("country")).toBe("Canada"));
+
+  it("has no country when none is chosen", () => expect(params({ country: "" }).has("country")).toBe(false));
 });
 
 describe("data navigation", () => {
@@ -85,6 +103,7 @@ describe("data navigation", () => {
     for (const words of ["Live search", "IP address", "US National Library of Medicine", "Hugging Face", "2026-11-26"])
       expect(html).toContain(words);
     expect(html).not.toContain("no forms that send data");
+    expect(html).toContain("including any country");
     // The links offered after an empty or failed search carry the term.
     expect(html).toContain("in the address, which stays in your browser history");
     for (const label of ["Run this search on", "on Hugging Face"]) expect(html).toContain(label);

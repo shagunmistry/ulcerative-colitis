@@ -88,8 +88,9 @@ full records, with citations, are in
 ### How live search handles data
 
 Live search runs in the visitor's browser. Nothing is sent until they press Search, a
-common search or Show more. The term then goes with their request, including their IP
-address, to the US National Library of Medicine or to Hugging Face. Our code does not
+common search or Show more. The term, with any country chosen for trials, then goes with
+their request, including their IP address, to the US National Library of Medicine or to
+Hugging Face. Our code does not
 save it or send it to our servers or analytics. Trial and paper searches are limited to
 ulcerative colitis. Results are not reviewed by us.
 

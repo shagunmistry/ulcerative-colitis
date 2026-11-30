@@ -4,7 +4,7 @@
 import { cleanTerm, latestOnly, type Batch, type Fetch, type Result } from "./core";
 import { searchHub } from "./hub";
 import { paperQuery, searchPapers, type PaperKind } from "./papers";
-import { searchTrials, trialQuery, trialsDataDate, type TrialStatus } from "./trials";
+import { searchTrials, trialCountry, trialQuery, trialsDataDate, type TrialStatus } from "./trials";
 
 export type Tab = "trials" | "papers" | "hub";
 
@@ -20,6 +20,8 @@ export interface Query {
   term: string;
   status: TrialStatus;
   kind: PaperKind;
+  /** Trials only. Empty or left out for any country. */
+  country?: string;
 }
 
 export interface State {
@@ -71,8 +73,8 @@ export function reduce(state: State, action: Action): State {
   }
 }
 
-function fetchPage({ tab, term, status, kind }: Query, next: string | undefined, signal: AbortSignal, f?: Fetch) {
-  if (tab === "trials") return searchTrials({ term, status, next }, signal, f);
+function fetchPage({ tab, term, status, kind, country }: Query, next: string | undefined, signal: AbortSignal, f?: Fetch) {
+  if (tab === "trials") return searchTrials({ term, status, country, next }, signal, f);
   if (tab === "papers") return searchPapers({ term, kind, next }, signal, f);
   return searchHub({ term, next }, signal, f);
 }
@@ -135,13 +137,15 @@ export function searcher(
 const TRIAL_STATUS_CODES = { RECRUITING: "rec", NOT_YET_RECRUITING: "not", COMPLETED: "com" };
 
 /** The same search on the service's own site. */
-export function sourceLinks({ tab, term, status, kind }: Query): { href: string; label: string }[] {
+export function sourceLinks({ tab, term, status, kind, country }: Query): { href: string; label: string }[] {
   if (tab === "trials") {
     const words = trialQuery(term);
+    const place = trialCountry(country);
     const params = new URLSearchParams({
       cond: "ulcerative colitis",
       ...(words && { term: words }),
       ...(status !== "ALL" && { aggFilters: `status:${TRIAL_STATUS_CODES[status]}` }),
+      ...(place && { country: place }),
     });
     return [{ href: `https://clinicaltrials.gov/search?${params}`, label: "Run this search on ClinicalTrials.gov" }];
   }

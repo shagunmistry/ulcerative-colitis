@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanTerm, getJson, latestOnly, type Fetch } from "../live/core";
 import { searchPapers } from "../live/papers";
-import { searchTrials, trialsDataDate } from "../live/trials";
+import { COUNTRIES, searchTrials, trialsDataDate } from "../live/trials";
 import esearch from "./fixtures/esearch.json";
 import esummary from "./fixtures/esummary.json";
 import trials from "./fixtures/trials.json";
@@ -250,6 +250,29 @@ describe("searchTrials", () => {
     await expect(trialsDataDate(signal(), f)).resolves.toBe("2026-11-25");
     expect(urls[0].href).toBe("https://clinicaltrials.gov/api/v2/version");
     await expect(trialsDataDate(signal(), fake({}).f)).resolves.toBeUndefined();
+  });
+});
+
+describe("searching trials by country", () => {
+  const asked = async (country?: string) => {
+    const { f, urls } = fake(trials);
+    await searchTrials({ term: "", status: "RECRUITING", country }, signal(), f);
+    return urls[0]!.searchParams.get("filter.advanced");
+  };
+
+  // An exact match: a plain location search for Georgia also finds the US state.
+  it("asks for trials that list a site in exactly that country", async () => {
+    await expect(asked("Georgia")).resolves.toBe('AREA[LocationCountry]"Georgia"');
+    await expect(asked("Turkey (Türkiye)")).resolves.toBe('AREA[LocationCountry]"Turkey (Türkiye)"');
+  });
+
+  it.each([undefined, "", "Atlantis", 'India" OR AREA[x]"y'])("adds no country filter for %j", async (country) =>
+    await expect(asked(country)).resolves.toBeNull());
+
+  it("offers the countries once each, in alphabetical order", () => {
+    expect(COUNTRIES.length).toBeGreaterThan(70);
+    for (const country of ["United States", "United Kingdom", "India", "Canada"]) expect(COUNTRIES).toContain(country);
+    expect(COUNTRIES).toEqual([...new Set(COUNTRIES)].sort((a, b) => a.localeCompare(b, "en")));
   });
 });
 

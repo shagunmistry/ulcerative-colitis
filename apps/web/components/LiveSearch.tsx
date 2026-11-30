@@ -5,7 +5,7 @@ import { useEffect, useReducer, useRef, useState } from "react";
 import { HUB_PRESETS } from "../live/hub";
 import type { PaperKind } from "../live/papers";
 import { EMPTY, SERVICES, reduce, searcher, sourceLinks, type Query, type State, type Tab } from "../live/state";
-import type { TrialStatus } from "../live/trials";
+import { COUNTRIES, type TrialStatus } from "../live/trials";
 import { External } from "./External";
 
 const TABS: [Tab, string][] = [
@@ -38,7 +38,8 @@ const note = "max-w-prose text-sm text-[var(--ink-soft)]";
 export function Sends({ tab }: { tab: Tab }) {
   return (
     <p id="sends" className={note}>
-      Searching sends your term and your IP address from your browser to{" "}
+      Searching sends {tab === "trials" ? "your term, any country you choose and your IP address" : "your term and your IP address"}{" "}
+      from your browser to{" "}
       {tab === "hub" ? (
         "Hugging Face"
       ) : (
@@ -106,6 +107,34 @@ function Choices<T extends string>({
         ))}
       </div>
     </fieldset>
+  );
+}
+
+function CountryChoice({ value, onChange }: { value: string; onChange: (value: string) => void }) {
+  return (
+    <div>
+      <label htmlFor="live-country" className="slug mb-2 block">
+        Country
+      </label>
+      <select
+        id="live-country"
+        aria-describedby="country-note"
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="max-w-full border border-[var(--rule)] bg-[var(--paper-deep)] px-4 py-3"
+      >
+        <option value="">Any country</option>
+        {COUNTRIES.map((country) => (
+          <option key={country} value={country}>
+            {country}
+          </option>
+        ))}
+      </select>
+      <p id="country-note" className={`mt-2 ${note}`}>
+        Shows trials that list a study site in that country. A trial can be recruiting while a site there may not be
+        taking new people.
+      </p>
+    </div>
   );
 }
 
@@ -214,6 +243,7 @@ export function LiveSearch() {
   const [term, setTerm] = useState("");
   const [status, setStatus] = useState<TrialStatus>("RECRUITING");
   const [kind, setKind] = useState<PaperKind>("all");
+  const [country, setCountry] = useState("");
   const [state, dispatch] = useReducer(reduce, EMPTY);
   const [live] = useState(() => searcher(dispatch));
   useEffect(() => () => live.clear(), [live]);
@@ -230,7 +260,7 @@ export function LiveSearch() {
 
   const search = (value: string) => {
     added.current = undefined;
-    const query: Query = { tab, term: value, status, kind };
+    const query: Query = { tab, term: value, status, kind, country };
     void live.search(query);
   };
 
@@ -250,6 +280,7 @@ export function LiveSearch() {
       {tab === "trials" && (
         <Choices legend="Status" options={STATUSES} value={status} onChange={change(setStatus)} />
       )}
+      {tab === "trials" && <CountryChoice value={country} onChange={change(setCountry)} />}
       {tab === "papers" && <Choices legend="Kind of paper" options={KINDS} value={kind} onChange={change(setKind)} />}
       <Sends tab={tab} />
       {/* `dialog` and the unnamed field keep the term out of the address, even before this script runs. */}

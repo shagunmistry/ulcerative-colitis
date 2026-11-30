@@ -4,6 +4,25 @@ const API = "https://clinicaltrials.gov/api/v2";
 
 export type TrialStatus = "RECRUITING" | "NOT_YET_RECRUITING" | "COMPLETED" | "ALL";
 
+/**
+ * Countries that listed an ulcerative colitis study site, spelled as ClinicalTrials.gov spells
+ * them. Copied from the registry on 2026-11-30.
+ */
+export const COUNTRIES = [
+  "Albania", "Algeria", "Argentina", "Australia", "Austria", "Belarus", "Belgium", "Bosnia and Herzegovina",
+  "Brazil", "Bulgaria", "Canada", "Chile", "China", "Colombia", "Croatia", "Czechia", "Denmark",
+  "Dominican Republic", "Egypt", "Estonia", "Finland", "France", "Georgia", "Germany", "Greece", "Guadeloupe",
+  "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Ireland", "Israel", "Italy", "Japan", "Jordan",
+  "Kazakhstan", "Kuwait", "Latvia", "Lebanon", "Libya", "Lithuania", "Malaysia", "Martinique", "Mexico", "Moldova",
+  "Netherlands", "New Zealand", "North Macedonia", "Norway", "Pakistan", "Peru", "Philippines", "Poland",
+  "Portugal", "Puerto Rico", "Qatar", "Romania", "Russia", "Saudi Arabia", "Serbia", "Singapore", "Slovakia",
+  "Slovenia", "South Africa", "South Korea", "Spain", "Sri Lanka", "Sweden", "Switzerland", "Taiwan", "Thailand",
+  "Turkey (Türkiye)", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Vietnam", "Zimbabwe",
+];
+
+/** Only a listed name is sent, so nothing else can reach the query. */
+export const trialCountry = (country?: string) => (country && COUNTRIES.includes(country) ? country : undefined);
+
 interface Study {
   protocolSection?: {
     identificationModule?: { nctId?: string; briefTitle?: string };
@@ -73,15 +92,18 @@ function toResult(study: Study | null): Result[] {
 
 /** `total` comes with the first page only; later pages leave it out. */
 export async function searchTrials(
-  q: { term: string; status: TrialStatus; next?: string },
+  q: { term: string; status: TrialStatus; country?: string; next?: string },
   signal: AbortSignal,
   f?: Fetch,
 ): Promise<Batch> {
   const term = trialQuery(q.term);
+  const country = trialCountry(q.country);
   const params = new URLSearchParams({
     "query.cond": "ulcerative colitis",
     ...(term && { "query.term": term }),
     ...(q.status !== "ALL" && { "filter.overallStatus": q.status }),
+    // Exact, where a location search for Georgia would also find the US state.
+    ...(country && { "filter.advanced": `AREA[LocationCountry]"${country}"` }),
     sort: "LastUpdatePostDate:desc",
     pageSize: "10",
     countTotal: "true",
