@@ -100,7 +100,7 @@ describe("data navigation", () => {
 
   it("is explained on the privacy page", () => {
     const html = text(render(<Privacy />));
-    for (const words of ["Live search", "IP address", "US National Library of Medicine", "Hugging Face", "2026-11-26"])
+    for (const words of ["Live search", "IP address", "US National Library of Medicine", "Hugging Face", "2026-11-30"])
       expect(html).toContain(words);
     expect(html).not.toContain("no forms that send data");
     expect(html).toContain("including any country");

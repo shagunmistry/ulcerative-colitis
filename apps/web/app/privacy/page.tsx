@@ -110,7 +110,7 @@ export default function Privacy() {
           Open an issue on GitHub, for example with the report link under a topic. Issues are public, so do not include personal or health details.{" "}
           <External href={`${REPO_URL}/issues`}>GitHub issues</External>
         </p>
-        <p className="timecode text-sm text-[var(--ink-soft)]">Updated 2026-11-26</p>
+        <p className="timecode text-sm text-[var(--ink-soft)]">Updated 2026-11-30</p>
       </div>
     </Page>
   );
