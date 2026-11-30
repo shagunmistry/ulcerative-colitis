@@ -2,6 +2,14 @@
 
 What changed on the [live site](https://ulcerative-colitis.vercel.app), newest first.
 
+## 2026-11-30
+
+### Added
+
+- [Compare medicines](/treatments/compare): vedolizumab and infliximab side by side, with trial results
+  by earlier treatment where reported, side effects and warnings from the US labels, Medicare payment
+  limits and the makers' cost help
+
 ## 2026-11-27
 
 ### Added

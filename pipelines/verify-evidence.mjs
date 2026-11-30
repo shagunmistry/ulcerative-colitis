@@ -2,6 +2,7 @@
 // every quoted figure appears in the abstract. Needs Node 24+ (runs the .ts files directly).
 import { SOURCES } from "../packages/evidence/src/sources.ts";
 import { CAUSES, COMPLEMENTARY, MEDICINE_FIGURES, TRIALS } from "../packages/evidence/src/content.ts";
+import { MEDICINE_PROFILES } from "../packages/evidence/src/medicines.ts";
 
 const API = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=";
 
@@ -50,6 +51,7 @@ const figures = [
   ...MEDICINE_FIGURES,
   ...[...CAUSES, ...COMPLEMENTARY].flatMap((c) => c.figures),
   ...TRIALS.flatMap((t) => t.quoted.map((text) => ({ sourceId: t.sourceId, text }))),
+  ...MEDICINE_PROFILES.flatMap((m) => m.results).flatMap((r) => r.quoted.map((text) => ({ sourceId: r.sourceId, text }))),
 ];
 for (const f of figures) {
   const source = papers.find((s) => s.id === f.sourceId);

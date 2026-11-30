@@ -1,5 +1,6 @@
 export * from "./sources";
 export * from "./content";
+export * from "./medicines";
 export * from "./links";
 export * from "./datasets";
 export * from "./topics";

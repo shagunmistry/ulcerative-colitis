@@ -2,6 +2,7 @@ import Link from "next/link";
 
 const TABS = [
   { href: "/treatments", label: "Medicines" },
+  { href: "/treatments/compare", label: "Compare" },
   { href: "/treatments/other", label: "Other approaches" },
 ];
 

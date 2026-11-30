@@ -22,6 +22,7 @@ const unreviewed = (): Review => ({ status: "unreviewed", reviewer_id: null, rev
 export const PAGES: ContentPage[] = [
   { path: "/understand", slug: "understand", title: "Understand ulcerative colitis", checkedOn: LAST_CHECKED, review: unreviewed() },
   { path: "/treatments", slug: "treatments", title: "Medicines", checkedOn: LAST_CHECKED, review: unreviewed() },
+  { path: "/treatments/compare", slug: "compare", title: "Compare medicines", checkedOn: "2026-11-30", review: unreviewed() },
   { path: "/treatments/other", slug: "other-approaches", title: "Supplements, microbes and diet", checkedOn: LAST_CHECKED, review: unreviewed() },
   { path: "/simulator", slug: "simulator", title: "Simulator", checkedOn: LAST_CHECKED, review: unreviewed() },
   { path: "/simulator/model", slug: "model-card", title: "Simulator model card", checkedOn: "2026-11-27", review: unreviewed() },

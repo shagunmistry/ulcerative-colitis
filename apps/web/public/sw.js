@@ -2,13 +2,14 @@
  * Offline support. Medical text must never go stale, so the network always comes
  * first and saved copies are only used when it cannot be reached.
  */
-const CACHE = "uc-v5";
+const CACHE = "uc-v6";
 
 const SHELL = [
   "/",
   "/understand",
   "/treatments",
   "/treatments/other",
+  "/treatments/compare",
   "/simulator",
   "/simulator/model",
   "/data",

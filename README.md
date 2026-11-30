@@ -19,6 +19,8 @@ review status in the open so that anyone can check, correct and build on them.
 
 - Plain-language topics, each with a caveat, the science and its sources
 - Trial results for medicines, each against its own placebo
+- A [comparison of vedolizumab and infliximab](https://ulcerative-colitis.vercel.app/treatments/compare)
+  covering earlier treatment, side effects and Medicare payment limits
 - A 3D teaching simulator with a [model card](https://ulcerative-colitis.vercel.app/simulator/model)
 - A library of open datasets, and live search of trials, papers and Hugging Face
 - [Clinical review status](https://ulcerative-colitis.vercel.app/reviewers) shown on every content page

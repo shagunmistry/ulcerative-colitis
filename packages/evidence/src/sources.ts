@@ -69,6 +69,14 @@ export const SOURCES: Source[] = [
   s("environment-2019", "31014995", 2019, "Gastroenterology", "Environmental Risk Factors for Inflammatory Bowel Diseases: An Umbrella Review of Meta-analyses"),
   s("upf-2024", "37632227", 2024, "Nutrition Reviews", "The association of ultra-processed food consumption with adult inflammatory bowel disease risk: a systematic review and dose-response meta-analysis"),
 
+  // Medicine comparison: labels, prices and cost help
+  web("label-entyvio", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e94621c-1a95-4af9-98d1-52b9e6f1949c", 2026, "US Food and Drug Administration label, DailyMed", "ENTYVIO (vedolizumab) prescribing information"),
+  web("label-remicade", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257", 2025, "US Food and Drug Administration label, DailyMed", "REMICADE (infliximab) prescribing information"),
+  web("cms-part-b", "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files", 2026, "Centers for Medicare and Medicaid Services", "Medicare Part B payment limit files, October 2026"),
+  web("help-entyvio", "https://www.entyvio.com/copay-support", undefined, "Takeda, the maker of Entyvio", "Entyvio cost and co-pay assistance"),
+  web("help-remicade", "https://www.remicade.com/cost-support.html", undefined, "Johnson & Johnson, the maker of Remicade", "Remicade cost support"),
+  s("gemini-history", "27639327", 2017, "Clinical Gastroenterology and Hepatology", "Efficacy of Vedolizumab Induction and Maintenance Therapy in Patients With Ulcerative Colitis, Regardless of Prior Exposure to Tumor Necrosis Factor Antagonists"),
+
   // Pivotal trials
   s("act-infliximab", "16339095", 2005, "New England Journal of Medicine", "Infliximab for induction and maintenance therapy for ulcerative colitis"),
   s("ultra2-adalimumab", "22062358", 2012, "Gastroenterology", "Adalimumab induces and maintains clinical remission in patients with moderate-to-severe ulcerative colitis"),
