@@ -13,7 +13,7 @@ describe("redirects", () => {
       ["/learn/living-with-uc", "/understand"],
       ["/learn/treatments", "/treatments"],
       ["/terms", "/disclaimer"],
-      ["/resources/emergency", "/disclaimer"],
+      ["/resources/emergency", "/urgent"],
       ["/resources/:path*", "/"],
     ]);
   });

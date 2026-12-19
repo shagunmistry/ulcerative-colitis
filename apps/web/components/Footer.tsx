@@ -18,6 +18,15 @@ export function Footer() {
         </p>
         <ul className="flex flex-wrap gap-x-6 gap-y-2">
           <li>
+            <Link
+              href="/urgent"
+              aria-label="Get help now: when to get urgent care"
+              className="font-medium text-[var(--source)] underline underline-offset-4"
+            >
+              Get help now
+            </Link>
+          </li>
+          <li>
             <Link href="/journal" className={link}>
               My UC Journal
             </Link>

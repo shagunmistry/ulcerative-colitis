@@ -7,6 +7,7 @@ export const REDIRECTS = [
   ...to("/simulator/model", "/model", "/simulator/model-card"),
   ...to("/understand", "/learn", "/learn/about-uc", "/learn/living-with-uc"),
   ...to("/treatments", "/learn/treatments"),
-  ...to("/disclaimer", "/terms", "/resources/emergency"),
+  ...to("/disclaimer", "/terms"),
+  ...to("/urgent", "/resources/emergency"),
   ...to("/", "/resources/:path*"),
 ];
