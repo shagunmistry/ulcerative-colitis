@@ -11,6 +11,7 @@ const MENU = [
   { href: "/simulator", label: "Simulator" },
   { href: "/data", label: "Data" },
   { href: "/journal", label: "Journal" },
+  { href: "/tools/tracker", label: "Tools" },
   { href: "/about", label: "About" },
   { href: "/search", label: "Search" },
 ];
