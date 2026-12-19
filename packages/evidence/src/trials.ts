@@ -65,3 +65,6 @@ export function byPhaseIn(trials: Trial[]): Record<Trial["phase"], Trial[]> {
 export function snapshotDate(): string {
   return snapshot.fetchedOn;
 }
+
+/** Alias so consumers can import the snapshot type as `ClinicalTrial` directly. */
+export type { Trial as ClinicalTrial };

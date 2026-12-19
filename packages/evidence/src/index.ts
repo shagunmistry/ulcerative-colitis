@@ -25,3 +25,4 @@ export {
   snapshotDate,
 } from "./trials";
 export type { Trial as ClinicalTrial, Snapshot as TrialSnapshot } from "./trials";
+export * from "./trial-annotations";
