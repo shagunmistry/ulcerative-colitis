@@ -8,7 +8,8 @@ it, the people who care for them, clinicians and researchers. It explains the di
 plain language, shows the evidence behind treatments, and keeps its sources, code and
 review status in the open so that anyone can check, correct and build on them.
 Patient tools keep data on your own device; there is an eating guide, further reading,
-search, and a 3D simulator.
+search, a 3D simulator, and a research hub with a map of active clinical trials and a
+monthly what's-new digest.
 
 **Live site: <https://ulcerative-colitis.vercel.app>**
 
@@ -54,6 +55,10 @@ pnpm build
 pnpm verify:evidence  # checks cited titles and figures against PubMed (needs network)
 npm run check:citations  # broken citation links and missing checked dates; runs on pull requests
 pnpm verify:links     # checks that cited sources, further reading and dataset addresses respond (needs network)
+pnpm fetch:trials     # refreshes the active-trials snapshot from ClinicalTrials.gov
+pnpm fetch:whats-new  # pulls a shortlist of recent PubMed items for the digest
+pnpm verify:trials    # checks the trials snapshot against its schema
+pnpm verify:trials -- --live  # also confirms each NCT id is still active at CTG (needs network)
 ```
 
 `verify:links` does not check the fixed terms and privacy links written into the pages.
@@ -70,12 +75,18 @@ On Vercel, set the project's root directory to `apps/web`.
 | `apps/web/app/tools/tracker` | Daily check-in tracker (data stays in your browser) |
 | `apps/web/app/tools/appointment` | Printable appointment sheet |
 | `apps/web/app/urgent` | When to get urgent care |
+| `apps/web/app/research` | Research hub |
+| `apps/web/app/research/trials` | Snapshot of active CTG trials with a mechanism map |
+| `apps/web/app/research/whats-new` | Monthly digest of recent PubMed items |
 | `packages/sim` | The disease model |
 | `packages/viz3d` | Colon anatomy logic and the 3D scene |
 | `packages/evidence` | Sources, topics, trial figures, datasets, review records, further reading and search |
+| `packages/evidence/data` | Committed snapshot data, refreshed by `pnpm fetch:trials` (and `pnpm fetch:whats-new`) |
 | `pipelines` | Scripts that check or fetch data |
 | `spec` | Open formats, starting with consent terms |
 | `docs` | Design notes and the clinical review checklist |
+
+Planned, not yet built: a model lab. See `docs/superpowers`.
 
 ## Data sources
 

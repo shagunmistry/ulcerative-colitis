@@ -129,6 +129,19 @@ A pull request being merged does not make a page clinically reviewed.
   with the method documented.
 - Never add features that read as a diagnosis or a personal prediction.
 
+## Research data
+
+- The trials snapshot works fetch → verify → commit: `pnpm fetch:trials` writes
+  `packages/evidence/data/trials.json` from ClinicalTrials.gov, `pnpm verify:trials`
+  checks it (add `-- --live` to confirm each NCT id is still active, which needs
+  network), then the refreshed data is committed.
+- Trial mechanism annotations live in
+  `packages/evidence/src/trial-annotations.ts`. They are editorial — written by hand,
+  not fetched — and guarded by tests, so update them with care.
+- Monthly digest curation: run `pnpm fetch:whats-new` to get a PubMed shortlist,
+  then hand-pick at most 10 items into `packages/evidence/src/whatsnew.ts`, each with
+  a takeaway in sentences of 22 words or fewer and sources that are real PMIDs.
+
 ## Licensing
 
 By contributing you agree that your code is licensed under Apache-2.0 and your
