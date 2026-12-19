@@ -7,6 +7,8 @@ A free, open, evidence-cited resource about ulcerative colitis, for people who l
 it, the people who care for them, clinicians and researchers. It explains the disease in
 plain language, shows the evidence behind treatments, and keeps its sources, code and
 review status in the open so that anyone can check, correct and build on them.
+Patient tools keep data on your own device; there is an eating guide, further reading,
+search, and a 3D simulator.
 
 **Live site: <https://ulcerative-colitis.vercel.app>**
 
@@ -63,6 +65,11 @@ On Vercel, set the project's root directory to `apps/web`.
 | Path | What it holds |
 |---|---|
 | `apps/web` | Next.js site; live search clients are in `apps/web/live` |
+| `apps/web/app/eating` | Eating guide: flares, remission, tested approaches, checked myths |
+| `apps/web/app/treatments/[id]` | Deep-dive page per drug class |
+| `apps/web/app/tools/tracker` | Daily check-in tracker (data stays in your browser) |
+| `apps/web/app/tools/appointment` | Printable appointment sheet |
+| `apps/web/app/urgent` | When to get urgent care |
 | `packages/sim` | The disease model |
 | `packages/viz3d` | Colon anatomy logic and the 3D scene |
 | `packages/evidence` | Sources, topics, trial figures, datasets, review records, further reading and search |

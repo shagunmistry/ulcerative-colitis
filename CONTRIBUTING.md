@@ -72,6 +72,14 @@ A pull request being merged does not make a page clinically reviewed.
 - [ ] The privacy page is updated if what is collected changed
 - [ ] No patient data, personal details, abstracts or figures from papers
 
+## Adding evidence
+
+- Sources live in `packages/evidence/src/sources.ts`: real PubMed ids only for papers
+  (`pnpm verify:evidence` fetches each and checks the title), or public health page
+  addresses for basic facts (`pnpm verify:links` checks they respond).
+- Content that makes claims lives in `packages/evidence` — topics, drugs, the eating
+  guide — with tests enforcing that every claim carries a known source and a caveat.
+
 ## Medical claims
 
 - Every claim cites a source in `packages/evidence/src/sources.ts`: a PubMed paper, or
@@ -108,6 +116,11 @@ A pull request being merged does not make a page clinically reviewed.
   say how in its `note`.
 - Set `checkedOn` to the day you read the pages, and run `pnpm verify:links`.
 - Link to data; never add dataset files or abstracts to this repository.
+
+## Patient tools
+
+- Tools under `apps/web/app/tools` stay client-side: any data they keep goes to
+  `localStorage` on the visitor's device only. Never send tool data to a server.
 
 ## The model
 
