@@ -1,0 +1,5244 @@
+{
+  "fetchedOn": "2026-12-19",
+  "trials": [
+    {
+      "nctId": "NCT00001184",
+      "title": "Immune Regulation in Ulcerative Colitis or Crohn s Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "startedOn": "1998-08",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT00606346",
+      "title": "A Multicenter, Prospective, Long-term, Observational Registry of Pediatric Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Janssen Biotech, Inc.",
+      "startedOn": "2007-05",
+      "completesOn": "2038-06",
+      "enrollment": 4970
+    },
+    {
+      "nctId": "NCT01140789",
+      "title": "GWA Study in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Chinese University of Hong Kong",
+      "startedOn": "2010-04",
+      "completesOn": "2037-04",
+      "enrollment": 3600
+    },
+    {
+      "nctId": "NCT01169194",
+      "title": "Multi-Center African-American Inflammatory Bowel Disease Study (MAAIS)",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Johns Hopkins University",
+      "startedOn": "2003-06",
+      "completesOn": "2027-08",
+      "enrollment": 2400
+    },
+    {
+      "nctId": "NCT01169207",
+      "title": "Johns Hopkins Crohn's Disease and Ulcerative Colitis Study",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Johns Hopkins University",
+      "startedOn": "1996-07",
+      "completesOn": "2027-12",
+      "enrollment": 2500
+    },
+    {
+      "nctId": "NCT01171872",
+      "title": "Gene Expression in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Johns Hopkins University",
+      "startedOn": "1999-11",
+      "completesOn": "2032-12",
+      "enrollment": 1100
+    },
+    {
+      "nctId": "NCT01277419",
+      "title": "German Spondyloarthritis Inception Cohort",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Charite University, Berlin, Germany",
+      "startedOn": "2000-07",
+      "completesOn": "2030-07",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT01731665",
+      "title": "Epidemiology of Inflammatory Bowel Disease in the Songpa-Kangdong District, Seoul, Korea.",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Asan Medical Center",
+      "startedOn": "2012-12",
+      "completesOn": "2029-06",
+      "enrollment": 2000
+    },
+    {
+      "nctId": "NCT01765439",
+      "title": "The Effect of VSL#3 Probiotic Preparation on the Bile Acid Metabolism in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Charles University, Czech Republic",
+      "startedOn": "2014-02",
+      "completesOn": "2027-12",
+      "enrollment": 79
+    },
+    {
+      "nctId": "NCT01882205",
+      "title": "Comparison Between Chromoendoscopy and Virtual Chromoendoscopy (NBI, I-scan, FICE) for Detection of Neoplasia in Long Standing Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Universitaire Ziekenhuizen KU Leuven",
+      "startedOn": "2008-05",
+      "completesOn": "2027-11",
+      "enrollment": 402
+    },
+    {
+      "nctId": "NCT02308917",
+      "title": "The Canadian Children Inflammatory Bowel Disease Network (CIDsCaNN)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "The Hospital for Sick Children",
+      "startedOn": "2013-09",
+      "completesOn": "2028-11",
+      "enrollment": 2400
+    },
+    {
+      "nctId": "NCT02421705",
+      "title": "Visceral Sensitivity in IBD (Irritable Bowel Disease) and IBS (Irritable Bowel Syndrome)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "KU Leuven",
+      "startedOn": "2010-03",
+      "completesOn": "2099-01",
+      "enrollment": 99999999
+    },
+    {
+      "nctId": "NCT02636517",
+      "title": "Fecal Microbiome Transplant",
+      "phase": "1",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Judith Kelsen",
+      "startedOn": "2015-12",
+      "completesOn": "2027-12",
+      "enrollment": 250
+    },
+    {
+      "nctId": "NCT02791854",
+      "title": "Improving the Quality of Care for Adults With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Dartmouth-Hitchcock Medical Center",
+      "startedOn": "2016-02",
+      "completesOn": "2030-12",
+      "enrollment": 10000
+    },
+    {
+      "nctId": "NCT02808780",
+      "title": "An Observational Prospective Long-term Exposure Registry of Adult Patients With Moderate-to-Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Janssen Biotech, Inc.",
+      "startedOn": "2016-12",
+      "completesOn": "2027-03",
+      "enrollment": 535
+    },
+    {
+      "nctId": "NCT03006068",
+      "title": "A Study to Evaluate the Long-Term Safety and Efficacy of Upadacitinib (ABT-494) in Participants With Ulcerative Colitis (UC)",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2017-01",
+      "completesOn": "2027-07",
+      "enrollment": 950
+    },
+    {
+      "nctId": "NCT03167437",
+      "title": "An Open-Label, Proof of Consent Study of Vorinostat for the Treatment of Mdoerate-to-Severe Crohn s Disease and Maintenance Therapy With Ustekinumab",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "startedOn": "2017-10",
+      "completesOn": "2035-06",
+      "enrollment": 35
+    },
+    {
+      "nctId": "NCT03221036",
+      "title": "Efficacy and Safety of Vedolizumab IV in Chinese Participants With Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2017-08",
+      "completesOn": "2028-01",
+      "enrollment": 392
+    },
+    {
+      "nctId": "NCT03251118",
+      "title": "A 5-year Longitudinal Observational Study of Patients Undergoing Therapy for Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Target PharmaSolutions, Inc.",
+      "startedOn": "2017-07",
+      "completesOn": "2027-03",
+      "enrollment": 15000
+    },
+    {
+      "nctId": "NCT03398135",
+      "title": "A Study to Assess the Efficacy and Safety of Risankizumab in Participants With Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2018-08",
+      "completesOn": "2029-02",
+      "enrollment": 1242
+    },
+    {
+      "nctId": "NCT03483246",
+      "title": "Impact of Fecal Microbiota Transplantation in Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2018-09",
+      "completesOn": "2027-03",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT03519945",
+      "title": "A Study to Evaluate the Long-Term Efficacy and Safety of Mirikizumab in Participants With Moderately to Severely Active Ulcerative Colitis (LUCENT 3)",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Eli Lilly and Company",
+      "startedOn": "2018-07",
+      "completesOn": "2027-12",
+      "enrollment": 1058
+    },
+    {
+      "nctId": "NCT03571373",
+      "title": "PIBD-SETQuality: the Inception Cohort and Safety Registry",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Erasmus Medical Center",
+      "startedOn": "2017-01",
+      "completesOn": "2030-12",
+      "enrollment": 1500
+    },
+    {
+      "nctId": "NCT03589183",
+      "title": "Gut Microbiome in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Kyunghee University Medical Center",
+      "startedOn": "2018-04",
+      "completesOn": "2028-03",
+      "enrollment": 1500
+    },
+    {
+      "nctId": "NCT03615690",
+      "title": "The Influence of a Fasting Mimicking Diet on Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Stanford University",
+      "startedOn": "2020-12",
+      "completesOn": "2028-12",
+      "enrollment": 75
+    },
+    {
+      "nctId": "NCT03756649",
+      "title": "Mayo Clinic IBD Biobank",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Mayo Clinic",
+      "startedOn": "2018-11",
+      "completesOn": "2065-12",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT03765450",
+      "title": "Pharmacokinetics of IFX and TNF Concentrations in Serum, Stool, and Colonic Mucosa in Acute Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Alimentiv Inc.",
+      "startedOn": "2018-12",
+      "completesOn": "2027-12",
+      "enrollment": 18
+    },
+    {
+      "nctId": "NCT03804931",
+      "title": "Fecal Microbiota Transplantation for Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Guangzhou First People's Hospital",
+      "startedOn": "2019-01",
+      "completesOn": "2030-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT03809728",
+      "title": "IDENTIFICATION OF PROGNOSTIC AND PREDICTIVE BIOMARKERS IN INFLAMMATORY BOWEL DISEASE",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Central Hospital, Nancy, France",
+      "startedOn": "2019-12",
+      "completesOn": "2034-12",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT03816345",
+      "title": "Testing an Immunotherapy Anti-cancer Drug, Nivolumab, for Advanced Cancers in Patients With Autoimmune Disorders, AIM-NIVO",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "National Cancer Institute (NCI)",
+      "startedOn": "2019-07",
+      "completesOn": "2028-03",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT03843385",
+      "title": "Transfer of FRozen Encapsulated Multidonor Stool Filtrate for Active Ulcerative COlitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Andreas Stallmach",
+      "startedOn": "2023-01",
+      "completesOn": "2027-04",
+      "enrollment": 84
+    },
+    {
+      "nctId": "NCT03869905",
+      "title": "Aquamin® as an Adjuvant Intervention for Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Muhammad N Aslam, MD",
+      "startedOn": "2019-08",
+      "completesOn": "2027-12",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT03907631",
+      "title": "Multi-centre Acute Severe Ulcerative Colitis Prospective Cohort Study (Elevate ASUC)",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Hull University Teaching Hospitals NHS Trust",
+      "startedOn": "2019-10",
+      "completesOn": "2026-08",
+      "enrollment": 189
+    },
+    {
+      "nctId": "NCT03950232",
+      "title": "An Extension Study for Treatment of Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Pfizer",
+      "startedOn": "2019-09",
+      "completesOn": "2029-06",
+      "enrollment": 896
+    },
+    {
+      "nctId": "NCT04013152",
+      "title": "Clinical Database of Colorectal Robotic Surgery",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Institut du Cancer de Montpellier - Val d'Aurelle",
+      "startedOn": "2018-06",
+      "completesOn": "2027-06",
+      "enrollment": 1800
+    },
+    {
+      "nctId": "NCT04014413",
+      "title": "Safety and Efficacy of Fecal Microbiota Transplantation",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Chinese University of Hong Kong",
+      "startedOn": "2019-07",
+      "completesOn": "2030-10",
+      "enrollment": 450
+    },
+    {
+      "nctId": "NCT04030676",
+      "title": "QuantiFERON-CMV Test in a Prediction for Colic Cytomegalovirus Reactivation During Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Centre Hospitalier Universitaire de Saint Etienne",
+      "startedOn": "2019-07",
+      "completesOn": "2026-04",
+      "enrollment": 196
+    },
+    {
+      "nctId": "NCT04033445",
+      "title": "A Study of Guselkumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "combined",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2019-09",
+      "completesOn": "2027-07",
+      "enrollment": 1064
+    },
+    {
+      "nctId": "NCT04121806",
+      "title": "Diet Intervention Treatment for Active Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Mount Sinai Hospital, Canada",
+      "startedOn": "2021-03",
+      "completesOn": "2026-09",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT04183608",
+      "title": "A Trial COmparing staNdard of Care Versus Treat to Target With telemonitoRing and Patient Education in Patients With Ulcerative cOlitis Initiating Adalimumab",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+      "startedOn": "2020-01",
+      "completesOn": "2028-05",
+      "enrollment": 238
+    },
+    {
+      "nctId": "NCT04191395",
+      "title": "Evolution and Treatments of Chronic Inflammatory Systemic Diseases",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Centre Hospitalier Universitaire de Besancon",
+      "startedOn": "2019-12",
+      "completesOn": "2029-12",
+      "enrollment": 3000
+    },
+    {
+      "nctId": "NCT04243525",
+      "title": "Inflammatory Bowel Disease (IBD) Research Registry",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Pittsburgh",
+      "startedOn": "2009-05",
+      "completesOn": "2030-05",
+      "enrollment": 5000
+    },
+    {
+      "nctId": "NCT04276740",
+      "title": "MARVEL: Mitochondrial Anti-oxidant Therapy to Resolve Inflammation in Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "University of Edinburgh",
+      "startedOn": "2022-05",
+      "completesOn": "2026-11",
+      "enrollment": 79
+    },
+    {
+      "nctId": "NCT04312113",
+      "title": "Angiographic Delivery of AD-MSC for Ulcerative Colitis",
+      "phase": "1",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Mayo Clinic",
+      "startedOn": "2020-11",
+      "completesOn": "2026-12",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT04314375",
+      "title": "Study to Evaluate the Safety, Efficacy, and Pharmacokinetics of Budesonide Extended-release Tablets in Pediatric Subjects Aged 5 to 17 Years With Active, Mild to Moderate Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Bausch Health Americas, Inc.",
+      "startedOn": "2023-09",
+      "completesOn": "2027-06",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT04331639",
+      "title": "High Dose Interval Vitamin D Supplementation in Patients With Inflammatory Bowel Disease Receiving Biologic Therapy",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Boston Children's Hospital",
+      "startedOn": "2020-11",
+      "completesOn": "2025-12",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT04372108",
+      "title": "A Study to Assess the Long-Term Safety of Ustekinumab Versus Other Biologics in Patients With Crohn's Disease and Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Janssen Scientific Affairs, LLC",
+      "startedOn": "2021-06",
+      "completesOn": "2030-08",
+      "enrollment": 1536
+    },
+    {
+      "nctId": "NCT04373473",
+      "title": "Evaluation the Safety and Efficacy of Lyophilized Fecal Microbiota Transplantation Administered Orally for Prevention of Relapse or Intestinal Inflammation in Adults With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "The University of Texas Health Science Center, Houston",
+      "startedOn": "2020-09",
+      "completesOn": "2027-12",
+      "enrollment": 58
+    },
+    {
+      "nctId": "NCT04401605",
+      "title": "Fermented Food-Supplemented Diet in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Stanford University",
+      "startedOn": "2020-09",
+      "completesOn": "2028-06",
+      "enrollment": 21
+    },
+    {
+      "nctId": "NCT04488198",
+      "title": "Acupuncture in Pediatrics and Adolescents With Chronic Inflammatory Bowel Diseases",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Medical University of Vienna",
+      "startedOn": "2019-03",
+      "completesOn": "2026-12",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT04520594",
+      "title": "OptiMized REsistaNt Starch in Inflammatory Bowel Disease: The MEND Trial",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Children's Hospital of Eastern Ontario",
+      "startedOn": "2021-03",
+      "completesOn": "2026-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT04522271",
+      "title": "Resistant Starch in Pediatric Inflammatory Bowel Disease (Crohn's Disease or Ulcerative Colitis)",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Children's Hospital of Eastern Ontario",
+      "startedOn": "2020-08",
+      "completesOn": "2026-12",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT04617184",
+      "title": "Registry and Biorepository for IBD in Central Texas",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Texas at Austin",
+      "startedOn": "2021-06",
+      "completesOn": "2030-12",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT04624230",
+      "title": "Evaluation of Oral Tofacitinib in Children Aged 2 to 17 Years Old Suffering From Moderate to Severe Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Pfizer",
+      "startedOn": "2021-08",
+      "completesOn": "2029-06",
+      "enrollment": 118
+    },
+    {
+      "nctId": "NCT04646187",
+      "title": "De-escalation of Anti-TNF Therapy in Inflammatory Bowel Disease",
+      "phase": "4",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "University Medical Center Groningen",
+      "startedOn": "2021-03",
+      "completesOn": "2026-03",
+      "enrollment": 148
+    },
+    {
+      "nctId": "NCT04721873",
+      "title": "Pharmacologic Weight Loss as Adjunct Therapy for Ulcerative Colitis in Obese Patients",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "University of California, San Diego",
+      "startedOn": "2020-12",
+      "completesOn": "2024-06",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT04738942",
+      "title": "A Study of Intravenous Vedolizumab Administered Every 4 Weeks in Japanese Participants With Moderate to Severe Ulcerative Colitis or Crohn's Disease",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2021-06",
+      "completesOn": "2027-11",
+      "enrollment": 56
+    },
+    {
+      "nctId": "NCT04743518",
+      "title": "Impact of Anti-TNF, Vedolizumab and Tofacitinib on Aortic Stiffness, Carotid Intima-media Thickness and Cardiovascular Risk of Patients With Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Centre Hospitalier Universitaire, Amiens",
+      "startedOn": "2021-02",
+      "completesOn": "2025-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT04751396",
+      "title": "Testing of an Educational Tool for Patients With Melanoma and Pre-Existing Autoimmune Disease Who Are Candidates for Immune Checkpoint Inhibitors",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "M.D. Anderson Cancer Center",
+      "startedOn": "2022-04",
+      "completesOn": "2027-02",
+      "enrollment": 125
+    },
+    {
+      "nctId": "NCT04767984",
+      "title": "Testing Atorvastatin to Lower Colon Cancer Risk in Longstanding Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Northwestern University",
+      "startedOn": "2021-09",
+      "completesOn": "2027-05",
+      "enrollment": 42
+    },
+    {
+      "nctId": "NCT04798625",
+      "title": "Vaccine Response to COVID-19 Vaccines in Patients Using Immunosuppressive Medication",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Diakonhjemmet Hospital",
+      "startedOn": "2021-02",
+      "completesOn": "2027-02",
+      "enrollment": 2300
+    },
+    {
+      "nctId": "NCT04806620",
+      "title": "Unhide® Project: A Digital Health Platform to Collect Lifestyle Data for Brain Inflammation Research",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Brain Inflammation Collaborative",
+      "startedOn": "2023-07",
+      "completesOn": "2030-12",
+      "enrollment": 10000
+    },
+    {
+      "nctId": "NCT04844606",
+      "title": "A Master Protocol (AMAZ): A Study of Mirikizumab (LY3074828) in Pediatric Participants With Ulcerative Colitis or Crohn's Disease (SHINE-ON)",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Eli Lilly and Company",
+      "startedOn": "2021-05",
+      "completesOn": "2030-12",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT04924270",
+      "title": "Safety and Efficacy of Capsule FMT in Treatment-naïve Patients With Newly Diagnosed Chronic Inflammatory Diseases",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Odense University Hospital",
+      "startedOn": "2023-12",
+      "completesOn": "2027-12",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT04925973",
+      "title": "Tofacitinib for Hospitalized Acute Severe Ulcerative Colitis Management",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "McMaster University",
+      "startedOn": "2021-06",
+      "completesOn": "2023-12",
+      "enrollment": 24
+    },
+    {
+      "nctId": "NCT04926103",
+      "title": "Screening Donors, Fecal Microbiota Transplant Program in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Hamilton Health Sciences Corporation",
+      "startedOn": "2022-07",
+      "completesOn": "2029-05",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT04999228",
+      "title": "Top Down Versus Step up in Pediatric Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Children's Hospital of Fudan University",
+      "startedOn": "2021-11",
+      "completesOn": "2026-12",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT04999241",
+      "title": "Combined Application of EEN in the Induction of Remission in PUC",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Children's Hospital of Fudan University",
+      "startedOn": "2025-03",
+      "completesOn": "2027-12",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT05000242",
+      "title": "West Hertfordshire Inflammatory Bowel Disease Technology Study",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Perspectum",
+      "startedOn": "2022-01",
+      "completesOn": "2026-09",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT05003947",
+      "title": "Safety of Cultured Allogeneic Adult Umbilical Cord or Placental Derived Mesenchymal Stem Cell Intravenous Infusion for Crohn's Disease or Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "The Foundation for Orthopaedics and Regenerative Medicine",
+      "startedOn": "2022-06",
+      "completesOn": "2028-10",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT05076175",
+      "title": "A Study Investigating Oral Ozanimod (RPC1063) in Pediatric Participants With Moderate to Severe Active Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Bristol-Myers Squibb",
+      "startedOn": "2022-05",
+      "completesOn": "2032-07",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT05092269",
+      "title": "A Long-term Extension Study of Ustekinumab in Pediatric Participants",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2021-10",
+      "completesOn": "2028-03",
+      "enrollment": 159
+    },
+    {
+      "nctId": "NCT05119140",
+      "title": "Administration of Hydroxychloroquine (Plaquenil) to African Americans and Hispanics for the Treatment of Mild to Severe Ulcerative Colitis",
+      "phase": "combined",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Icahn School of Medicine at Mount Sinai",
+      "startedOn": "2022-06",
+      "completesOn": "2025-05",
+      "enrollment": 3
+    },
+    {
+      "nctId": "NCT05177835",
+      "title": "Long-term Safety and Efficacy Profile of ABX464 in Subjects With Moderate to Severe Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Abivax S.A.",
+      "startedOn": "2021-12",
+      "completesOn": "2028-04",
+      "enrollment": 203
+    },
+    {
+      "nctId": "NCT05186623",
+      "title": "Prediction Model for Response to Biologics and Small Molecular Agent for UC",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Asan Medical Center",
+      "startedOn": "2022-02",
+      "completesOn": "2026-12",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT05202990",
+      "title": "Oral Fecal Microbiota Transplantation in Pediatric Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2026-09",
+      "completesOn": "2030-12",
+      "enrollment": 26
+    },
+    {
+      "nctId": "NCT05213234",
+      "title": "Chronotherapy of 5-Aminosalicylic Acid in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Rush University Medical Center",
+      "startedOn": "2021-07",
+      "completesOn": "2026-12",
+      "enrollment": 32
+    },
+    {
+      "nctId": "NCT05218850",
+      "title": "The Use of Butyrate Therapy in Pediatric Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Children's Hospital Los Angeles",
+      "startedOn": "2022-06",
+      "completesOn": "2027-06",
+      "enrollment": 10
+    },
+    {
+      "nctId": "NCT05230173",
+      "title": "Treat-to-Target of Endoscopic Remission in Patients With IBD in Symptomatic Remission",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Mayo Clinic",
+      "startedOn": "2022-10",
+      "completesOn": "2029-02",
+      "enrollment": 216
+    },
+    {
+      "nctId": "NCT05242484",
+      "title": "A Study of Combination Therapy With Guselkumab and Golimumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2022-09",
+      "completesOn": "2029-03",
+      "enrollment": 550
+    },
+    {
+      "nctId": "NCT05287126",
+      "title": "A Study to Evaluate Etrasimod Treatment in Adolescents With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Pfizer",
+      "startedOn": "2022-12",
+      "completesOn": "2033-07",
+      "enrollment": 36
+    },
+    {
+      "nctId": "NCT05294107",
+      "title": "Intestinal Organoids",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Rennes University Hospital",
+      "startedOn": "2022-09",
+      "completesOn": "2028-03",
+      "enrollment": 90
+    },
+    {
+      "nctId": "NCT05316584",
+      "title": "A Novel Remote Patient and Medication Monitoring Solution to Improve Adherence and PerSiStence With IBD Therapy",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "University of Maryland, Baltimore",
+      "startedOn": "2022-09",
+      "completesOn": "2026-12",
+      "enrollment": 123
+    },
+    {
+      "nctId": "NCT05327790",
+      "title": "LFMT vs Placebo in New Biologic Start for Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "University of Alberta",
+      "startedOn": "2022-06",
+      "completesOn": "2027-03",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT05428345",
+      "title": "A Study of Vedolizumab SC Given to Adults With Moderate to Severe Ulcerative Colitis or Crohn's Disease in South Korea",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2023-09",
+      "completesOn": "2027-11",
+      "enrollment": 600
+    },
+    {
+      "nctId": "NCT05442567",
+      "title": "A Study of Vedolizumab in Children With Ulcerative Colitis (UC) or Crohn's Disease (CD)",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2023-05",
+      "completesOn": "2033-02",
+      "enrollment": 240
+    },
+    {
+      "nctId": "NCT05456893",
+      "title": "A Study to Evaluate Biomarkers in Moderate to Severe Ulcerative Colitis (UC) Patients Treated With Different Targeted Therapies",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Central Hospital, Nancy, France",
+      "startedOn": "2022-07",
+      "completesOn": "2027-09",
+      "enrollment": 95
+    },
+    {
+      "nctId": "NCT05466890",
+      "title": "Phase 2a to Evaluate PL-8177 in Subjects with Active Ulcerative Colitis (UC)",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Palatin Technologies, Inc",
+      "startedOn": "2022-09",
+      "completesOn": "2025-03",
+      "enrollment": 16
+    },
+    {
+      "nctId": "NCT05479617",
+      "title": "Personalised Prediction of Disease Course in Ulcerative Colitis Using Multimodal Machine Learning - Part of the Presager Project",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Copenhagen University Hospital, Hvidovre",
+      "startedOn": "2022-06",
+      "completesOn": "2026-07",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT05481619",
+      "title": "Study of the Effect of Vedolizumab on Intestinal Microecological Changes and Its Efficacy in the Treatment of Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "startedOn": "2021-01",
+      "completesOn": "2026-01",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT05486104",
+      "title": "Phase II Study of Hemay005 in Patients With Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Ganzhou Hemay Pharmaceutical Co., Ltd",
+      "startedOn": "2022-11",
+      "completesOn": "2026-12",
+      "enrollment": 92
+    },
+    {
+      "nctId": "NCT05494606",
+      "title": "An Observational Study to Assess Change in Disease Activity and Adverse Events of Upadacitinib in Adult Participants With Moderate to Severe Ulcerative Colitis (UC) in Real-World Practice",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2022-08",
+      "completesOn": "2028-03",
+      "enrollment": 785
+    },
+    {
+      "nctId": "NCT05496348",
+      "title": "Study of Oral Upadacitinib to Assess Change in Disease Activity in Adult Participants With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2022-10",
+      "completesOn": "2027-08",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT05528510",
+      "title": "A Study of Guselkumab Therapy in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2022-09",
+      "completesOn": "2028-10",
+      "enrollment": 418
+    },
+    {
+      "nctId": "NCT05535946",
+      "title": "ABTECT - Maintenance",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Abivax S.A.",
+      "startedOn": "2023-01",
+      "completesOn": "2030-05",
+      "enrollment": 1116
+    },
+    {
+      "nctId": "NCT05574387",
+      "title": "Metformin as Added on Therapy in Patients With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2023-01",
+      "completesOn": "2027-04",
+      "enrollment": 46
+    },
+    {
+      "nctId": "NCT05588843",
+      "title": "Dose-finding Study of SAR443122 in Adult Participants With Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Sanofi",
+      "startedOn": "2022-11",
+      "completesOn": "2026-12",
+      "enrollment": 187
+    },
+    {
+      "nctId": "NCT05598489",
+      "title": "Development of Novel Fecal Microbial Biomarkers for Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Chinese University of Hong Kong",
+      "startedOn": "2022-12",
+      "completesOn": "2026-12",
+      "enrollment": 3300
+    },
+    {
+      "nctId": "NCT05610956",
+      "title": "Evaluate the Possible Efficacy and Safety of Empagliflozin in Patient With Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2023-01",
+      "completesOn": "2026-12",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT05615779",
+      "title": "Personalized B-fructan Diet in Inflammatory Bowel Disease Patients",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Manitoba",
+      "startedOn": "2023-08",
+      "completesOn": "2025-12",
+      "enrollment": 600
+    },
+    {
+      "nctId": "NCT05628701",
+      "title": "Colectomy Reconstruction for Ulcerative Colitis, Ileorectal Anastomosis vs Ileal Pouch-Anal Anastomosis in Ulcerative Colitis.",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Linkoeping University",
+      "startedOn": "2017-04",
+      "completesOn": "2029-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT05633706",
+      "title": "Evaluation of the SIMBA Capsule for Small Intestinal Dysbiosis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Nimble Science Ltd.",
+      "startedOn": "2023-01",
+      "completesOn": "2027-08",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT05635266",
+      "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Sanguine Biosciences",
+      "startedOn": "2021-10",
+      "completesOn": "2027-05",
+      "enrollment": 20000
+    },
+    {
+      "nctId": "NCT05636709",
+      "title": "National GMA Post-market Clinical Follow-up Study (GRACE)",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Adacyte Therapeutics SL",
+      "startedOn": "2022-01",
+      "completesOn": "2027-06",
+      "enrollment": 350
+    },
+    {
+      "nctId": "NCT05652621",
+      "title": "Efficacy of Probiotics in Patients With IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "The First Affiliated Hospital of Xinxiang Medical College",
+      "startedOn": "2022-07",
+      "completesOn": "2026-12",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT05653011",
+      "title": "Predictors of Prognosis in IBD Patients",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Seoul National University Bundang Hospital",
+      "startedOn": "2013-03",
+      "completesOn": "2026-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT05659953",
+      "title": "LMT503 First-in-human SAD, MAD, and FE Study",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Lmito Therapeutics Inc.",
+      "startedOn": "2027-03",
+      "completesOn": "2027-12",
+      "enrollment": 72
+    },
+    {
+      "nctId": "NCT05666960",
+      "title": "R-3750 in Patients With Mild to Moderate Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Rise Therapeutics LLC",
+      "startedOn": "2023-02",
+      "completesOn": "2027-06",
+      "enrollment": 36
+    },
+    {
+      "nctId": "NCT05668013",
+      "title": "A Study to Evaluate the Long-Term Effect of TEV-48574 in Moderate to Severe Ulcerative Colitis or Crohn's Disease",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Teva Branded Pharmaceutical Products R&D LLC",
+      "startedOn": "2023-01",
+      "completesOn": "2027-01",
+      "enrollment": 247
+    },
+    {
+      "nctId": "NCT05679622",
+      "title": "Fecal Microbiota Transplantation in Pediatric Ulcerative Colitis (UC)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Biao Zou",
+      "startedOn": "2022-12",
+      "completesOn": "2026-06",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT05698745",
+      "title": "Immunological Characteristics of Preclinical IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Grupo Espanol de Trabajo en Enfermedad de Crohn y Colitis Ulcerosa",
+      "startedOn": "2024-06",
+      "completesOn": "2038-07",
+      "enrollment": 450
+    },
+    {
+      "nctId": "NCT05719766",
+      "title": "Effect of Incentive Integrated E-IBD Chronic Disease Management Model on the Quality of Life in IBD Patients",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "startedOn": "2023-04",
+      "completesOn": "2027-02",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT05722236",
+      "title": "IBD Strong Peer2Peer for Self-Management of Psychological Distress",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Jennifer Jones",
+      "startedOn": "2023-06",
+      "completesOn": "2027-03",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT05722353",
+      "title": "IBD Disease Course of Infliximab-naïve IBD Patients Treated With Subcutaneous Infliximab CT-P13 Remsima®",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2023-02",
+      "completesOn": "2025-11",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT05733845",
+      "title": "Evaluation of Molecular Mechanisms of Non-response to Therapy in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Central Hospital, Nancy, France",
+      "startedOn": "2023-06",
+      "completesOn": "2030-08",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT05739162",
+      "title": "A Study of Endoscopic Sleeve Gastroplasty for Obesity in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Mayo Clinic",
+      "startedOn": "2023-09",
+      "completesOn": "2027-01",
+      "enrollment": 2
+    },
+    {
+      "nctId": "NCT05739864",
+      "title": "Superdonor FMT in Patients With Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+      "startedOn": "2023-02",
+      "completesOn": "2027-02",
+      "enrollment": 42
+    },
+    {
+      "nctId": "NCT05743374",
+      "title": "Micronutrient and Additive Modifications May Optimize Diet To Health",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Region Skane",
+      "startedOn": "2024-04",
+      "completesOn": "2029-12",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT05782907",
+      "title": "Study to Assess Adverse Events, Change in Disease Activity, and How Oral Upadacitinib Moves Through the Body of Pediatric Participants With Moderately to Severely Active Ulcerative Colitis.",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2023-11",
+      "completesOn": "2031-10",
+      "enrollment": 122
+    },
+    {
+      "nctId": "NCT05786404",
+      "title": "Study to Evaluate the Fecal Microbiota Transplantation (FMT) in the Treatment of Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "The University of Texas Health Science Center, Houston",
+      "startedOn": "2023-12",
+      "completesOn": "2027-12",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT05817942",
+      "title": "Prospective Observational Study of Effectiveness and Safety of Filgotinib in Participants With Ulcerative Colitis (UC)",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Alfasigma S.p.A.",
+      "startedOn": "2023-06",
+      "completesOn": "2027-12",
+      "enrollment": 509
+    },
+    {
+      "nctId": "NCT05835973",
+      "title": "Evaluation of Sleep Changes in Inflammatory Bowel Diseases (IBD) Patients.",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Hospices Civils de Lyon",
+      "startedOn": "2025-04",
+      "completesOn": "2028-06",
+      "enrollment": 216
+    },
+    {
+      "nctId": "NCT05852587",
+      "title": "Xylitol Use for Decolonization of C. Difficile in Patients With IBD",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Brigham and Women's Hospital",
+      "startedOn": "2027-03",
+      "completesOn": "2033-01",
+      "enrollment": 99
+    },
+    {
+      "nctId": "NCT05867329",
+      "title": "Feasibility Pilot Sequential Multiple Assignment Randomized Trial (SMART) for Acute Severe Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Berinstein, Jeffrey",
+      "startedOn": "2023-09",
+      "completesOn": "2027-11",
+      "enrollment": 700
+    },
+    {
+      "nctId": "NCT05892159",
+      "title": "Heart Rate Variability (HRV) Biofeedback to Treat Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Icahn School of Medicine at Mount Sinai",
+      "startedOn": "2026-06",
+      "completesOn": "2027-04",
+      "enrollment": 23
+    },
+    {
+      "nctId": "NCT05895981",
+      "title": "Exploratory Clinical Trial of Safety and Efficacy of Sacral Nerve Stimulation in Patients With Ulcerative Colitis.",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xijing Hospital",
+      "startedOn": "2023-07",
+      "completesOn": "2027-12",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT05931458",
+      "title": "AppenDectomy Vs ANti TNF-a in Inducing Clinical and EnDoscopic Remission in Left-sided Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Federico II University",
+      "startedOn": "2023-07",
+      "completesOn": "2028-07",
+      "enrollment": 94
+    },
+    {
+      "nctId": "NCT05953402",
+      "title": "A Study of Ozanimod in Pregnant Women With Ulcerative Colitis and Their Offspring",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Bristol-Myers Squibb",
+      "startedOn": "2026-04",
+      "completesOn": "2034-06",
+      "enrollment": 1182
+    },
+    {
+      "nctId": "NCT05960864",
+      "title": "Chinese Spondyloarthritis Inception Cohort (CESPIC)",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Southwest Hospital, China",
+      "startedOn": "2024-09",
+      "completesOn": "2030-08",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT05976802",
+      "title": "Dose Ranging Study to Evaluate the Safety, Efficacy, and Pharmacokinetics of Budesonide Rectal Foam in Pediatric Patients Aged 5 to 17 Years With Active, Mild to Moderate Distal Ulcerative Colitis",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Bausch Health Americas, Inc.",
+      "startedOn": "2029-06",
+      "completesOn": "2031-01",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT05987852",
+      "title": "Hyperbaric Oxygen Therapy for Ulcerative Colitis (HBOT-UC)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Northwestern University",
+      "startedOn": "2024-01",
+      "completesOn": "2027-09",
+      "enrollment": 126
+    },
+    {
+      "nctId": "NCT05998577",
+      "title": "A Personalized Approach to Abdominal Pain in Irritable Bowel Syndrome",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Maastricht University Medical Center",
+      "startedOn": "2023-05",
+      "completesOn": "2026-10",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT06029972",
+      "title": "Study of Tilpisertib Fosmecarbil in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Gilead Sciences",
+      "startedOn": "2023-12",
+      "completesOn": "2028-02",
+      "enrollment": 176
+    },
+    {
+      "nctId": "NCT06042387",
+      "title": "Genome Analysis Across Populations in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Mount Sinai Hospital, Canada",
+      "startedOn": "2022-05",
+      "completesOn": "2027-09",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT06052059",
+      "title": "A Study to Evaluate Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderately to Severely Active Ulcerative Colitis (MK-7240-001)",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "startedOn": "2023-10",
+      "completesOn": "2029-08",
+      "enrollment": 1109
+    },
+    {
+      "nctId": "NCT06065228",
+      "title": "Therapeutic Endpoint in Pediatric IBD Conditions",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Children's National Research Institute",
+      "startedOn": "2023-11",
+      "completesOn": "2027-12",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06071312",
+      "title": "FMT in Patients With Recurrent CDI and Ulcerative Colitis: Single Infusion Versus Sequential Approach",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+      "startedOn": "2023-09",
+      "completesOn": "2026-09",
+      "enrollment": 64
+    },
+    {
+      "nctId": "NCT06073873",
+      "title": "A Post-Marketing Surveillance Study to Assess Safety of Ozanimod in Patients With Moderate to Severe Active UC in Korea",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Bristol-Myers Squibb",
+      "startedOn": "2024-04",
+      "completesOn": "2028-04",
+      "enrollment": 3000
+    },
+    {
+      "nctId": "NCT06089590",
+      "title": "Ibd CAncer and seRious Infections in France (I-CARE 2)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+      "startedOn": "2024-01",
+      "completesOn": "2031-03",
+      "enrollment": 6000
+    },
+    {
+      "nctId": "NCT06095128",
+      "title": "A Study of Vedolizumab With Tofacitinib in Adults With Ulcerative Colitis (UC)",
+      "phase": "4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2024-06",
+      "completesOn": "2027-07",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06095596",
+      "title": "Efficacy and Safety of Vedolizumab Combined With Upadacitinib in Patients With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Sixth Affiliated Hospital, Sun Yat-sen University",
+      "startedOn": "2023-11",
+      "completesOn": "2026-10",
+      "enrollment": 334
+    },
+    {
+      "nctId": "NCT06100289",
+      "title": "A Study of Vedolizumab in Children and Teenagers With Ulcerative Colitis or Crohn's Disease",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2025-01",
+      "completesOn": "2028-05",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT06109441",
+      "title": "Efficacy/Safety of ALTB-268 in Subjects w/Moderately to Severely Active UC Refractory to Biologics",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AltruBio Inc.",
+      "startedOn": "2023-12",
+      "completesOn": "2028-03",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT06126835",
+      "title": "A Study to Evaluate the Safety of Ozanimod Exposure During Pregnancy in Women With Ulcerative Colitis and Their Infants",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Bristol-Myers Squibb",
+      "startedOn": "2024-08",
+      "completesOn": "2032-06",
+      "enrollment": 2828
+    },
+    {
+      "nctId": "NCT06127043",
+      "title": "A Study of Efficacy and Safety of Rosnilimab in Subjects With Moderate to Severe Ulcerative Colitis (ROSETTA)",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AnaptysBio, Inc.",
+      "startedOn": "2023-12",
+      "completesOn": "2026-05",
+      "enrollment": 132
+    },
+    {
+      "nctId": "NCT06213857",
+      "title": "Beneficial Effect of Silymarin in Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2025-02",
+      "completesOn": "2025-06",
+      "enrollment": 44
+    },
+    {
+      "nctId": "NCT06228352",
+      "title": "Role of Bile Acids and Microbiota in Clostridioides Difficile Infection in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2026-06",
+      "completesOn": "2029-06",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT06231264",
+      "title": "Transcutaneous Electrical Acustimulation in the Treatment of Mild to Moderate Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xijing Hospital",
+      "startedOn": "2024-01",
+      "completesOn": "2026-05",
+      "enrollment": 96
+    },
+    {
+      "nctId": "NCT06246123",
+      "title": "A Study of Jyseleca Tablet (Filgotinib Maleate) in Korean Participants",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Eisai Korea Inc.",
+      "startedOn": "2024-02",
+      "completesOn": "2027-07",
+      "enrollment": 2040
+    },
+    {
+      "nctId": "NCT06254950",
+      "title": "A Study on the Safety of TAK-279 and Whether it Can Reduce Inflammation in the Bowel of Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2024-03",
+      "completesOn": "2027-08",
+      "enrollment": 213
+    },
+    {
+      "nctId": "NCT06256393",
+      "title": "Inflammatory Bowel Disease Cohort in Nantes",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Nantes University Hospital",
+      "startedOn": "2025-02",
+      "completesOn": "2031-02",
+      "enrollment": 360
+    },
+    {
+      "nctId": "NCT06257875",
+      "title": "A Study to Assess Adverse Events and Change in Disease Activity From Intravenous (IV) and Subcutaneous (SC) Lutikizumab in Adult Participants With Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2024-03",
+      "completesOn": "2027-09",
+      "enrollment": 156
+    },
+    {
+      "nctId": "NCT06260163",
+      "title": "A Study of Guselkumab in Pediatric Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2024-01",
+      "completesOn": "2027-04",
+      "enrollment": 112
+    },
+    {
+      "nctId": "NCT06267651",
+      "title": "Value Of ACE Index (Albumin, CRP And Endoscopy) In Predicting Intra Venous Steroid Response In Acute Severe Ulcerative Colitis In Assiut University Hospitals",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2025-01",
+      "completesOn": "2027-01",
+      "enrollment": 95
+    },
+    {
+      "nctId": "NCT06290934",
+      "title": "Study of GS-1427 in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Gilead Sciences",
+      "startedOn": "2024-03",
+      "completesOn": "2028-04",
+      "enrollment": 228
+    },
+    {
+      "nctId": "NCT06294925",
+      "title": "A Study to Learn About the Effectiveness of Etrasimod in People With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Pfizer",
+      "startedOn": "2024-05",
+      "completesOn": "2027-05",
+      "enrollment": 360
+    },
+    {
+      "nctId": "NCT06298461",
+      "title": "Bowel Preparation for Colonoscopy Among Individuals With Crohn's and Ulcerative Colitis Disease.",
+      "phase": "4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "University of Manitoba",
+      "startedOn": "2024-07",
+      "completesOn": "2027-01",
+      "enrollment": 418
+    },
+    {
+      "nctId": "NCT06315179",
+      "title": "Seattle Spatial Transcriptomic Research in Inflammatory Bowel Disease Evaluation (STRIDE)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Seattle Children's Hospital",
+      "startedOn": "2024-05",
+      "completesOn": "2030-01",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT06331637",
+      "title": "Outcomes of Transanal Tran-section and Single-stapled (TTSS) Ileal Pouch-Anal Anastomosis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Istituto Clinico Humanitas",
+      "startedOn": "2024-07",
+      "completesOn": "2026-12",
+      "enrollment": 174
+    },
+    {
+      "nctId": "NCT06335160",
+      "title": "Possible Efficacy and Safety of Mebendazole in Patients With Ulcerative Colitis Treated With Mesalamine",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2024-04",
+      "completesOn": "2026-05",
+      "enrollment": 46
+    },
+    {
+      "nctId": "NCT06338930",
+      "title": "Remote Monitoring of Patients With an Inflammatory Bowel Disease Under no or Maintenance Therapy",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Universitaire Ziekenhuizen KU Leuven",
+      "startedOn": "2025-02",
+      "completesOn": "2027-03",
+      "enrollment": 456
+    },
+    {
+      "nctId": "NCT06352515",
+      "title": "T Lymphocyte Subsets in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2024-06",
+      "completesOn": "2027-06",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT06359808",
+      "title": "Clinical Characteristics of Sleep Disorders in Patients With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xijing Hospital",
+      "startedOn": "2024-04",
+      "completesOn": "2026-06",
+      "enrollment": 152
+    },
+    {
+      "nctId": "NCT06372613",
+      "title": "Association Between LRG and Histologic Remission in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Showa Inan General Hospital",
+      "startedOn": "2024-02",
+      "completesOn": "2027-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT06398626",
+      "title": "An Observational Study of Etrasimod in Adult Patients With Moderate to Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Pfizer",
+      "startedOn": "2024-09",
+      "completesOn": "2028-07",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT06405087",
+      "title": "A Long-Term Extension Study of Vedolizumab in Children and Teenagers With Ulcerative Colitis (UC) or Crohn's Disease (CD)",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2025-10",
+      "completesOn": "2030-08",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT06420375",
+      "title": "Treatment of UC With Novel Therapeutics",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Brigham and Women's Hospital",
+      "startedOn": "2025-05",
+      "completesOn": "2027-07",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT06420492",
+      "title": "Study of Novel Therapeutics for Acute Remedy of Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Brigham and Women's Hospital",
+      "startedOn": "2025-09",
+      "completesOn": "2027-06",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT06421818",
+      "title": "Effect and Mechanism of Baitouweng Decoction for Large Intestine Damp-heat Syndrome of Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "The Second Hospital of Nanjing Medical University",
+      "startedOn": "2024-05",
+      "completesOn": "2028-12",
+      "enrollment": 144
+    },
+    {
+      "nctId": "NCT06424769",
+      "title": "Improving Outcomes and Reducing Disparities for Patients With Inflammatory Bowel Disease Through Epidemiology and Enhanced Disease Management",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "University of North Carolina, Chapel Hill",
+      "startedOn": "2024-07",
+      "completesOn": "2028-09",
+      "enrollment": 900
+    },
+    {
+      "nctId": "NCT06453317",
+      "title": "Comparison of Ustekinumab, Infliximab and Combination Therapy in Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Medical University of Lodz",
+      "startedOn": "2025-02",
+      "completesOn": "2028-06",
+      "enrollment": 172
+    },
+    {
+      "nctId": "NCT06488625",
+      "title": "Efficacy and Safety of Oral Controlled-Ileocolonic-Release Nicotinamide (CICR-NAM) in Patients With Mild to Moderately Active Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "University Hospital Schleswig-Holstein",
+      "startedOn": "2024-09",
+      "completesOn": "2027-12",
+      "enrollment": 459
+    },
+    {
+      "nctId": "NCT06495658",
+      "title": "Impact of Prebiotics in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of California, Los Angeles",
+      "startedOn": "2024-07",
+      "completesOn": "2027-12",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT06510296",
+      "title": "Digital Mind Body Intervention Among Black and Hispanic Patients Living With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Montefiore Medical Center",
+      "startedOn": "2027-07",
+      "completesOn": "2028-09",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT06515210",
+      "title": "Personalized Anti-Inflammatory Fibres in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Alberta",
+      "startedOn": "2025-06",
+      "completesOn": "2027-12",
+      "enrollment": 69
+    },
+    {
+      "nctId": "NCT06516237",
+      "title": "Development of Novel Imaging and Molecular Biomarkers of Fibrosis in Patient With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "IRCCS San Raffaele",
+      "startedOn": "2024-11",
+      "completesOn": "2026-07",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT06516341",
+      "title": "Spatially and Temporally Resolving Predictive Biomarkers of Postoperative Recurrence and Complications in Chronic Intestinal Inflammation",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "IRCCS Ospedale San Raffaele",
+      "startedOn": "2025-02",
+      "completesOn": "2026-09",
+      "enrollment": 35
+    },
+    {
+      "nctId": "NCT06525974",
+      "title": "Clinical Study to Evaluate the Possible Efficacy and Safety of Febuxostat in Patients With Ulcerative Colitis Treated With Mesalamine",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2024-09",
+      "completesOn": "2026-12",
+      "enrollment": 46
+    },
+    {
+      "nctId": "NCT06534216",
+      "title": "Role of Intestinal Ultrasound in Treat to Target Strategy in the Management of Inflammatory Bowel Disease : the IUS-TTT Study",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Asian Institute of Gastroenterology, India",
+      "startedOn": "2024-04",
+      "completesOn": "2026-03",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT06538402",
+      "title": "Ten Versus Fifteen Centimeter Pouch in IPAA Surgery",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Odense University Hospital",
+      "startedOn": "2025-07",
+      "completesOn": "2038-07",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT06548399",
+      "title": "Longitudinal Study on Bacterial Production of LPC and LPA in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "McMaster University",
+      "startedOn": "2024-12",
+      "completesOn": "2027-05",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT06550310",
+      "title": "Nutrition and Clinical Outcomes in IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Barts & The London NHS Trust",
+      "startedOn": "2024-10",
+      "completesOn": "2028-12",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT06560021",
+      "title": "Utility of Random Biopsies in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Abramson Cancer Center at Penn Medicine",
+      "startedOn": "2025-01",
+      "completesOn": "2029-06",
+      "enrollment": 1642
+    },
+    {
+      "nctId": "NCT06571669",
+      "title": "BOOM-IBD2 Pivotal Clinical Trial",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Boomerang Medical",
+      "startedOn": "2025-01",
+      "completesOn": "2027-11",
+      "enrollment": 137
+    },
+    {
+      "nctId": "NCT06579443",
+      "title": "Robotic Inflammatory Bowel Disease Development, Learning and Efficacy Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University Hospitals Coventry and Warwickshire NHS Trust",
+      "startedOn": "2024-07",
+      "completesOn": "2028-06",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT06581042",
+      "title": "Study to Assess Treatment Patterns and Outcomes With Upadacitinib in Adult Participants With Inflammatory Bowel Disease in Belgium",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2024-09",
+      "completesOn": "2029-09",
+      "enrollment": 280
+    },
+    {
+      "nctId": "NCT06581328",
+      "title": "A Study of Vedolizumab in Adults With Ulcerative Colitis (UC) or Crohn's Disease (CD) in the Community Setting",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2025-03",
+      "completesOn": "2028-06",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT06588855",
+      "title": "A Study to Assess the Efficacy and Safety of Induction Therapy With Afimkibart (Also Known as RO7790121) in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Hoffmann-La Roche",
+      "startedOn": "2024-12",
+      "completesOn": "2031-01",
+      "enrollment": 375
+    },
+    {
+      "nctId": "NCT06589986",
+      "title": "A Study to Assess the Efficacy and Safety of Afimkibart (Also Known as RO7790121) for Induction and Maintenance Therapy in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Hoffmann-La Roche",
+      "startedOn": "2024-09",
+      "completesOn": "2031-01",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT06595719",
+      "title": "Multi-Strain Probiotics Supplementation With Standard Care in Mild to Moderate Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "National University of Malaysia",
+      "startedOn": "2024-02",
+      "completesOn": "2026-02",
+      "enrollment": 124
+    },
+    {
+      "nctId": "NCT06598943",
+      "title": "A Study of Eltrekibart and Mirikizumab in Adult Patients With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Eli Lilly and Company",
+      "startedOn": "2024-10",
+      "completesOn": "2027-07",
+      "enrollment": 143
+    },
+    {
+      "nctId": "NCT06606756",
+      "title": "CEDATA GPGE - a Patient Registry for Children and Adolescents With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Giessen",
+      "startedOn": "2004-09",
+      "completesOn": "2034-12",
+      "enrollment": 6300
+    },
+    {
+      "nctId": "NCT06606808",
+      "title": "Fluorescence Imaging of Risankizumab-800CW in Inflammatory Bowel Disease",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "University Medical Center Groningen",
+      "startedOn": "2024-11",
+      "completesOn": "2025-12",
+      "enrollment": 18
+    },
+    {
+      "nctId": "NCT06609447",
+      "title": "The Efficacy and Safety of Combining Probiotic VSL#3 With Vedolizumab for the Treatment of Moderate Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "startedOn": "2024-09",
+      "completesOn": "2027-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT06614387",
+      "title": "Vedolizumab in Pediatric Ulcerative Colitis- Comparison With Infliximab",
+      "phase": "3",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "JAROSLAW KIERKUS",
+      "startedOn": "2024-10",
+      "completesOn": "2028-11",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06619990",
+      "title": "Study of XmAb942 in Healthy Participants and Participants With Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Xencor, Inc.",
+      "startedOn": "2024-10",
+      "completesOn": "2030-05",
+      "enrollment": 270
+    },
+    {
+      "nctId": "NCT06636656",
+      "title": "A Study to Test Whether BI 3032950 Helps People With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Boehringer Ingelheim",
+      "startedOn": "2024-12",
+      "completesOn": "2029-07",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT06651281",
+      "title": "Extension Study of Long-term Safety and Efficacy of Tulisokibart in Participants With Crohn's Disease or Ulcerative Colitis (MK-7240-011)",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "startedOn": "2024-11",
+      "completesOn": "2037-12",
+      "enrollment": 1380
+    },
+    {
+      "nctId": "NCT06655415",
+      "title": "Family Members at INcreased-risk for Developing Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Massachusetts General Hospital",
+      "startedOn": "2024-12",
+      "completesOn": "2034-12",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT06657001",
+      "title": "Enabling Microbiomics- Driven Personalized Nutrition",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Mayo Clinic",
+      "startedOn": "2025-03",
+      "completesOn": "2028-04",
+      "enrollment": 4001
+    },
+    {
+      "nctId": "NCT06660693",
+      "title": "Comparison of Medical RESCUE Strategies for Patients With Steroid-refractory Acute Severe Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "McMaster University",
+      "startedOn": "2025-04",
+      "completesOn": "2027-09",
+      "enrollment": 134
+    },
+    {
+      "nctId": "NCT06663332",
+      "title": "A Long-term Extension (LTE) Study of Guselkumab in Pediatric Participants",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2024-10",
+      "completesOn": "2032-02",
+      "enrollment": 196
+    },
+    {
+      "nctId": "NCT06681181",
+      "title": "A First-time in Human (FTIH) Study to Evaluate Safety, Tolerability, Pharmacokinetics and Target Engagement of GSK4528287 in Healthy Participants",
+      "phase": "1",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "GlaxoSmithKline",
+      "startedOn": "2024-11",
+      "completesOn": "2027-03",
+      "enrollment": 48
+    },
+    {
+      "nctId": "NCT06683105",
+      "title": "Clinical Investigation of MYIBDDiet App Developed for Inflammatory Bowel Disease (IBD) Patients to Self-manage Their Diet",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Alberta",
+      "startedOn": "2026-03",
+      "completesOn": "2029-06",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT06693310",
+      "title": "STOP-UC: De-escalation of Therapy in Patients With Ulcerative Colitis With Histological Remission",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Chicago",
+      "startedOn": "2025-11",
+      "completesOn": "2030-11",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT06696222",
+      "title": "Fermented Vegan Optimized Diet in Health and Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Region Skane",
+      "startedOn": "2024-11",
+      "completesOn": "2027-12",
+      "enrollment": 240
+    },
+    {
+      "nctId": "NCT06698601",
+      "title": "Wild Blueberries in Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Universität Duisburg-Essen",
+      "startedOn": "2024-12",
+      "completesOn": "2028-07",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06709209",
+      "title": "AI-driven Narrow-band Imaging Score for Disease Assessment and Outcome Prediction in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University College Cork",
+      "startedOn": "2024-11",
+      "completesOn": "2027-09",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT06715540",
+      "title": "Safety, Pharmacodynamics, Pharmacokinetics, and Immunogenicity of Ascending Doses BCD-261 in Healthy Subjects",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Biocad",
+      "startedOn": "2024-03",
+      "completesOn": "2025-12",
+      "enrollment": 48
+    },
+    {
+      "nctId": "NCT06722456",
+      "title": "Assessment of Non-invasive Tools for Detecting Active Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Jean-François Beaulieu",
+      "startedOn": "2024-05",
+      "completesOn": "2025-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT06723418",
+      "title": "Development and Validation of a New Paediatric Inflammatory Bowel Disease NUTrition Risk Score (PIBD-NUTS)",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "University of Glasgow",
+      "startedOn": "2024-06",
+      "completesOn": "2026-12",
+      "enrollment": 2000
+    },
+    {
+      "nctId": "NCT06725017",
+      "title": "A Phase 2 Study to Evaluate the Efficacy and Safety of Live SK08 Powder in Adult Patients with Active Mild to Moderate Ulcerative Colitis",
+      "phase": "2",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Guangzhou Zhiyi Biotechnology Co., Ltd.",
+      "startedOn": "2025-07",
+      "completesOn": "2027-08",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06742385",
+      "title": "Evaluation of a Remote Monitoring Application in the Follow-up of Patients With Active Inflammatory Bowel Diseases",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+      "startedOn": "2025-09",
+      "completesOn": "2028-09",
+      "enrollment": 290
+    },
+    {
+      "nctId": "NCT06749795",
+      "title": "LIV001 in Patients with Mild-to-Moderate Active Ulcerative Colitis (UC)",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Liveome Inc.",
+      "startedOn": "2025-03",
+      "completesOn": "2026-03",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT06750731",
+      "title": "Study of Efficacy and Adherence to Subcutaneous vs. Intravenous Vedolizumab in Patients With Inflammatory Bowel Disease Using a Novel Remote MONITORing Intervention",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Mercy Medical Center",
+      "startedOn": "2025-05",
+      "completesOn": "2027-09",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT06754891",
+      "title": "Clinical Trial of TQH3906 Capsules for the Treatment of Adult Patients With Moderately to Severely Active Ulcerative Colitis or Crohn's Disease",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Chia Tai Tianqing Pharmaceutical Group Nanjing Shunxin Pharmaceutical Co., Ltd.",
+      "startedOn": "2025-01",
+      "completesOn": "2027-12",
+      "enrollment": 135
+    },
+    {
+      "nctId": "NCT06756100",
+      "title": "Early Inflammatory Bowel Disease Progression",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Pontificia Universidad Catolica de Chile",
+      "startedOn": "2023-07",
+      "completesOn": "2027-04",
+      "enrollment": 140
+    },
+    {
+      "nctId": "NCT06757231",
+      "title": "Chronic Care Model on Symptom Status, Stress and Quality of Life in Individuals With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Hasan Kalyoncu University",
+      "startedOn": "2024-02",
+      "completesOn": "2025-01",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT06758024",
+      "title": "PROactive and Early Infliximab Monitoring and oPTimization in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Pontificia Universidad Catolica de Chile",
+      "startedOn": "2025-01",
+      "completesOn": "2028-01",
+      "enrollment": 72
+    },
+    {
+      "nctId": "NCT06764615",
+      "title": "A Continuation Study of TAK-279 in Adults With Ulcerative Colitis (UC) and Crohn's Disease (CD)",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Takeda",
+      "startedOn": "2025-05",
+      "completesOn": "2029-12",
+      "enrollment": 192
+    },
+    {
+      "nctId": "NCT06764706",
+      "title": "Study to Assess Change in Disease Activity of Risankizumab Treatment in Adult Participants With Moderate to Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2025-02",
+      "completesOn": "2028-07",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT06780683",
+      "title": "Efficacy and Safety of Upadacitinib in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xiang Gao",
+      "startedOn": "2024-01",
+      "completesOn": "2028-12",
+      "enrollment": 174
+    },
+    {
+      "nctId": "NCT06784323",
+      "title": "Tailored Anti-Inflammatory (A-I) Diet for Americans With Ulcerative Colitis (UC)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Miami",
+      "startedOn": "2025-03",
+      "completesOn": "2030-09",
+      "enrollment": 122
+    },
+    {
+      "nctId": "NCT06786507",
+      "title": "A Direct Head-to-head Comparison of Ustekinumab With Infliximab for the Treatment of Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Helwan University",
+      "startedOn": "2025-05",
+      "completesOn": "2027-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT06788340",
+      "title": "MOdel-Informed Precision Dosing of Ustekinumab and VEdolizumab in Inflammatory Bowel Disease",
+      "phase": "4",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Odense University Hospital",
+      "startedOn": "2026-01",
+      "completesOn": "2028-11",
+      "enrollment": 166
+    },
+    {
+      "nctId": "NCT06794944",
+      "title": "Use of Fidaxomicin Compared to Vancomycin for Decolonization of C. Difficile in Patients With Inflammatory Bowel Disease",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Brigham and Women's Hospital",
+      "startedOn": "2027-07",
+      "completesOn": "2031-09",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06805890",
+      "title": "Study of Tissue Repair in Inflammatory Bowel Disease Exploiting Organoid Technology",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Assistance Publique Hopitaux De Marseille",
+      "startedOn": "2025-07",
+      "completesOn": "2027-03",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06810518",
+      "title": "ALPCO Calprotectin CLIA Assay - Measurement of Calprotectin Levels in Human Stool",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "American Laboratory Products Company",
+      "startedOn": "2025-03",
+      "completesOn": "2026-12",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT06838845",
+      "title": "An Observational Study to Evaluate Effectiveness and Safety of Upadacitinib in Chinese Adult Participants With Moderate to Severely Active Ulcerative Colitis (UC)",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2025-04",
+      "completesOn": "2026-12",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT06850727",
+      "title": "Safety and Efficacy of OD-07656 and of Subsequent Vedolizumab Therapy in Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Odyssey Therapeutics, Inc.",
+      "startedOn": "2025-06",
+      "completesOn": "2026-11",
+      "enrollment": 57
+    },
+    {
+      "nctId": "NCT06853522",
+      "title": "hucMSCs Exosomes for the Treatment of Active Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Shanghai East Hospital",
+      "startedOn": "2025-05",
+      "completesOn": "2028-04",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT06860009",
+      "title": "Psychological Intervention for Fatigue in Inflammatory Bowel Diseases",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Universitaire Ziekenhuizen KU Leuven",
+      "startedOn": "2025-09",
+      "completesOn": "2027-10",
+      "enrollment": 155
+    },
+    {
+      "nctId": "NCT06862843",
+      "title": "Study on Eating Habits and Association with \"omic\" Profiles in Families with a Subject Affected by a Chronic Immune-mediated Inflammatory Pathology. Observational Multicenter Study.",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Meyer Children's Hospital IRCCS",
+      "startedOn": "2024-02",
+      "completesOn": "2025-11",
+      "enrollment": 90
+    },
+    {
+      "nctId": "NCT06865417",
+      "title": "A Study Evaluating the Effects of Filgotinib in Children and Teenagers With Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Alfasigma S.p.A.",
+      "startedOn": "2025-09",
+      "completesOn": "2028-06",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT06867042",
+      "title": "Tacrolimus Lipid Suspension for Enema in Adult Subjects with Mild to Moderately Active Left-sided/Distal Ulcerative Colitis Who Had an Inadequate Response to the Treatment",
+      "phase": "2",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Jina Pharmaceuticals Inc.",
+      "startedOn": "2025-04",
+      "completesOn": "2026-04",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT06874673",
+      "title": "Pronase in Improving Endoscopic Mucosal Clarity During Colonoscopy for Patients with Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Changhai Hospital",
+      "startedOn": "2025-03",
+      "completesOn": "2025-11",
+      "enrollment": 438
+    },
+    {
+      "nctId": "NCT06878495",
+      "title": "Efficacy and Safety of Discontinuing 5-ASA in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Pusan National University Hospital",
+      "startedOn": "2025-06",
+      "completesOn": "2025-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT06880744",
+      "title": "A Study to Assess the Change in Disease Activity in Adult Participants With Moderate to Severe Ulcerative Colitis Treated With Risankizumab Compared to Vedolizumab",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2025-06",
+      "completesOn": "2027-08",
+      "enrollment": 573
+    },
+    {
+      "nctId": "NCT06881303",
+      "title": "Impact of Prior Identification and Education of Patients Requiring a Digestive Stoma for Fecal Diversion",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assistance Publique Hopitaux De Marseille",
+      "startedOn": "2026-03",
+      "completesOn": "2028-03",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT06892990",
+      "title": "Texture and Color Enhancement Imaging (TXI) for Inflammation Assessment in Patients With Inflammatory Bowel Diseases",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Ulm",
+      "startedOn": "2024-05",
+      "completesOn": "2025-09",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT06895252",
+      "title": "A Study to Evaluate the Effect of Fecal Transplant and Dietary Changes on Disease Activity in Patients With Newly Diagnosed Active Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "All India Institute of Medical Sciences",
+      "startedOn": "2025-03",
+      "completesOn": "2028-03",
+      "enrollment": 220
+    },
+    {
+      "nctId": "NCT06896305",
+      "title": "Impact of Exclusion Diet in Addition to Anti-TNF Therapy in Crohn's Disease and Ulcerative Colitis: a Prospective, Randomized, Double-arm, Open-label Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "IRCCS Ospedale San Raffaele",
+      "startedOn": "2025-05",
+      "completesOn": "2027-10",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT06900738",
+      "title": "A Study to Evaluate Non-invasive Measurements of the Inflammatory Status in Patients with IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Universitaire Ziekenhuizen KU Leuven",
+      "startedOn": "2025-10",
+      "completesOn": "2026-10",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT06906445",
+      "title": "A Study to Evaluate the Effect of Fecal Transplant and Dietary Changes on Disease Activity in Patients With Ulcerative Colitis on Advanced Therapies",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "All India Institute of Medical Sciences",
+      "startedOn": "2025-03",
+      "completesOn": "2028-03",
+      "enrollment": 220
+    },
+    {
+      "nctId": "NCT06910553",
+      "title": "IBD Pregnancy Registry",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "CorEvitas",
+      "startedOn": "2025-04",
+      "completesOn": "2032-09",
+      "enrollment": 832
+    },
+    {
+      "nctId": "NCT06918093",
+      "title": "A Comparative Evaluation of Different Histopathological Indices of Mucosal Healing in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2025-06",
+      "completesOn": "2027-10",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT06937086",
+      "title": "Mirikizumab Administered at the Same Time as Tirzepatide in Adult Participants With Moderately to Severely Active Ulcerative Colitis and Obesity or Overweight: Phase 3b Study",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Eli Lilly and Company",
+      "startedOn": "2025-06",
+      "completesOn": "2028-04",
+      "enrollment": 350
+    },
+    {
+      "nctId": "NCT06938295",
+      "title": "Comparing Diagnostic Accuracy of High-end Intestinal Ultrasound Versus Mid-end Ultrasound With Tandem Ileo-colonoscopy in Inflammatory Bowel Disease : a Paired, Validating Confirmatory Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Asian Institute of Gastroenterology, India",
+      "startedOn": "2024-09",
+      "completesOn": "2025-10",
+      "enrollment": 500
+    },
+    {
+      "nctId": "NCT06954311",
+      "title": "Therapeutic Drug Monitoring for Biological Therapy in Pediatric Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Medical University Innsbruck",
+      "startedOn": "2025-02",
+      "completesOn": "2030-02",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT06956703",
+      "title": "NAZA - Nottingham/Astra ZenecA Prospective IBD Cohort Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Nottingham",
+      "startedOn": "2022-12",
+      "completesOn": "2027-12",
+      "enrollment": 240
+    },
+    {
+      "nctId": "NCT06959654",
+      "title": "The Diagnostic Value of Serum Oncostatin M and Galactin 3 as Biomarkers in Diagnosis of Ulcerative Colitis Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Sohag University",
+      "startedOn": "2025-05",
+      "completesOn": "2028-05",
+      "enrollment": 90
+    },
+    {
+      "nctId": "NCT06962020",
+      "title": "Selection and Efficacy-Influencing Factors of First-Line Biologic Agents in Moderate-to-Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xijing Hospital of Digestive Diseases",
+      "startedOn": "2025-04",
+      "completesOn": "2025-11",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT06964113",
+      "title": "A Study of Filgotinib 200 mg in Korean Participants With Moderately to Severely Active Ulcerative Colitis Under Routine Clinical Practice",
+      "phase": "4",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Eisai Korea Inc.",
+      "startedOn": "2025-06",
+      "completesOn": "2027-11",
+      "enrollment": 94
+    },
+    {
+      "nctId": "NCT06971627",
+      "title": "Telehealth Monitoring in Inflammatory Bowel Disease: Effects on Medication Compliance, Self-Efficacy, and Quality of Life",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Istanbul University - Cerrahpasa",
+      "startedOn": "2024-04",
+      "completesOn": "2025-05",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT06975722",
+      "title": "A Study to Investigate the Efficacy and Safety of Brivekimig in Adult Participants With Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Sanofi",
+      "startedOn": "2025-07",
+      "completesOn": "2029-10",
+      "enrollment": 105
+    },
+    {
+      "nctId": "NCT06979336",
+      "title": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics (PK) of RO7837195 in Participants With Moderately to Severely Active Ulcerative Colitis (UC)",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Genentech, Inc.",
+      "startedOn": "2025-09",
+      "completesOn": "2028-10",
+      "enrollment": 224
+    },
+    {
+      "nctId": "NCT06992453",
+      "title": "Multi-omics Dissection of Gut Microbiome Engraftment During FMT",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Catholic University of the Sacred Heart",
+      "startedOn": "2026-04",
+      "completesOn": "2029-02",
+      "enrollment": 90
+    },
+    {
+      "nctId": "NCT06993974",
+      "title": "Nitazoxanide in Patients With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Alexandria University",
+      "startedOn": "2025-05",
+      "completesOn": "2026-12",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT06995170",
+      "title": "Investigation of the Correlation Between Polyamine Levels and Their Key Enzymatic Activities in Association With Inflammatory Bowel Disease Progression",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xijing Hospital",
+      "startedOn": "2025-01",
+      "completesOn": "2025-12",
+      "enrollment": 146
+    },
+    {
+      "nctId": "NCT06998316",
+      "title": "Spondylo-arthritis Screening Tool Among Patient Suffering From Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University Hospital, Grenoble",
+      "startedOn": "2025-05",
+      "completesOn": "2026-07",
+      "enrollment": 220
+    },
+    {
+      "nctId": "NCT06998797",
+      "title": "Efficacy of Subcutaneous Infliximab in Acute Severe Ulcerative Colitis: a Multicenter Retrospective Study",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Central Hospital, Nancy, France",
+      "startedOn": "2025-06",
+      "completesOn": "2025-10",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07011979",
+      "title": "SNU IBD Cohort Study : Searching for Characterization of High Risk Populations for Developing Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Seoul National University Hospital",
+      "startedOn": "2022-01",
+      "completesOn": "2025-12",
+      "enrollment": 500
+    },
+    {
+      "nctId": "NCT07012395",
+      "title": "A Study of Long-acting Antibodies Alone and in Combinations for Moderate to Severe Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Spyre Therapeutics, Inc.",
+      "startedOn": "2025-05",
+      "completesOn": "2028-03",
+      "enrollment": 645
+    },
+    {
+      "nctId": "NCT07013578",
+      "title": "TIDHI Mental Health in IBD Patients Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "TIDHI Innovation Inc.",
+      "startedOn": "2025-07",
+      "completesOn": "2027-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07017959",
+      "title": "Impact of a Human Origin Heat Inactivated Probiotic-Lactobacillus Paracasei D3.5 (LpD3.5) as Dietary Supplement on Gut Mucin and Intestinal Permeability in Adults With IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of South Florida",
+      "startedOn": "2027-06",
+      "completesOn": "2027-12",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT07020481",
+      "title": "Spiritual Needs of European Patients With Inflammatory Bowel Disease and Their Caregivers",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of Padova",
+      "startedOn": "2025-09",
+      "completesOn": "2025-12",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT07034443",
+      "title": "Functional Outcomes in Ulcerative Colitis Patients With Ileal Pouch Anal Anastomosis Treated With High Intensity Focused Electromagnetic Stimulation",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Cedars-Sinai Medical Center",
+      "startedOn": "2026-08",
+      "completesOn": "2027-07",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT07035041",
+      "title": "A Phase 2 Study of D-2570 in Subjects With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "InventisBio Co., Ltd",
+      "startedOn": "2025-05",
+      "completesOn": "2026-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07046468",
+      "title": "Smart Pill for Measuring Gut Health in Colon Inflammation and Colon Cancer",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Radboud University Medical Center",
+      "startedOn": "2025-07",
+      "completesOn": "2026-05",
+      "enrollment": 10
+    },
+    {
+      "nctId": "NCT07059130",
+      "title": "Evaluating the Efficacy and Safety of Mirikizumab in Adults Over 60 With Moderate to Severe Crohn's Disease and Ulcerative Colitis",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Rubix LS",
+      "startedOn": "2025-07",
+      "completesOn": "2026-02",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07062185",
+      "title": "A Study to Evaluate the Safety, Pharmacokinetics, and Preliminary Efficacy of ENC1018 Capsules in Patients With Moderate-to-severe Active Ulcerative Colitis (UC)",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Tang-Du Hospital",
+      "startedOn": "2025-07",
+      "completesOn": "2026-04",
+      "enrollment": 10
+    },
+    {
+      "nctId": "NCT07064707",
+      "title": "Rupatadine in Patients With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Alexandria University",
+      "startedOn": "2025-07",
+      "completesOn": "2026-10",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07071519",
+      "title": "A Study to Learn More About How Risankizumab Works in Young Participants With Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2025-07",
+      "completesOn": "2034-07",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07080034",
+      "title": "Study of the Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of BCD-261 in Subjects With Moderate to Severe Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Biocad",
+      "startedOn": "2025-08",
+      "completesOn": "2028-10",
+      "enrollment": 198
+    },
+    {
+      "nctId": "NCT07082231",
+      "title": "Cohort of Patients With Ulcerative Colitis or Polyps Followed in CHU de Bordeaux Associated With a Biocollection - COLIBRI",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University Hospital, Bordeaux",
+      "startedOn": "2025-09",
+      "completesOn": "2027-09",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07089771",
+      "title": "Virtual Versus Dye-based Chromoendoscopy in Inflammatory Bowel Disease Surveillance Colonoscopy",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Region Stockholm",
+      "startedOn": "2026-05",
+      "completesOn": "2032-12",
+      "enrollment": 480
+    },
+    {
+      "nctId": "NCT07095634",
+      "title": "Estimation of Cardiovascular Risk in Patients With Crohn's Disease and Ulcerative Colitis (PROVACI)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "IRCCS Policlinico S. Donato",
+      "startedOn": "2025-02",
+      "completesOn": "2027-06",
+      "enrollment": 600
+    },
+    {
+      "nctId": "NCT07102368",
+      "title": "A Study to Generate Real-world Evidence of Guselkumab Effectiveness in Inflammatory Bowel Disease in Germany",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Janssen-Cilag G.m.b.H",
+      "startedOn": "2025-08",
+      "completesOn": "2029-01",
+      "enrollment": 500
+    },
+    {
+      "nctId": "NCT07111273",
+      "title": "DYNAMIC-UC: Early qFIT and Calprotectin Change Predicting Relapse in Biologic-Naive Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Qilu Hospital of Shandong University",
+      "startedOn": "2025-08",
+      "completesOn": "2026-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07111572",
+      "title": "Fecal biOmarker Response Evaluation for Super-Early Efficacy in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Qilu Hospital of Shandong University",
+      "startedOn": "2025-08",
+      "completesOn": "2026-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07113522",
+      "title": "A Phase 2 Study to Evaluate Therapies for Inflammatory Bowel Disease",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Mirador Therapeutics, Inc.",
+      "startedOn": "2025-06",
+      "completesOn": "2028-02",
+      "enrollment": 140
+    },
+    {
+      "nctId": "NCT07113717",
+      "title": "Post Operative Hospital at Home After Colorectal Surgery",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Nordsjaellands Hospital",
+      "startedOn": "2025-12",
+      "completesOn": "2027-06",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT07114159",
+      "title": "Long-term Safety and Efficacy of Sacral Nerve Stimulation in Patients With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xijing Hospital",
+      "startedOn": "2025-08",
+      "completesOn": "2032-12",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT07115862",
+      "title": "Effects of Pomegranate Juice on Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of California, Los Angeles",
+      "startedOn": "2025-10",
+      "completesOn": "2027-10",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT07123350",
+      "title": "Evaluating the Shift From Intravenous to Subcutaneous Vedolizumab for Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Vanderbilt University Medical Center",
+      "startedOn": "2025-10",
+      "completesOn": "2026-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07126015",
+      "title": "Predicting Biologic Therapy Success in Ulcerative Colitis Using Intestinal Ultrasound and Fat Assessment",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-01",
+      "completesOn": "2027-09",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07132333",
+      "title": "Molecular Inflammation Board at the Center for Personalized Medicine",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University Hospital Tuebingen",
+      "startedOn": "2022-11",
+      "completesOn": "2032-11",
+      "enrollment": 3000
+    },
+    {
+      "nctId": "NCT07136116",
+      "title": "Study to Assess Change in Disease Activity of Risankizumab Treatment in Japanese Participants With Moderate to Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2025-10",
+      "completesOn": "2030-02",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07141238",
+      "title": "Microplastic Analysis in Pediatric Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Medical University of Gdansk",
+      "startedOn": "2025-06",
+      "completesOn": "2026-06",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07143188",
+      "title": "The EDICT Trial - Therapy for Inflammatory Bowel Disease Flares",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Wake Forest University Health Sciences",
+      "startedOn": "2027-02",
+      "completesOn": "2027-09",
+      "enrollment": 42
+    },
+    {
+      "nctId": "NCT07149441",
+      "title": "Efficacy and Mechanism of FMT in the Treatment of Inflammatory Bowel Disease: an Open-label Randomized Controlled Study",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Shanghai 10th People's Hospital",
+      "startedOn": "2025-08",
+      "completesOn": "2028-09",
+      "enrollment": 94
+    },
+    {
+      "nctId": "NCT07154784",
+      "title": "Long-term Efficacy and Safety of Fecal Microbiota Transplantation in Patients With Ulcerative Colitis",
+      "phase": "combined",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Seoul National University Hospital",
+      "startedOn": "2023-07",
+      "completesOn": "2027-06",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT07155148",
+      "title": "Argentine Registry of Crohn's Disease and Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Grupo Argentino de Enfermedad de Crohn y Colitis Ulcerosa",
+      "startedOn": "2023-07",
+      "completesOn": "2027-12",
+      "enrollment": 4250
+    },
+    {
+      "nctId": "NCT07158242",
+      "title": "A Study to Evaluate the Pharmacokinetics, Safety and Efficacy of Afimkibart (RO7790121) in Children With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Hoffmann-La Roche",
+      "startedOn": "2026-04",
+      "completesOn": "2031-03",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07159776",
+      "title": "Multiple Digital Biomarkers for Optimization of IBD Care",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Imelda GI Clinical Research Center",
+      "startedOn": "2025-09",
+      "completesOn": "2026-12",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT07166588",
+      "title": "Research for the Precision Medicine in the Treatment of Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Seoul National University Hospital",
+      "startedOn": "2021-01",
+      "completesOn": "2028-12",
+      "enrollment": 2000
+    },
+    {
+      "nctId": "NCT07167186",
+      "title": "Evaluation of a Multimodal Day Hospital for the Overall Management of Patients With Chronic Inflammatory Bowel Diseases (IBD)",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2025-09",
+      "completesOn": "2026-07",
+      "enrollment": 240
+    },
+    {
+      "nctId": "NCT07168499",
+      "title": "Diet and Stress Management Combined With Advanced Therapy for Crohn's and Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Massachusetts General Hospital",
+      "startedOn": "2025-09",
+      "completesOn": "2028-05",
+      "enrollment": 160
+    },
+    {
+      "nctId": "NCT07172945",
+      "title": "Research and Follow-up of the Determinants of the Progression and Complications of Inflammatory Bowel Diseases Treated or Not With Immunosuppressants.",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2025-09",
+      "completesOn": "2040-11",
+      "enrollment": 4500
+    },
+    {
+      "nctId": "NCT07177118",
+      "title": "Risankizumab for Fibrostenotic Crohn's Disease Treatment",
+      "phase": "3",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "First Affiliated Hospital of Wenzhou Medical University",
+      "startedOn": "2025-10",
+      "completesOn": "2028-10",
+      "enrollment": 260
+    },
+    {
+      "nctId": "NCT07177157",
+      "title": "The Prospective Improved Vitamin D Study for Inflammatory Bowel Disease Patients",
+      "phase": "1",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Terry Ponich",
+      "startedOn": "2025-11",
+      "completesOn": "2027-07",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07184138",
+      "title": "Real-World Study on the Safety and Effectiveness of IL-23 Inhibitors for Inflammatory Bowel Disease in China",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Sixth Affiliated Hospital, Sun Yat-sen University",
+      "startedOn": "2025-10",
+      "completesOn": "2028-11",
+      "enrollment": 178
+    },
+    {
+      "nctId": "NCT07184996",
+      "title": "An Induction Study to Investigate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Sanofi",
+      "startedOn": "2025-10",
+      "completesOn": "2028-05",
+      "enrollment": 980
+    },
+    {
+      "nctId": "NCT07185009",
+      "title": "A Maintenance Study to Investigate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Sanofi",
+      "startedOn": "2026-01",
+      "completesOn": "2033-04",
+      "enrollment": 751
+    },
+    {
+      "nctId": "NCT07186101",
+      "title": "LY4268989 (MORF-057) Co-Administered With Mirikizumab in Adults With Moderately to Severely Active Ulcerative Colitis:",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Eli Lilly and Company",
+      "startedOn": "2025-11",
+      "completesOn": "2029-03",
+      "enrollment": 252
+    },
+    {
+      "nctId": "NCT07191106",
+      "title": "Pilot Study Assessing the Feasibility and Impact of a Remote Adapted Physical Activity Program on Quality of Life in Patients With Inflammatory Bowel Disease (IBD)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Raincy Montfermeil Hospital Group",
+      "startedOn": "2025-09",
+      "completesOn": "2026-03",
+      "enrollment": 72
+    },
+    {
+      "nctId": "NCT07195123",
+      "title": "Evaluation of the SMART IBD App in Pediatric IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Children's Hospital Medical Center, Cincinnati",
+      "startedOn": "2025-10",
+      "completesOn": "2027-08",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT07196748",
+      "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2025-10",
+      "completesOn": "2032-01",
+      "enrollment": 903
+    },
+    {
+      "nctId": "NCT07198113",
+      "title": "COMPARE - Pediatric Inflammatory Bowel Disease (PIBD)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of North Carolina, Chapel Hill",
+      "startedOn": "2025-11",
+      "completesOn": "2028-09",
+      "enrollment": 1100
+    },
+    {
+      "nctId": "NCT07216014",
+      "title": "Interleukin-23 Monoclonal Antibody for Inflammatory Bowel Disease: Efficacy and Safety",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Sixth Affiliated Hospital, Sun Yat-sen University",
+      "startedOn": "2025-12",
+      "completesOn": "2026-10",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07223424",
+      "title": "Patient Preference for Subcutaneous vs. Intravenous Immune Therapy",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Diwakar Davar",
+      "startedOn": "2025-11",
+      "completesOn": "2030-11",
+      "enrollment": 880
+    },
+    {
+      "nctId": "NCT07224113",
+      "title": "Assessment and Educational Intervention to Reduce Ultra-processed Food Consumption in Pediatric Patients With IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Connecticut Children's Medical Center",
+      "startedOn": "2025-11",
+      "completesOn": "2026-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07229950",
+      "title": "A Phase 2 Clinical Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of HRS-7085 Tablets in Patients With Inflammatory Bowel Disease",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Shandong Suncadia Medicine Co., Ltd.",
+      "startedOn": "2025-10",
+      "completesOn": "2026-12",
+      "enrollment": 48
+    },
+    {
+      "nctId": "NCT07232576",
+      "title": "A Phase 2 Study to Evaluate the Efficacy, Safety and Pharmacokinetics of SHR-1139 in Patients With Moderate-to-severe Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Guangdong Hengrui Pharmaceutical Co., Ltd",
+      "startedOn": "2025-12",
+      "completesOn": "2027-08",
+      "enrollment": 21
+    },
+    {
+      "nctId": "NCT07235904",
+      "title": "Efficacy of Top-down Therapy With Mirikizumab Versus Standard of Care With Azathioprine in Patients With Newly Diagnosed Moderate-to-severe Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "University Hospital Schleswig-Holstein",
+      "startedOn": "2025-12",
+      "completesOn": "2028-10",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT07237516",
+      "title": "Zymfentra (Infliximab-dyyb) REal World Cohort STudy",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of North Carolina, Chapel Hill",
+      "startedOn": "2025-11",
+      "completesOn": "2028-11",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07240168",
+      "title": "CurQD as Add-On Therapy in Vedolizumab-Treated Ulcerative Colitis Patients: Retrospective Cohort Study",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Evinature Ltd.",
+      "startedOn": "2025-09",
+      "completesOn": "2026-08",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT07240181",
+      "title": "OPTImization of Inflammatory Bowel Disease Treatment Through Understanding of Gut VIRome Heterogeneity",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Andreas Munk Petersen",
+      "startedOn": "2025-12",
+      "completesOn": "2029-12",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07240649",
+      "title": "Emerging Indications for Hyperbaric Oxygen Treatment",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Jay C. Buckey Jr.",
+      "startedOn": "2026-11",
+      "completesOn": "2035-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07242248",
+      "title": "A Study to Observe Real-world Evidence of Guselkumab Treatment in Participants With Ulcerative Colitis and Crohn's Disease in the United Kingdom (UK)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Janssen-Cilag Ltd.",
+      "startedOn": "2025-11",
+      "completesOn": "2029-03",
+      "enrollment": 220
+    },
+    {
+      "nctId": "NCT07243639",
+      "title": "Efficacy and Safety of Etrasimod in Elderly Patients With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Showa Inan General Hospital",
+      "startedOn": "2025-10",
+      "completesOn": "2027-09",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT07245394",
+      "title": "Switching to the IL-23 Inhibitor Guselkumab for People With Active IBD Who Previously Used Ustekinumab (SHIFT-IBD)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "TIDHI Innovation Inc.",
+      "startedOn": "2026-01",
+      "completesOn": "2028-03",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07248644",
+      "title": "Immunosuppressant Discontinuation in Elderly Patients With Ulcerative Colitis And Long-term Remission",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Grupo Espanol de Trabajo en Enfermedad de Crohn y Colitis Ulcerosa",
+      "startedOn": "2026-07",
+      "completesOn": "2029-06",
+      "enrollment": 304
+    },
+    {
+      "nctId": "NCT07257588",
+      "title": "The Efficacy of Hyperbaric Oxygen-assisted Treatment for ASUC and Refractory IBD",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Xijing Hospital of Digestive Diseases",
+      "startedOn": "2024-09",
+      "completesOn": "2025-12",
+      "enrollment": 44
+    },
+    {
+      "nctId": "NCT07258641",
+      "title": "Fluorescence Imaging of Adalimumab-680LT and Risankizumab-800CW in Inflammatory Bowel Disease",
+      "phase": "combined",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University Medical Center Groningen",
+      "startedOn": "2026-01",
+      "completesOn": "2028-04",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT07258771",
+      "title": "Upadacitinib Combined With Corticosteroids vs Corticosteroid Monotherapy Induction for Inpatients and Outpatients With Acute Severe Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Berinstein, Jeffrey",
+      "startedOn": "2026-01",
+      "completesOn": "2030-12",
+      "enrollment": 110
+    },
+    {
+      "nctId": "NCT07261826",
+      "title": "Real-World Study on Fecal Microbiota Transplantation: Long-Term Effectiveness and Safety Statistics",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Chen QiYi",
+      "startedOn": "2025-09",
+      "completesOn": "2028-06",
+      "enrollment": 4000
+    },
+    {
+      "nctId": "NCT07265570",
+      "title": "Study Evaluating ISM5411 Administered Orally to Subjects With Active Ulcerative Colitis (BETHESDA)",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "InSilico Medicine Hong Kong Limited",
+      "startedOn": "2025-12",
+      "completesOn": "2027-08",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT07266883",
+      "title": "A Mindfulness-based Stress Reduction Program for IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Nova Scotia Health Authority",
+      "startedOn": "2027-09",
+      "completesOn": "2028-02",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT07271069",
+      "title": "Effectiveness of Ozanimod in Patients With Steroid-Dependent Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Bristol-Myers Squibb",
+      "startedOn": "2026-01",
+      "completesOn": "2027-12",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07289672",
+      "title": "Food Limitations In Crohn's Disease and Ulcerative coliTis",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Region Skane",
+      "startedOn": "2026-04",
+      "completesOn": "2027-12",
+      "enrollment": 140
+    },
+    {
+      "nctId": "NCT07292454",
+      "title": "Prevalence of Helicobacter Pylori on Patients With Chronic Inflammatory Bowel Disease (IBD) at the CHU of Guadeloupe",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Centre Hospitalier Universitaire de la Guadeloupe",
+      "startedOn": "2025-12",
+      "completesOn": "2026-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07295834",
+      "title": "Modafinil For Fatigue in IBD",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Imperial College London",
+      "startedOn": "2026-05",
+      "completesOn": "2028-02",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT07296315",
+      "title": "Clinical Study in Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "MRM Health NV",
+      "startedOn": "2026-04",
+      "completesOn": "2028-05",
+      "enrollment": 204
+    },
+    {
+      "nctId": "NCT07297069",
+      "title": "Combination Therapy With Infliximab and Tofacitinib for Acute Severe Ulcerative Colitis - CINTO Trial",
+      "phase": "2",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Asian Institute of Gastroenterology, India",
+      "startedOn": "2026-01",
+      "completesOn": "2027-12",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07300553",
+      "title": "Impact Of The Gut Microbiota On Host Cells Energy Metabolism in Health And In Inflammatory Bowel Disease",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2026-01",
+      "completesOn": "2027-08",
+      "enrollment": 45
+    },
+    {
+      "nctId": "NCT07302360",
+      "title": "A Real-World Study of Guselkumab in Chinese Participants With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Xian-Janssen Pharmaceutical Ltd.",
+      "startedOn": "2025-12",
+      "completesOn": "2028-06",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07303686",
+      "title": "De-escalation of Ustekinumab Therapy in Patients With Crohn's Disease and Ulcerative Colitis",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
+      "startedOn": "2025-10",
+      "completesOn": "2027-10",
+      "enrollment": 115
+    },
+    {
+      "nctId": "NCT07305454",
+      "title": "Impact of a Structured Therapeutic Education Session on the Practice of Adapted Physical Activity in Chronic Inflammatory Bowel Diseases",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University Hospital, Toulouse",
+      "startedOn": "2026-02",
+      "completesOn": "2029-02",
+      "enrollment": 71
+    },
+    {
+      "nctId": "NCT07309744",
+      "title": "Universal CAR-T Cell Injection Targeting CD19/BCMA in Patients With Inflammatory Bowel Disease",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+      "startedOn": "2025-12",
+      "completesOn": "2028-12",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT07314151",
+      "title": "Study on the Use of Traditional Chinese Medicine Diagnostic Tools to Assist in Identifying the Clinical Characteristics of Inflammatory Bowel Disease and Research on Metabolic Plastids of Tongue Coating",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "China Medical University Hospital",
+      "startedOn": "2024-02",
+      "completesOn": "2026-07",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07318753",
+      "title": "A Clinical Study on The Use of DL-endopeptidase-producing Probiotics as an Adjunctive Therapy for Inflammatory Bowel Disease.",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Shenzhen Hospital of Southern Medical University",
+      "startedOn": "2025-06",
+      "completesOn": "2026-10",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT07319442",
+      "title": "CEDUR - German IBD Registry",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "ImmunoRegister gUG",
+      "startedOn": "2018-05",
+      "completesOn": "2036-05",
+      "enrollment": 10000
+    },
+    {
+      "nctId": "NCT07333716",
+      "title": "Desloratadine in Patients With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2026-01",
+      "completesOn": "2027-03",
+      "enrollment": 44
+    },
+    {
+      "nctId": "NCT07335055",
+      "title": "A Study for HSK47388 in Participants With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Haisco Pharmaceutical Group Co., Ltd.",
+      "startedOn": "2026-02",
+      "completesOn": "2029-02",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07338565",
+      "title": "Magnesium in Gastrointestinal Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Aarhus",
+      "startedOn": "2025-11",
+      "completesOn": "2027-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07341282",
+      "title": "Investigation of Vancomycin Efficacy in Patients With Ulcerative Colitis and Primary Sclerosing Cholangitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "McMaster University",
+      "startedOn": "2026-06",
+      "completesOn": "2027-12",
+      "enrollment": 14
+    },
+    {
+      "nctId": "NCT07347158",
+      "title": "Effectiveness of Health Education as a Nursing Intervention in Improving Quality of Life and Reducing Symptoms of Anxiety and Depression in Ostomy Patients Following Digestive Surgery: A Quasi-Experimental Study.",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Hospital Clinico Universitario de Santiago",
+      "startedOn": "2026-03",
+      "completesOn": "2026-10",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT07347834",
+      "title": "TRIOCOL - The Study of Continued Advanced Medical Therapy or Colectomy in Patients With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Region Stockholm",
+      "startedOn": "2024-10",
+      "completesOn": "2038-12",
+      "enrollment": 500
+    },
+    {
+      "nctId": "NCT07349472",
+      "title": "Pentoxifylline in Patients With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Ihab Elsayed Hassan",
+      "startedOn": "2026-01",
+      "completesOn": "2027-02",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07352995",
+      "title": "Thermal Measurements of the Gut With a Colonoscope Compatible Thermal Probe",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Massachusetts General Hospital",
+      "startedOn": "2026-03",
+      "completesOn": "2029-12",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT07353450",
+      "title": "A Study of Cizutamig for Patients With Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Ruijin Hospital",
+      "startedOn": "2026-01",
+      "completesOn": "2027-12",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT07358923",
+      "title": "Accuracy of Modified Milan Ultrasound Criteria in Assessing Disease Activity and Severity in Moderate-to-Severe Ulcerative Colitis: a Pilot Study",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "IRCCS San Raffaele",
+      "startedOn": "2026-02",
+      "completesOn": "2027-10",
+      "enrollment": 25
+    },
+    {
+      "nctId": "NCT07374471",
+      "title": "A Study of MB-001 in Moderately to Severely Active Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Mage Biologics",
+      "startedOn": "2026-04",
+      "completesOn": "2028-08",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07377188",
+      "title": "Pregnancy and Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Centre Hospitalier Universitaire, Amiens",
+      "startedOn": "2020-09",
+      "completesOn": "2026-07",
+      "enrollment": 945
+    },
+    {
+      "nctId": "NCT07383597",
+      "title": "Lipopolysaccharide Adsorption (Efferon LPS) in Patients With Ulcerative Colitis and Crohn Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Efferon JSC",
+      "startedOn": "2026-03",
+      "completesOn": "2028-03",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07385131",
+      "title": "Prophylactic Dexamethasone Before Infliximab in Moderate-to-Severe IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "startedOn": "2025-10",
+      "completesOn": "2029-12",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT07385807",
+      "title": "Exploring Fecal Calprotectin Levels, Maternal and Infant Microbiota, Infant Health, Nutrition, and Adverse Pregnancy Outcomes With Patient With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of British Columbia",
+      "startedOn": "2026-03",
+      "completesOn": "2028-02",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT07389161",
+      "title": "Uneven Nutrition and Life Style as IBD Triggers in Adolescents and Adults",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Region Skane",
+      "startedOn": "2026-04",
+      "completesOn": "2029-12",
+      "enrollment": 160
+    },
+    {
+      "nctId": "NCT07389824",
+      "title": "Efficacy of Acupuncture-Mesalazine Combination Therapy in Ulcerative Colitis.",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Qin Yu",
+      "startedOn": "2026-02",
+      "completesOn": "2027-12",
+      "enrollment": 66
+    },
+    {
+      "nctId": "NCT07397195",
+      "title": "ACT for Veterans With IBD and Mental Health Challenges",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "VA Office of Research and Development",
+      "startedOn": "2028-01",
+      "completesOn": "2032-06",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07401680",
+      "title": "Fecal Microbiota Transplantation in an Expanded Ulcerative Colitis Population",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "University of Alberta",
+      "startedOn": "2026-03",
+      "completesOn": "2028-12",
+      "enrollment": 85
+    },
+    {
+      "nctId": "NCT07402135",
+      "title": "Fecal Noninvasive Biomarkers Oriented Control Versus Usual Care Strategy in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Qilu Hospital of Shandong University",
+      "startedOn": "2026-02",
+      "completesOn": "2026-12",
+      "enrollment": 240
+    },
+    {
+      "nctId": "NCT07411131",
+      "title": "A Pilot Study on the Efficacy and Safety of a Novel Synbiotic Formula (SGR11) in Patients With Inflammatory Bowel Disease (IBD)",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Chinese University of Hong Kong",
+      "startedOn": "2026-03",
+      "completesOn": "2026-10",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07413874",
+      "title": "Telehealth Music Therapy for Adults With an Autoimmune Disorder and Depression",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Appalachian State University",
+      "startedOn": "2026-07",
+      "completesOn": "2026-12",
+      "enrollment": 10
+    },
+    {
+      "nctId": "NCT07415044",
+      "title": "LY4268989 in Adults With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Eli Lilly and Company",
+      "startedOn": "2026-03",
+      "completesOn": "2031-07",
+      "enrollment": 1431
+    },
+    {
+      "nctId": "NCT07416383",
+      "title": "Safety and Efficiency of the Universal CNK-UT009 in Difficult-to-treat Inflammatory Bowel Disease Patients",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "startedOn": "2026-04",
+      "completesOn": "2031-12",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07427017",
+      "title": "Selenium Supplementation in Moderate-Severely Active Ulcerative Colitis Patients Treated With Advanced Therapies",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Northwestern University",
+      "startedOn": "2026-04",
+      "completesOn": "2028-12",
+      "enrollment": 180
+    },
+    {
+      "nctId": "NCT07428096",
+      "title": "A Study of PALI-2108 in Healthy Volunteers, Patients With Ulcerative Colitis, and Patients With Fibrostenosing Crohn's Disease",
+      "phase": "1",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Palisade Bio",
+      "startedOn": "2025-10",
+      "completesOn": "2026-03",
+      "enrollment": 6
+    },
+    {
+      "nctId": "NCT07428629",
+      "title": "Piloting an Insomnia Treatment in Patients With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Dartmouth-Hitchcock Medical Center",
+      "startedOn": "2026-04",
+      "completesOn": "2026-12",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT07431983",
+      "title": "Prospective Evaluation of the Carbon Footprint and Clinical Utility of IBUS Compared to Colonoscopy and Enterography in UC and CD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Asian Institute of Gastroenterology, India",
+      "startedOn": "2026-03",
+      "completesOn": "2026-12",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07433946",
+      "title": "Partial Enteral Nutrition to Prevent Weight Loss and Sarcopenia in IBD Patients at Nutritional Risk - SIMBA",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Lionhealth Srl Società Benefit",
+      "startedOn": "2026-03",
+      "completesOn": "2027-01",
+      "enrollment": 146
+    },
+    {
+      "nctId": "NCT07435779",
+      "title": "Autologous CAR-T Cell Therapy for Refractory and Relapsing Ulcerative Colitis: A Single-Center Exploratory Study",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Hebei Senlang Biotechnology Inc., Ltd.",
+      "startedOn": "2026-02",
+      "completesOn": "2028-02",
+      "enrollment": 12
+    },
+    {
+      "nctId": "NCT07436910",
+      "title": "Health-Related Quality of Life Among Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Cairo University",
+      "startedOn": "2025-09",
+      "completesOn": "2026-12",
+      "enrollment": 385
+    },
+    {
+      "nctId": "NCT07442045",
+      "title": "Real-World Effectiveness and Safety of Upadacitinib Plus Vedolizumab vs Upadacitinib Monotherapy During Induction in Moderate-to-Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Sixth Affiliated Hospital, Sun Yat-sen University",
+      "startedOn": "2023-01",
+      "completesOn": "2026-09",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07456566",
+      "title": "Developing a Self-Management Intervention to Improve Health Outcomes for Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Michigan",
+      "startedOn": "2026-07",
+      "completesOn": "2028-03",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07459686",
+      "title": "An Observational Study to Learn About Velsipity After Long Term Use in Patients With Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Pfizer",
+      "startedOn": "2026-04",
+      "completesOn": "2029-01",
+      "enrollment": 1
+    },
+    {
+      "nctId": "NCT07463183",
+      "title": "A Study to Evaluate Efficacy and Safety of MK-8690 in Participants With Moderately to Severely Active Ulcerative Colitis (MK-8690-002)",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Merck Sharp & Dohme LLC",
+      "startedOn": "2026-03",
+      "completesOn": "2028-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07470879",
+      "title": "A Study of How the Medicine Called \"Etrasimod\" Works in Children With the Gut Disease Called Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Pfizer",
+      "startedOn": "2026-05",
+      "completesOn": "2034-08",
+      "enrollment": 24
+    },
+    {
+      "nctId": "NCT07471490",
+      "title": "Specimen and Data Collection for a Novel Biomarker Combination for the Differential Diagnosis of Inflammatory Bowel Disease and Irritable Bowel Syndrome.",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "DiaSorin Inc.",
+      "startedOn": "2025-05",
+      "completesOn": "2026-09",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT07483073",
+      "title": "A Master Protocol (IIBD): A Study of Multiple Drugs in Adults With Ulcerative Colitis or Crohn's Disease",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Eli Lilly and Company",
+      "startedOn": "2026-05",
+      "completesOn": "2028-03",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07487480",
+      "title": "A Prospective Observational Study on the Efficacy and Safety of Guselkumab in the Treatment of Crohn's Disease Patients Previously Treated With Ustekinumab",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "startedOn": "2025-02",
+      "completesOn": "2028-12",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07494227",
+      "title": "Development of the SC-IBD Self-Care Measurement Scale",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+      "startedOn": "2026-10",
+      "completesOn": "2028-10",
+      "enrollment": 275
+    },
+    {
+      "nctId": "NCT07495644",
+      "title": "Efficacy of Different Biological Treatments in Patients With Inflammatory Bowel Disease After One Year of Treatment in Upper Egypt",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-03",
+      "completesOn": "2027-06",
+      "enrollment": 95
+    },
+    {
+      "nctId": "NCT07501078",
+      "title": "Aquamin® for Prevention of Ulcerative Colitis J-Pouch-associate Intestinal Inflammation",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Muhammad N Aslam, MD",
+      "startedOn": "2026-11",
+      "completesOn": "2029-08",
+      "enrollment": 52
+    },
+    {
+      "nctId": "NCT07502339",
+      "title": "Upadacitinib in Patients Hospitalized With Acute Severe Ulcerative Colitis",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of California, San Francisco",
+      "startedOn": "2026-10",
+      "completesOn": "2028-12",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07505030",
+      "title": "To Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of LYNC-101 for Injection in Healthy Adult Participants",
+      "phase": "1",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "LyncBio Therapeutics Co., Ltd.",
+      "startedOn": "2026-05",
+      "completesOn": "2027-04",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07507513",
+      "title": "The Purpose of This Study is to Evaluate the Efficacy and Safety of 627 in the Treatment of UC",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Sunshine Guojian Pharmaceutical (Shanghai) Co., Ltd.",
+      "startedOn": "2026-03",
+      "completesOn": "2029-12",
+      "enrollment": 288
+    },
+    {
+      "nctId": "NCT07513181",
+      "title": "Proof of Concept Study Evaluating the Efficacy and Safety of ATH-063 Treatment in Patients With Relapsed/Refractory Moderately to Severely Active Ulcerative Colitis (UC)",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Athos Therapeutics Inc",
+      "startedOn": "2026-04",
+      "completesOn": "2028-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07520461",
+      "title": "Microbiome-targeted Diet Therapy in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Minnesota",
+      "startedOn": "2026-11",
+      "completesOn": "2029-06",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07521904",
+      "title": "Naturopathic Approaches to Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "National University of Natural Medicine",
+      "startedOn": "2026-04",
+      "completesOn": "2027-10",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07524244",
+      "title": "Ketogenic and Carnivore (Lion) Diets for Inflammatory Bowel Disease and Rheumatoid Arthritis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Fuller Research Foundation",
+      "startedOn": "2026-02",
+      "completesOn": "2027-09",
+      "enrollment": 160
+    },
+    {
+      "nctId": "NCT07526519",
+      "title": "A Safety and Pharmacokinetics Study of TL-003 in Healthy Adults and Open-label Assessments in Participants With Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "TrueLab Biopharmaceutical Co., Ltd",
+      "startedOn": "2026-04",
+      "completesOn": "2027-04",
+      "enrollment": 48
+    },
+    {
+      "nctId": "NCT07529236",
+      "title": "Digestive Evolution of Children With Crohn's Disease or Ulcerative Colitis Whose Anti-TNFα Treatment Was Switched to Ustekinumab Due to Paradoxical Psoriasis,",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Centre Hospitalier Universitaire de Nice",
+      "startedOn": "2026-04",
+      "completesOn": "2027-10",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07532213",
+      "title": "A Study to Assess Real-world Outcomes for Long-Term Use of Guselkumab",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Janssen-Cilag A.G., Switzerland",
+      "startedOn": "2026-04",
+      "completesOn": "2029-04",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07535489",
+      "title": "Efficacy and Safety of IPG11406 in Moderately to Severely Active Ulcerative Colitis (Phase 2)",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Nanjing Immunophage Biotech Co., Ltd",
+      "startedOn": "2026-08",
+      "completesOn": "2029-12",
+      "enrollment": 144
+    },
+    {
+      "nctId": "NCT07541261",
+      "title": "A Real-World Study of Guselkumab in Ulcerative Colitis and Crohn's Disease in Saudi Arabia",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2026-05",
+      "completesOn": "2029-01",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07544160",
+      "title": "BCMA-CD19 cCAR T for the Treatment of Refractory Inflammatory Bowel Disease (IBD)",
+      "phase": "combined",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "iCell Gene Therapeutics",
+      "startedOn": "2026-04",
+      "completesOn": "2028-04",
+      "enrollment": 18
+    },
+    {
+      "nctId": "NCT07546097",
+      "title": "Comparative Effectiveness of Upadacitinib vs Corticosteroids as First-Line Therapy for Acute Severe Ulcerative Colitis（UPFRONT）",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Yongquan Shi",
+      "startedOn": "2026-03",
+      "completesOn": "2027-06",
+      "enrollment": 46
+    },
+    {
+      "nctId": "NCT07546955",
+      "title": "AI-Enhanced Wide-Field Endoscopic Fluorescence Mapping of Gastrointestinal Mucosal Permeability in IBD - A Pilot Study in IBD Patients and Controls",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Hamilton Health Sciences Corporation",
+      "startedOn": "2026-04",
+      "completesOn": "2027-02",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT07550673",
+      "title": "Upadacitinib Versus Infliximab as Second-Line Treatment for Acute Severe Ulcerative Colitis（UPRISE）",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Xijing Hospital of Digestive Diseases",
+      "startedOn": "2026-04",
+      "completesOn": "2028-11",
+      "enrollment": 226
+    },
+    {
+      "nctId": "NCT07564609",
+      "title": "the REMONO-CD and the REMONO-UC Studies",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "University Hospital, Clermont-Ferrand",
+      "startedOn": "2025-08",
+      "completesOn": "2026-10",
+      "enrollment": 420
+    },
+    {
+      "nctId": "NCT07576452",
+      "title": "FirST Lines of Biologics in pAtients With ulceRaTivE Colitis: a Randomised Controlled Trial",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University Hospital, Clermont-Ferrand",
+      "startedOn": "2026-12",
+      "completesOn": "2030-12",
+      "enrollment": 240
+    },
+    {
+      "nctId": "NCT07577856",
+      "title": "A Study of JNJ-78934804 in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2026-05",
+      "completesOn": "2030-10",
+      "enrollment": 644
+    },
+    {
+      "nctId": "NCT07582458",
+      "title": "Modafinil for Debilitating Fatigue in Quiescent Inflammatory Bowel Disease MODIFI-IBD Trial)",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Radboud University Medical Center",
+      "startedOn": "2026-08",
+      "completesOn": "2027-06",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07590271",
+      "title": "Research on the Whole Process of AI Intelligent Management System for the Diagnosis and Treatment of Inflammatory Bowel Diseases",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Taichung Veterans General Hospital",
+      "startedOn": "2026-06",
+      "completesOn": "2027-12",
+      "enrollment": 4500
+    },
+    {
+      "nctId": "NCT07590518",
+      "title": "VR Therapies for IBD",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Brennan Spiegel",
+      "startedOn": "2026-09",
+      "completesOn": "2027-07",
+      "enrollment": 76
+    },
+    {
+      "nctId": "NCT07591012",
+      "title": "Sodium Butyrate and Kluyveromyces Marxianus Supplementation in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University of Padova",
+      "startedOn": "2026-05",
+      "completesOn": "2027-03",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07593352",
+      "title": "Renal Dysfunction in Patients With Inflammatory Bowel Disease and the General Population (NEPHRO-IBD)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Państwowy Instytut Medyczny Ministerstwa Spraw Wewnętrznych i Administracji",
+      "startedOn": "2025-11",
+      "completesOn": "2026-12",
+      "enrollment": 6000
+    },
+    {
+      "nctId": "NCT07606339",
+      "title": "A Study of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Janssen-Cilag Pharma GmbH",
+      "startedOn": "2026-06",
+      "completesOn": "2029-06",
+      "enrollment": 35
+    },
+    {
+      "nctId": "NCT07609810",
+      "title": "Palmitoylethanolamide in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Ain Shams University",
+      "startedOn": "2026-08",
+      "completesOn": "2029-02",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07619547",
+      "title": "Longitudinal Immunophenotyping of Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+      "startedOn": "2026-11",
+      "completesOn": "2036-06",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07619638",
+      "title": "AIM-IBD: A Microbiome-Targeted Supplement in Mild-to-Moderate Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "ENBIOSIS BIOTECHNOLOGIES",
+      "startedOn": "2026-10",
+      "completesOn": "2028-04",
+      "enrollment": 162
+    },
+    {
+      "nctId": "NCT07621783",
+      "title": "Leucine-rich α2-glycoprotein Correlation With Clinical, Endoscopic and Histological Disease Activity of IBD in a EuRopean Context",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Imelda GI Clinical Research Center",
+      "startedOn": "2026-05",
+      "completesOn": "2026-12",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07632573",
+      "title": "A Phase I Study to Evaluate the Safety/Tolerability of BDHK-2009 Tablets in Healthy Adult",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Benethera (Shaoxing) Biotechnology Co., Ltd.",
+      "startedOn": "2026-05",
+      "completesOn": "2027-02",
+      "enrollment": 68
+    },
+    {
+      "nctId": "NCT07636304",
+      "title": "VIBRANT-IBD: Brain Effects of Non-Invasive Vagus Nerve Stimulation in IBD Remission",
+      "phase": "1",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "University of Gdansk",
+      "startedOn": "2026-08",
+      "completesOn": "2027-05",
+      "enrollment": 15
+    },
+    {
+      "nctId": "NCT07637045",
+      "title": "Urinary PGE-MUM as a Marker for Ulcerative Colitis Activity",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-08",
+      "completesOn": "2027-06",
+      "enrollment": 114
+    },
+    {
+      "nctId": "NCT07640659",
+      "title": "Using Breath Tests to Study Gut Sulfur Changes During Dietary Therapy",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of British Columbia",
+      "startedOn": "2026-06",
+      "completesOn": "2029-12",
+      "enrollment": 45
+    },
+    {
+      "nctId": "NCT07644117",
+      "title": "Individualizing Anti-TNF Therapy in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Shmuel Kivity, MD",
+      "startedOn": "2025-01",
+      "completesOn": "2028-12",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07646223",
+      "title": "Vancomycin Efficacy in Response to Dysbiosis in Atypical Colitis",
+      "phase": "2",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Tampere University Hospital",
+      "startedOn": "2026-10",
+      "completesOn": "2035-12",
+      "enrollment": 140
+    },
+    {
+      "nctId": "NCT07647640",
+      "title": "Prospective Evaluation of Flare Detection in IBD With Digital Biomarkers: Bring Your Own Device Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Maastricht University Medical Center",
+      "startedOn": "2026-08",
+      "completesOn": "2027-12",
+      "enrollment": 600
+    },
+    {
+      "nctId": "NCT07650942",
+      "title": "Hemay005 for the Treatment of Chinese Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Ganzhou Hemay Pharmaceutical Co., Ltd",
+      "startedOn": "2026-08",
+      "completesOn": "2029-02",
+      "enrollment": 360
+    },
+    {
+      "nctId": "NCT07652294",
+      "title": "Long-term Safety and Efficacy of Multiple Long-acting Antibodies Alone and in Combinations for IBD",
+      "phase": "2",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Spyre Therapeutics, Inc.",
+      "startedOn": "2026-06",
+      "completesOn": "2030-01",
+      "enrollment": 645
+    },
+    {
+      "nctId": "NCT07654751",
+      "title": "A Remotely Conducted Study to Assess Concentration of TREMFYA in Breast Milk of Lactating Women Who Are Receiving TREMFYA Therapeutically",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "Janssen Research & Development, LLC",
+      "startedOn": "2026-08",
+      "completesOn": "2027-08",
+      "enrollment": 10
+    },
+    {
+      "nctId": "NCT07662902",
+      "title": "Ulcerative Colitis Permeability",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "University Hospital Dubrava",
+      "startedOn": "2025-12",
+      "completesOn": "2027-05",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07663201",
+      "title": "Cardiovascular Risk in Patients With IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "IRCCS Policlinico S. Donato",
+      "startedOn": "2026-09",
+      "completesOn": "2029-12",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT07665294",
+      "title": "Combination CurQD and Vedolizumab in Ulcerative Colitis",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Ryan C Ungaro",
+      "startedOn": "2026-10",
+      "completesOn": "2027-06",
+      "enrollment": 160
+    },
+    {
+      "nctId": "NCT07665723",
+      "title": "An Early-Stage Study in Multiple Clinics of How Afimkibart May Affect the Body's Processing of Medicines That Rely on Cytochrome P450 Enzymes in Participants With Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Hoffmann-La Roche",
+      "startedOn": "2026-06",
+      "completesOn": "2030-12",
+      "enrollment": 25
+    },
+    {
+      "nctId": "NCT07670975",
+      "title": "Resting Energy Expenditure in Pediatric Patients With Inflammatory Bowel Disease (REE-MICI)",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Azienda Ospedaliera SS. Antonio e Biagio e Cesare Arrigo di Alessandria",
+      "startedOn": "2025-05",
+      "completesOn": "2027-11",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07671313",
+      "title": "Online Pain Education for Crohn's Disease and Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Cedars-Sinai Medical Center",
+      "startedOn": "2026-11",
+      "completesOn": "2027-09",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07682038",
+      "title": "Retrospective Observational Multicenter Study on the Treatment Patterns, Extra-Intestinal Manifestations, Resource Utilisation, and Outcomes of Patients With Inflammatory Bowel Disease in Dutch Hospitals",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "LOGEX",
+      "startedOn": "2026-08",
+      "completesOn": "2027-06",
+      "enrollment": 3500
+    },
+    {
+      "nctId": "NCT07686081",
+      "title": "Study to Evaluate the Efficacy and Safety of Ponesimod (VSP-128) in Patients With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Vanda Pharmaceuticals",
+      "startedOn": "2026-09",
+      "completesOn": "2029-08",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07686406",
+      "title": "IBD Biomarker Discovery and Validation Platform",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Sixth Affiliated Hospital, Sun Yat-sen University",
+      "startedOn": "2022-01",
+      "completesOn": "2028-12",
+      "enrollment": 6000
+    },
+    {
+      "nctId": "NCT07686757",
+      "title": "INSIGHT-IBD Pragmatic Study",
+      "phase": "4",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Specialty Networks Research.",
+      "startedOn": "2026-08",
+      "completesOn": "2028-06",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT07691138",
+      "title": "Stopping PPI Therapy in Inactive IBD",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "University of Nottingham",
+      "startedOn": "2026-11",
+      "completesOn": "2027-07",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT07692165",
+      "title": "A Phase Ib/IIa Study of INT-210 Capsules in Participants With Active Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Innatus Therapeutics (Shanghai) Co., Ltd.",
+      "startedOn": "2026-06",
+      "completesOn": "2028-06",
+      "enrollment": 24
+    },
+    {
+      "nctId": "NCT07694609",
+      "title": "Integrated Clinical-Occupational Management for Workers With Chronic Noncommunicable Diseases",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+      "startedOn": "2026-04",
+      "completesOn": "2028-04",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07697456",
+      "title": "Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2026-07",
+      "completesOn": "2031-10",
+      "enrollment": 2000
+    },
+    {
+      "nctId": "NCT07700446",
+      "title": "Efficacy of Upadacitinib Re-induction Therapy in Patients With Ulcerative Colitis Who Lost Response to 30 mg Maintenance Dose",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+      "startedOn": "2026-11",
+      "completesOn": "2030-04",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07705126",
+      "title": "A National Multicenter Study of Etrasimod for the Treatment of Patients With Active UC",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Tang-Du Hospital",
+      "startedOn": "2026-07",
+      "completesOn": "2028-06",
+      "enrollment": 500
+    },
+    {
+      "nctId": "NCT07710287",
+      "title": "Evaluation of the Accuracy of Immunostaining of Claudin 2 to Detect Active or Inactive Inflammation in Endoscopic Biopsies of IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "IRCCS Policlinico S. Donato",
+      "startedOn": "2025-02",
+      "completesOn": "2027-09",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07718529",
+      "title": "Safety and Efficacy of a STOPping Strategy Versus Classical Maintenance Dose of JAK Inhibitors in Deep Remission Patients With Ulcerative Colitis",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assistance Publique Hopitaux De Marseille",
+      "startedOn": "2027-01",
+      "completesOn": "2031-01",
+      "enrollment": 224
+    },
+    {
+      "nctId": "NCT07719426",
+      "title": "Characterization of Colorectal Dysplasic Lesions and Stratification of Their Evolving Risk in Inflammatory Bowel Disease Patients: a Prospective, Observational and Multicenter Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives",
+      "startedOn": "2026-09",
+      "completesOn": "2033-09",
+      "enrollment": 800
+    },
+    {
+      "nctId": "NCT07721441",
+      "title": "Predictive Efficacy of Fecal Calprotectin Assay by Magnetic Particle Chemiluminescence for Mucosal Healing in Moderate-to-Severe Ulcerative Colitis Patients Undergoing Initial Biologic Therapy（PRECAL）",
+      "phase": "n/a",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Tang-Du Hospital",
+      "startedOn": "2026-06",
+      "completesOn": "2027-10",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07721987",
+      "title": "Development and External Validation of a Machine Learning Model for Pre-Endoscopic Prediction of Montreal Disease Extent (E1/E2/E3) in Ulcerative Colitis Using Symptoms, Signs, and Laboratory Tests: A Multicenter Retrospective Observational Study",
+      "phase": "n/a",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Beijing University of Chinese Medicine",
+      "startedOn": "2015-11",
+      "completesOn": "2027-09",
+      "enrollment": 1500
+    },
+    {
+      "nctId": "NCT07724990",
+      "title": "A Specific Probiotic in thE MOdulation of Gut Microbiota of patieNts With Mild-to-modErate Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Catholic University of the Sacred Heart",
+      "startedOn": "2025-05",
+      "completesOn": "2027-05",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT07726888",
+      "title": "Efficacy and Safety of Guselkumab in Patients With Moderate-to-Severe Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Second Affiliated Hospital of Wenzhou Medical University",
+      "startedOn": "2026-07",
+      "completesOn": "2028-12",
+      "enrollment": 97
+    },
+    {
+      "nctId": "NCT07740499",
+      "title": "TOLerogenic Potential of Hematopoietic Stem and Progenitor Cells and Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "IRCCS San Raffaele",
+      "startedOn": "2026-10",
+      "completesOn": "2029-11",
+      "enrollment": 80
+    },
+    {
+      "nctId": "NCT07742410",
+      "title": "The Fecal Immunoassay Occult Blood Test Combined With Calprotectin Sequential Linkage Imaging Endoscopy Screening Strategy for Monitoring Tumor Changes Associated With Long-duration Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Qilu Hospital of Shandong University",
+      "startedOn": "2026-07",
+      "completesOn": "2029-12",
+      "enrollment": 250
+    },
+    {
+      "nctId": "NCT07744646",
+      "title": "Alpha-0261 Tablets for Moderate-to-Severe Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "The First Affiliated Hospital of Anhui Medical University",
+      "startedOn": "2026-08",
+      "completesOn": "2027-03",
+      "enrollment": 10
+    },
+    {
+      "nctId": "NCT07746765",
+      "title": "A Study of Continued Use of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis in Real World Setting",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Janssen Sciences Ireland UC",
+      "startedOn": "2026-11",
+      "completesOn": "2029-11",
+      "enrollment": 35
+    },
+    {
+      "nctId": "NCT07747155",
+      "title": "A Study to Evaluate the Efficacy, Safety, Tolerability and Pharmacokinetics of PTT-621 in Patients With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Pyrotech Therapeutics, Inc.",
+      "startedOn": "2026-08",
+      "completesOn": "2028-06",
+      "enrollment": 40
+    },
+    {
+      "nctId": "NCT07747467",
+      "title": "A Study to Investigate the Safety and Tolerability of Multiple Study Interventions in Participants With Moderate to Severe Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "GlaxoSmithKline",
+      "startedOn": "2026-09",
+      "completesOn": "2029-03",
+      "enrollment": 8
+    },
+    {
+      "nctId": "NCT07747480",
+      "title": "A Sub Study to Investigate the Safety and Tolerability of Aletekitug in Participants With Moderate To Severe Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "GlaxoSmithKline",
+      "startedOn": "2026-09",
+      "completesOn": "2028-03",
+      "enrollment": 16
+    },
+    {
+      "nctId": "NCT07749768",
+      "title": "A Study to Investigate the Safety, Tolerability, and Pharmacokinetics of ONO-6414 Administered Orally in Healthy Adult Participants and Patients With Active Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Ono Pharmaceutical Co., Ltd.",
+      "startedOn": "2026-08",
+      "completesOn": "2028-01",
+      "enrollment": 90
+    },
+    {
+      "nctId": "NCT07751081",
+      "title": "Evaluation of the Effects of Colipral on Microbiota Gut Composition in Patients Presenting With Ulcerative Colitis During Remission Phase and Functional Disorders",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of Padova",
+      "startedOn": "2026-09",
+      "completesOn": "2028-03",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07752446",
+      "title": "Mediterranean Diet and Time-Restricted Feeding in Ulcerative Colitis Remission",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Pontificia Universidad Catolica de Chile",
+      "startedOn": "2026-04",
+      "completesOn": "2027-06",
+      "enrollment": 45
+    },
+    {
+      "nctId": "NCT07755241",
+      "title": "A Study of AC-101 Tablets in Patients With Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Accro Bioscience (Suzhou) Limited",
+      "startedOn": "2026-09",
+      "completesOn": "2028-02",
+      "enrollment": 153
+    },
+    {
+      "nctId": "NCT07758101",
+      "title": "A Study to Evaluate the Safety of SHR-7590 in Chinese Healthy Participants and in Patients With Moderate-to-severe Inflammatory Bowel Disease",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Guangdong Hengrui Pharmaceutical Co., Ltd",
+      "startedOn": "2026-08",
+      "completesOn": "2029-04",
+      "enrollment": 88
+    },
+    {
+      "nctId": "NCT07758335",
+      "title": "The Efficacy of Lactobacillous Probiotic and Trace Elements in the Management of Ulcerative Colitis Patients the Patients Will be Recruited From Outpatient Clinic of Inflammatory Bowel Disease (IBD) of the National Hepatology and Tropical Medicine Research Institute NHTMRI, Cairo, Egypt",
+      "phase": "4",
+      "status": "RECRUITING",
+      "sponsor": "National Hepatology & Tropical Medicine Research Institute",
+      "startedOn": "2025-07",
+      "completesOn": "2027-06",
+      "enrollment": 132
+    },
+    {
+      "nctId": "NCT07760831",
+      "title": "A Trial of HRS-7085 Tablets in Patients With Moderate to Severe Active Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Jiangsu HengRui Medicine Co., Ltd.",
+      "startedOn": "2026-08",
+      "completesOn": "2027-09",
+      "enrollment": 8
+    },
+    {
+      "nctId": "NCT07767370",
+      "title": "ND-12 Combined With H-6 for Adult Chronic Inflammatory Diarrhea",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "The Second Hospital of Nanjing Medical University",
+      "startedOn": "2026-07",
+      "completesOn": "2028-08",
+      "enrollment": 36
+    },
+    {
+      "nctId": "NCT07768254",
+      "title": "A Study to Evaluate the Safety, Tolerability, PK and Preliminary Efficacy of HX15001 Combined With Etrasimod in Moderate-severe Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Helixon Biotechnology (Suzhou) Co., Ltd",
+      "startedOn": "2026-09",
+      "completesOn": "2028-04",
+      "enrollment": 32
+    },
+    {
+      "nctId": "NCT07773948",
+      "title": "ASAPP Study - Topical 5-ASA as Prophylaxis for Pouchitis in Ulcerative Colitis Patients After Pelvic Pouch Surgery",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University Hospital, Linkoeping",
+      "startedOn": "2027-04",
+      "completesOn": "2031-03",
+      "enrollment": 110
+    },
+    {
+      "nctId": "NCT07775352",
+      "title": "Intestinal Ultrasound Guided Management in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Mahidol University",
+      "startedOn": "2026-03",
+      "completesOn": "2028-03",
+      "enrollment": 137
+    },
+    {
+      "nctId": "NCT07781215",
+      "title": "E-nose in Evaluating Colitis Activity",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Tampere University Hospital",
+      "startedOn": "2026-08",
+      "completesOn": "2036-12",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07782242",
+      "title": "Comaprison of Efficacy and Safety Between Etrasimod vs Mesalazine in Chinese Adults With Active UC",
+      "phase": "4",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Sir Run Run Shaw Hospital",
+      "startedOn": "2026-07",
+      "completesOn": "2027-12",
+      "enrollment": 320
+    },
+    {
+      "nctId": "NCT07786389",
+      "title": "Seaweed Extract (Fucoidan) for Gut Inflammation in Ulcerative Colitis",
+      "phase": "combined",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Allama Iqbal Medical College",
+      "startedOn": "2026-08",
+      "completesOn": "2027-12",
+      "enrollment": 90
+    },
+    {
+      "nctId": "NCT07788131",
+      "title": "Inflammatory Biomarkers and Disease Activity in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-09",
+      "completesOn": "2027-10",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07791862",
+      "title": "Familial Inflammatory Bowel Disease Early Risk",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Seattle Children's Hospital",
+      "startedOn": "2026-03",
+      "completesOn": "2036-02",
+      "enrollment": 7000
+    },
+    {
+      "nctId": "NCT07796568",
+      "title": "Virtual Group Therapy for IBD Patients With Anxiety and Depression",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of Chicago",
+      "startedOn": "2026-09",
+      "completesOn": "2027-06",
+      "enrollment": 16
+    },
+    {
+      "nctId": "NCT07797998",
+      "title": "Association of Diet and IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-10",
+      "completesOn": "2028-10",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07799428",
+      "title": "Bacillus Probiotic Spores in Supporting the Treatment of Chronic Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Anabio R&D",
+      "startedOn": "2026-09",
+      "completesOn": "2027-10",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07799506",
+      "title": "Accurately Profiling the Changes and Functions of Key Microflora in the Whole Intestinal Microenvironment Based on the Visual Sampling Capsule Endoscopy in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Changhai Hospital",
+      "startedOn": "2026-09",
+      "completesOn": "2028-09",
+      "enrollment": 250
+    },
+    {
+      "nctId": "NCT07804511",
+      "title": "Adapted Physical Activity for Persistent Fatigue in Patients With Inflammatory Bowel Disease in Remission",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University Hospital, Grenoble",
+      "startedOn": "2027-06",
+      "completesOn": "2030-02",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07814274",
+      "title": "Prospective Intestinal Ultrasound Study for Artificial Intelligence Algorithm Development",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of British Columbia",
+      "startedOn": "2026-09",
+      "completesOn": "2027-02",
+      "enrollment": 95
+    },
+    {
+      "nctId": "NCT07814456",
+      "title": "Fecal Microbiota Transplantation for Ulcerative Colitis Using Dai and Han Donors",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "First Affiliated Hospital of Kunming Medical University",
+      "startedOn": "2026-02",
+      "completesOn": "2029-12",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07818473",
+      "title": "Conventional vs Biologic Therapy in Pediatric IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-09",
+      "completesOn": "2028-01",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07819799",
+      "title": "Safety, Tolerability and PK of ATTO 1091 in Healthy Adult Volunteers and Patients With Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Attovia Therapeutics Inc",
+      "startedOn": "2026-12",
+      "completesOn": "2028-07",
+      "enrollment": 96
+    },
+    {
+      "nctId": "NCT07820046",
+      "title": "Nitazoxanide as Adjunct Therapy in Mild-to-Moderate Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2026-10",
+      "completesOn": "2027-06",
+      "enrollment": 44
+    },
+    {
+      "nctId": "NCT07824726",
+      "title": "Ex Vivo Comparison Of Combination Versus Single Therapeutic Pathway Inhibition In Human Intestinal Mucosa From Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "PhoenixLAB srls",
+      "startedOn": "2026-10",
+      "completesOn": "2026-10",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT07828886",
+      "title": "Immune Aging and Advanced Therapy Outcomes in Older Adults With IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "First Affiliated Hospital, Sun Yat-Sen University",
+      "startedOn": "2026-10",
+      "completesOn": "2030-09",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT07834515",
+      "title": "Phase 1b Clinical Study in Patients With Active Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Thetis Pharmaceuticals LLC",
+      "startedOn": "2026-09",
+      "completesOn": "2027-08",
+      "enrollment": 24
+    },
+    {
+      "nctId": "NCT07845487",
+      "title": "A Trial to Investigate PALI-2108 Versus Placebo in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Palisade Bio",
+      "startedOn": "2026-08",
+      "completesOn": "2028-06",
+      "enrollment": 204
+    },
+    {
+      "nctId": "NCT07846683",
+      "title": "A Study to Assess the Efficacy and Safety of Subcutaneous Induction Therapy With Afimkibart in Participants With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "3",
+      "status": "RECRUITING",
+      "sponsor": "Hoffmann-La Roche",
+      "startedOn": "2026-11",
+      "completesOn": "2030-12",
+      "enrollment": 350
+    },
+    {
+      "nctId": "NCT07848737",
+      "title": "A Real-World Study of Guselkumab Persistence and Effectiveness in Participants With Crohn's Disease or Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Janssen-Cilag, S.A.",
+      "startedOn": "2026-11",
+      "completesOn": "2029-10",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07851207",
+      "title": "A Study to Assess Guselkumab in Participants With Moderate-to-Severe Inflammatory Bowel Disease in Real Life Italian Setting",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Janssen-Cilag Ltd.",
+      "startedOn": "2026-10",
+      "completesOn": "2029-07",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07855055",
+      "title": "Early Changes in Inflammatory Indices and Healing in IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-09",
+      "completesOn": "2028-02",
+      "enrollment": 138
+    },
+    {
+      "nctId": "NCT07857447",
+      "title": "The Effects of a Modified Mediterranean Diet on Ulcerative Colitis Patients",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University Hospital Sestre Milosrdnice",
+      "startedOn": "2026-10",
+      "completesOn": "2027-12",
+      "enrollment": 62
+    },
+    {
+      "nctId": "NCT07869225",
+      "title": "A Phase I, Randomized, Double-Blind, Placebo-Controlled Study of EQ504 in Single and Multiple Ascending Doses in Healthy Volunteers",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Equillium",
+      "startedOn": "2026-10",
+      "completesOn": "2027-05",
+      "enrollment": 70
+    },
+    {
+      "nctId": "NCT07871669",
+      "title": "Efficacy and Safety of TRA16 Administered Orally in Patients With Enteric Hyperoxaluria (EH).",
+      "phase": "2",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Wuhan Kangfude Urolithiasis Research Institute Co., Ltd.",
+      "startedOn": "2027-03",
+      "completesOn": "2028-04",
+      "enrollment": 30
+    },
+    {
+      "nctId": "NCT07877636",
+      "title": "Objective Disease Control and Treatment Strategies in Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "First Affiliated Hospital, Sun Yat-Sen University",
+      "startedOn": "2026-11",
+      "completesOn": "2031-12",
+      "enrollment": 1000
+    },
+    {
+      "nctId": "NCT07877649",
+      "title": "Longitudinal Registry of Difficult-to-Treat Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "First Affiliated Hospital, Sun Yat-Sen University",
+      "startedOn": "2026-11",
+      "completesOn": "2032-12",
+      "enrollment": 2000
+    },
+    {
+      "nctId": "NCT07878026",
+      "title": "Oral Aeromonas sp. MTB Phage Therapy for Pouchitis in Patients With Ulcerative Colitis (UC)",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Jinling Hospital, China",
+      "startedOn": "2027-01",
+      "completesOn": "2029-10",
+      "enrollment": 12
+    },
+    {
+      "nctId": "NCT07888023",
+      "title": "Validation and Clinical Impact of GLIM Criteria in Patients With Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-11",
+      "completesOn": "2027-12",
+      "enrollment": 210
+    },
+    {
+      "nctId": "NCT07900945",
+      "title": "Study of Single and Multiple Ascending Doses of CM551 in Healthy Participants",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Keymed Biosciences Co.Ltd",
+      "startedOn": "2026-10",
+      "completesOn": "2027-09",
+      "enrollment": 48
+    },
+    {
+      "nctId": "NCT07913347",
+      "title": "Safety, Dosage, and Microbiome Engraftment Study of MGT-006 for Ulcerative Colitis (ROOT Study)",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Metagen Therapeutics, Inc.",
+      "startedOn": "2026-07",
+      "completesOn": "2028-09",
+      "enrollment": 54
+    },
+    {
+      "nctId": "NCT07916493",
+      "title": "Effects of Different Physical Activity Strategies on Disease Activity of IBD Patients",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Szeged University",
+      "startedOn": "2026-11",
+      "completesOn": "2027-02",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07916727",
+      "title": "Specific and Novel Approaches to Care of Inflammatory Bowel Disease During Pregnancy: the PREGO Study",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Austin Health",
+      "startedOn": "2026-04",
+      "completesOn": "2028-03",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07920367",
+      "title": "Non-Invasive Biomarker Monitoring in UC on Biologics",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "University Hospitals Coventry and Warwickshire NHS Trust",
+      "startedOn": "2026-12",
+      "completesOn": "2028-01",
+      "enrollment": 99
+    },
+    {
+      "nctId": "NCT07923383",
+      "title": "An Open-label, DDI Study to Investigate the Effects of Duvakitug on the PK of Selected Cytochrome P450 Substrates",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Sanofi",
+      "startedOn": "2026-11",
+      "completesOn": "2028-08",
+      "enrollment": 25
+    },
+    {
+      "nctId": "NCT07932691",
+      "title": "Phase I Trial of Subcutaneous VDJ010 In Healthy Subjects and Patients With Ulcerative Colitis",
+      "phase": "1",
+      "status": "RECRUITING",
+      "sponsor": "Beijing VDJBio Co., LTD.",
+      "startedOn": "2024-08",
+      "completesOn": "2028-12",
+      "enrollment": 48
+    },
+    {
+      "nctId": "NCT07941921",
+      "title": "Urgency in UC Patients With or Without Mucosal Healing",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Gerhard Rogler",
+      "startedOn": "2026-11",
+      "completesOn": "2027-12",
+      "enrollment": 280
+    },
+    {
+      "nctId": "NCT07944404",
+      "title": "Prophylactic Phasix™ Mesh for Incisional Hernia Prevention in IBD Surgery: A Prospective Multicenter Study",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "IRCCS Azienda Ospedaliero-Universitaria di Bologna",
+      "startedOn": "2026-12",
+      "completesOn": "2029-12",
+      "enrollment": 150
+    },
+    {
+      "nctId": "NCT07956013",
+      "title": "nVNS Trial in UC-IBS Overlap Patients",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of California, Los Angeles",
+      "startedOn": "2027-01",
+      "completesOn": "2031-01",
+      "enrollment": 200
+    },
+    {
+      "nctId": "NCT07956949",
+      "title": "A Phase 1b Study Evaluating ABBV-319 in Participants With Advanced Therapy Experienced, Moderately to Severely Active Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2026-12",
+      "completesOn": "2030-01",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT07958756",
+      "title": "A Clinical Feasibility Study of Falcarinol- and Falcarindiol-Rich Carrot Juice as Treatment for Chronic Pouchitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Odense University Hospital",
+      "startedOn": "2026-12",
+      "completesOn": "2027-05",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT07958899",
+      "title": "Characterization of Alternative Holobiont States in Ulcerative Colitis to Pave the Way for Innovative Treatment Strategies",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris",
+      "startedOn": "2026-12",
+      "completesOn": "2029-06",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07958977",
+      "title": "Family-Based Mediterranean Diet Intervention in First-Degree Relatives of Children With IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Sheba Medical Center",
+      "startedOn": "2026-11",
+      "completesOn": "2027-10",
+      "enrollment": 100
+    },
+    {
+      "nctId": "NCT07959666",
+      "title": "Gut Microbiota in Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Assiut University",
+      "startedOn": "2026-11",
+      "completesOn": "2028-04",
+      "enrollment": 50
+    },
+    {
+      "nctId": "NCT07964424",
+      "title": "Predicting Week-4 Non-response to 5-Aminosalicylic Acid in Moderate Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Union Hospital, Tongji Medical College, Huazhong University of Science and Technology",
+      "startedOn": "2026-08",
+      "completesOn": "2027-12",
+      "enrollment": 260
+    },
+    {
+      "nctId": "NCT07973797",
+      "title": "Advanced Therapies as First-Line Treatment for Inflammatory Bowel Disease",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Szeged University",
+      "startedOn": "2026-11",
+      "completesOn": "2030-11",
+      "enrollment": 300
+    },
+    {
+      "nctId": "NCT07975162",
+      "title": "Endoscopic Scoring Systems in IBD",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Szeged University",
+      "startedOn": "2026-08",
+      "completesOn": "2029-12",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT07975864",
+      "title": "Clinical Study to Evaluate Safety and Efficacy of Rupatadine as Adjunct Therapy in Patients With Ulcerative Colitis",
+      "phase": "combined",
+      "status": "RECRUITING",
+      "sponsor": "Tanta University",
+      "startedOn": "2026-11",
+      "completesOn": "2027-11",
+      "enrollment": 60
+    },
+    {
+      "nctId": "NCT07980570",
+      "title": "PEDIATRIC IBD VS EOE TRENDS",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Hospital Mutua de Terrassa",
+      "startedOn": "2026-12",
+      "completesOn": "2027-06",
+      "enrollment": 2000
+    },
+    {
+      "nctId": "NCT07982325",
+      "title": "A Study of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis in Korea",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Janssen Korea, Ltd., Korea",
+      "startedOn": "2026-11",
+      "completesOn": "2030-01",
+      "enrollment": 440
+    },
+    {
+      "nctId": "NCT07984795",
+      "title": "Microbiota Transplant Therapy for Active Ulcerative Colitis",
+      "phase": "2",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "University of Minnesota",
+      "startedOn": "2027-02",
+      "completesOn": "2031-08",
+      "enrollment": 120
+    },
+    {
+      "nctId": "NCT07986680",
+      "title": "Faecal Microbiota Transplantation as an Adjunct to Standard Therapy in Acute and Chronic Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Christian Lodberg Hvas",
+      "startedOn": "2026-12",
+      "completesOn": "2029-03",
+      "enrollment": 96
+    },
+    {
+      "nctId": "NCT07991165",
+      "title": "An International, Multicentre Clinical Study to Evaluate the Mechanism of Action of Granulocyte and Monocyte Apheresis (GMA) With Adacolumn® in Combination With Infliximab or Vedolizumab in Patients Diagnosed With Active Ulcerative Colitis",
+      "phase": "n/a",
+      "status": "RECRUITING",
+      "sponsor": "Adacyte Therapeutics SL",
+      "startedOn": "2026-09",
+      "completesOn": "2028-09",
+      "enrollment": 46
+    },
+    {
+      "nctId": "NCT07993622",
+      "title": "A Study to Assess Efficacy, Safety and Tolerability of DDY391 in Ulcerative Colitis",
+      "phase": "2",
+      "status": "RECRUITING",
+      "sponsor": "Novartis Pharmaceuticals",
+      "startedOn": "2026-12",
+      "completesOn": "2029-08",
+      "enrollment": 250
+    },
+    {
+      "nctId": "NCT07998094",
+      "title": "Biomarker Study of Targeted Advanced Therapies in Adults With Moderately to Severely Active Ulcerative Colitis",
+      "phase": "1",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "AbbVie",
+      "startedOn": "2026-12",
+      "completesOn": "2028-11",
+      "enrollment": 20
+    },
+    {
+      "nctId": "NCT08001825",
+      "title": "Fecal Host Gene Expression to Assess Disease Activity and Predict Response in IBD",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Shanghai 10th People's Hospital",
+      "startedOn": "2026-12",
+      "completesOn": "2027-09",
+      "enrollment": 260
+    },
+    {
+      "nctId": "NCT08003697",
+      "title": "Colorectal Cancer Screening Use and Modalities in Adults Aged 50-74 Years With Crohn's Disease Without Colonic Involvement or With Ulcerative Proctitis",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Central Hospital, Nancy, France",
+      "startedOn": "2026-12",
+      "completesOn": "2027-02",
+      "enrollment": 400
+    },
+    {
+      "nctId": "NCT08003710",
+      "title": "Colorectal Neoplasia Risk in Inflammatory Bowel Disease According to Primary Sclerosing Cholangitis Phenotype :",
+      "phase": "n/a",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Central Hospital, Nancy, France",
+      "startedOn": "2026-12",
+      "completesOn": "2027-03",
+      "enrollment": 500
+    }
+  ]
+}
