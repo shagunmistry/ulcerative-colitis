@@ -11,6 +11,7 @@ import {
   type Treatment,
 } from "@uc/sim";
 import { describeColon, montrealExtent } from "@uc/viz3d";
+import { PIPELINE_LINKS } from "@/lib/research/links";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -353,6 +354,47 @@ export function Simulator() {
           <p aria-live="polite" className="mt-2 text-center text-sm text-[var(--signal)]">
             {linkCopied ? "Link copied" : ""}
           </p>
+        </section>
+
+        <section className="panel p-5">
+          <h2 className="display text-2xl">Pipeline classes</h2>
+          <p className="mt-1 text-sm text-[var(--signal)]">
+            Experimental classes from the trials hub. Each chip switches on the closest stand-in the
+            simulator has — illustrative, not the real mechanism.
+          </p>
+          <ul className="mt-3 space-y-2">
+            {PIPELINE_LINKS.map((link) => {
+              const active = treatments.some((t) => t.id === link.therapy);
+              return (
+                <li key={link.mechanism} className="flex items-center gap-3">
+                  <button
+                    type="button"
+                    aria-pressed={active}
+                    title={link.note}
+                    aria-label={`${link.label}. ${link.note}`}
+                    onClick={() =>
+                      setTreatments((list) =>
+                        active
+                          ? list.filter((t) => t.id !== link.therapy)
+                          : [...list, { id: link.therapy, strength: DEFAULT_STRENGTH, startDay: START_DAY }],
+                      )
+                    }
+                    className="rounded-full border px-3 py-1 text-sm text-[var(--signal)] transition-colors"
+                    style={{ borderColor: "var(--signal)" }}
+                  >
+                    {active ? "● " : "○ "}
+                    {link.label}
+                  </button>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-[var(--source)] underline underline-offset-4 hover:no-underline"
+                  >
+                    trials ↗
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
         </section>
       </aside>
     </div>

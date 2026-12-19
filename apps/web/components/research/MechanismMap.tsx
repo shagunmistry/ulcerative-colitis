@@ -13,9 +13,11 @@ import {
   type MechanismMeta,
 } from "@uc/evidence";
 import { TrialCard } from "./TrialCard";
+import { PIPELINE_LINKS } from "@/lib/research/links";
 
 const META = new Map(MECHANISMS.map((m) => [m.id, m]));
 const NOTE = new Map(ANNOTATIONS.map((a) => [a.nctId, a.note]));
+const SIM_LINK = new Map(PIPELINE_LINKS.map((l) => [l.mechanism, l]));
 
 function Section({ meta, trials }: { meta: MechanismMeta; trials: ClinicalTrial[] }) {
   const topic = meta.topicAnchor ? TOPICS.find((t) => t.id === meta.topicAnchor) : undefined;
@@ -26,6 +28,15 @@ function Section({ meta, trials }: { meta: MechanismMeta; trials: ClinicalTrial[
       </h3>
       {meta.pipeline && meta.caveat && (
         <p className="mt-2 max-w-prose text-[var(--signal)]">{meta.caveat}</p>
+      )}
+      {SIM_LINK.has(meta.id) && (
+        <p className="mt-2 text-sm text-[var(--signal)]">
+          <Link href="/simulator" className="underline underline-offset-4 hover:no-underline">
+            Try an illustrative stand-in in the simulator
+          </Link>{" "}
+          — {SIM_LINK.get(meta.id)!.label.toLowerCase()}: the stand-in is a teaching model, not this
+          mechanism.
+        </p>
       )}
       {topic && (
         <p className="mt-2 text-sm">
