@@ -1,7 +1,7 @@
 # Datasets and model artifacts never enter git; only cards/ (model cards) are tracked.
-data/
+data/*
 !data/manifest.json
-models/
+models/*
 !models/.gitkeep
 !models/cards/
 __pycache__/

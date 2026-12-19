@@ -10,6 +10,10 @@ next-env.d.ts
 .DS_Store
 __pycache__/
 .venv/
-ml/data/
-ml/models/
+ml/data/*
+!ml/data/manifest.json
+ml/models/*
+!ml/models/cards/
+!ml/models/.gitkeep
 PUBLIC_2027_2028_Fellowship_RFP-3.pdf
+

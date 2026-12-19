@@ -1,0 +1,47 @@
+{
+  "$comment": "Public-dataset manifest. House rules: public datasets only (Kaggle/HF); every entry needs licence + citation + cohortNote. An entry whose licence cannot be verified is status:blocked (reason in cohortNote) and the trainer skips it.",
+  "datasets": [
+    {
+      "id": "hyper-kvasir",
+      "name": "HyperKvasir — gastrointestinal endoscopy image dataset",
+      "source": "kaggle",
+      "ref": "kelkalot/the-hyper-kvasir-dataset",
+      "licence": "CC BY 4.0 (per dataset license.txt: https://creativecommons.org/licenses/by/4.0/; research and educational use fully open)",
+      "citation": "Borgli, H., Thambawita, V., Smedsrud, P.H. et al. HyperKvasir: A comprehensive multi-class image dataset for gastrointestinal abnormality classification. Sci Data 7, 83 (2020). https://doi.org/10.1038/s41597-020-00622-y",
+      "cohortNote": "Adult gastrointestinal endoscopy patients (Bærum Hospital, Norway); includes labelled ulcerative-colitis severity classes (ulcerative-colitis-0-1/1-2/2-3, grades 1-3) alongside other findings, healthy controls and anatomical landmarks. Fully anonymised; no identifiable data.",
+      "expectedTarget": "ulcerative colitis severity grade (image class)",
+      "status": "ok"
+    },
+    {
+      "id": "gi-disease-clinical-tabular",
+      "name": "Gastrointestinal Disease Dataset (clinical tabular)",
+      "source": "kaggle",
+      "ref": "amanik000/gastrointestinal-disease-dataset",
+      "licence": "Unknown — the Kaggle page declares no licence",
+      "citation": "Kaggle user amanik000, 'Gastrointestinal Disease Dataset', https://www.kaggle.com/datasets/amanik000/gastrointestinal-disease-dataset (uploader-curated; no original publication given)",
+      "cohortNote": "blocked: no verifiable licence — the Kaggle listing declares licence 'Unknown' and the uploader provides no provenance or source publication, so data provenance and reuse rights cannot be confirmed. Tabular clinical-style records (history, lifestyle, genetic and lab indicators) with a Disease_Class target including ulcerative colitis; cohort composition is therefore also unverifiable. Trainer must skip.",
+      "expectedTarget": "Disease_Class",
+      "status": "blocked"
+    },
+    {
+      "id": "microbiome-uc-ibd",
+      "name": "Microbiome UC/IBD literature dataset (HMP2-derived text)",
+      "source": "hf",
+      "ref": "polejowska/microbiome-uc-ibd",
+      "licence": "None declared — Hugging Face dataset card and API report no licence",
+      "citation": "polejowska, 'microbiome-uc-ibd', Hugging Face, https://huggingface.co/datasets/polejowska/microbiome-uc-ibd; derived from published IBD gut-microbiome studies (e.g. HMP2/IBDMDB: Lloyd-Price et al., Nature 569, 655-662 (2019), https://doi.org/10.1038/s41586-019-1238-8)",
+      "cohortNote": "blocked: no verifiable licence — the HF dataset card declares no licence (API license field is null), so redistribution and reuse rights are unclear. Content is text extracted from publications about IBD/UC gut-microbiome cohorts (UC and Crohn's patients plus healthy controls from metagenomic studies). Trainer must skip.",
+      "status": "blocked"
+    },
+    {
+      "id": "human-gut-microbiome-atlas",
+      "name": "Human Gut Microbiome Atlas in IBD (HMP2 multi-omics)",
+      "source": "hf",
+      "ref": "QasimHussain/Human_Gut_Microbiome_Atlas",
+      "licence": "None declared — Hugging Face API reports no licence for this dataset",
+      "citation": "QasimHussain, 'Human_Gut_Microbiome_Atlas', Hugging Face, https://huggingface.co/datasets/QasimHussain/Human_Gut_Microbiome_Atlas; underlying data from Lloyd-Price et al., Nature 569, 655-662 (2019), https://doi.org/10.1038/s41586-019-1238-8 (HMP2/IBDMDB)",
+      "cohortNote": "blocked: no verifiable licence — the HF listing declares no licence and appears to be a re-upload of HMP2 (IBDMDB) species-abundance data; the original HMP2 data has its own DACC terms that are not restated here, so reuse rights for this copy cannot be confirmed. Cohort: longitudinal multi-omics gut metagenomic profiles of IBD (Crohn's and ulcerative-colitis) patients and controls over one year. Trainer must skip.",
+      "status": "blocked"
+    }
+  ]
+}

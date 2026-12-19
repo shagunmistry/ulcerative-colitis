@@ -84,9 +84,10 @@ On Vercel, set the project's root directory to `apps/web`.
 | `packages/evidence/data` | Committed snapshot data, refreshed by `pnpm fetch:trials` (and `pnpm fetch:whats-new`) |
 | `pipelines` | Scripts that check or fetch data |
 | `spec` | Open formats, starting with consent terms |
+| `ml` | Python workspace: public-dataset ML pipeline (fetch → train → card → export → lab); not wired into turbo |
 | `docs` | Design notes and the clinical review checklist |
 
-Planned, not yet built: a model lab. See `docs/superpowers`.
+Planned, not yet built: a model lab on top of `ml/`. See `docs/superpowers`.
 
 ## Data sources
 
