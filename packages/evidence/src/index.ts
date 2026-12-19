@@ -6,6 +6,7 @@ export * from "./links";
 export * from "./datasets";
 export * from "./topics";
 export * from "./papers";
+export * from "./eating";
 export * from "./search";
 export * from "./glossary";
 export * from "./reviewers";

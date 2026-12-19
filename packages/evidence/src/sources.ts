@@ -118,6 +118,13 @@ export const SOURCES: Source[] = [
   s("nissle-2004", "15479682", 2004, "Gut", "Maintaining remission of ulcerative colitis with the probiotic Escherichia coli Nissle 1917 is as effective as with standard mesalazine"),
   s("fmt-paramsothy", "28214091", 2017, "The Lancet", "Multidonor intensive faecal microbiota transplantation for active ulcerative colitis"),
   s("diet-meta-2026", "40797000", 2026, "Digestive Diseases and Sciences", "Efficacy of Whole-Food Based Anti-inflammatory Dietary Interventions in the Management of Ulcerative Colitis"),
+
+  // Eating guide
+  web("niddk-eating", `${NIDDK}/eating-diet-nutrition`, 2020, NIDDK_NAME, "Eating, Diet, & Nutrition for Ulcerative Colitis"),
+  web("ccuk-food", "https://www.crohnsandcolitis.org.uk/food", 2025, "Crohn's & Colitis UK", "Food and Crohn's or Colitis"),
+  s("ioibd-diet-2020", "32068150", 2020, "Clinical Gastroenterology and Hepatology", "Dietary Guidance From the International Organization for the Study of Inflammatory Bowel Diseases"),
+  s("fiber-qol-2021", "32445952", 2021, "Clinical Gastroenterology and Hepatology", "Low-Fat, High-Fiber Diet Reduces Markers of Inflammation and Dysbiosis and Improves Quality of Life in Patients With Ulcerative Colitis"),
+  s("diet-sr-2023", "37836478", 2023, "Nutrients", "Dietary Interventions in Ulcerative Colitis: A Systematic Review of the Evidence with Meta-Analysis"),
 ];
 
 export function getSource(id: string): Source {

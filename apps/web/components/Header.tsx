@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 const MENU = [
   { href: "/understand", label: "Understand" },
   { href: "/treatments", label: "Treatments" },
+  { href: "/eating", label: "Eating" },
   { href: "/simulator", label: "Simulator" },
   { href: "/data", label: "Data" },
   { href: "/journal", label: "Journal" },
