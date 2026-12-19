@@ -22,6 +22,12 @@ export default function Research() {
         Snapshot taken <span className="timecode">{snapshotDate()}</span>
       </p>
 
+      <p className="mt-6">
+        <Link href="/research/whats-new" className="button">
+          What&rsquo;s new this month
+        </Link>
+      </p>
+
       {count > 0 ? (
         <div className="mt-6 space-y-4">
           <p className="max-w-prose">

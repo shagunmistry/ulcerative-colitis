@@ -125,6 +125,16 @@ export const SOURCES: Source[] = [
   s("ioibd-diet-2020", "32068150", 2020, "Clinical Gastroenterology and Hepatology", "Dietary Guidance From the International Organization for the Study of Inflammatory Bowel Diseases"),
   s("fiber-qol-2021", "32445952", 2021, "Clinical Gastroenterology and Hepatology", "Low-Fat, High-Fiber Diet Reduces Markers of Inflammation and Dysbiosis and Improves Quality of Life in Patients With Ulcerative Colitis"),
   s("diet-sr-2023", "37836478", 2023, "Nutrients", "Dietary Interventions in Ulcerative Colitis: A Systematic Review of the Evidence with Meta-Analysis"),
+
+  // What's-new digest, December 2026 (from the fetch:whats-new shortlist)
+  s("whatsnew-astro-guselkumab", "43138782", 2026, "Journal of Crohn's & Colitis", "Efficacy and safety of subcutaneous guselkumab induction and maintenance therapy through 1 year in moderately to severely active ulcerative colitis: phase 3 ASTRO study results"),
+  s("whatsnew-stride3-map", "43198565", 2026, "The Lancet Gastroenterology & Hepatology", "Evidence for treatment targets in ulcerative colitis: a systematic review and evidence map informing STRIDE-III"),
+  s("whatsnew-fc-home-monitoring", "42336164", 2027, "Gastroenterology", "Proactive Fecal Calprotectin Home Monitoring in Ulcerative Colitis: Results of a Prospective Randomized Controlled Trial"),
+  s("whatsnew-gladiator-etrasimod", "42248437", 2027, "Clinical Gastroenterology and Hepatology", "The Efficacy and Safety of Etrasimod in Mildly to Moderately Active Ulcerative Colitis: Results From the Phase II GLADIATOR Trial"),
+  s("whatsnew-combo-upa-vedo", "42173298", 2027, "Clinical Gastroenterology and Hepatology", "Combined Upadacitinib and Vedolizumab as 8-Week Induction Therapy for Moderate-to-Severe Ulcerative Colitis: A Multicenter, Randomized Controlled Trial"),
+  s("whatsnew-nma-bio-exposed", "42429193", 2027, "European Journal of Gastroenterology & Hepatology", "Comparative efficacy of advanced therapies in biological-exposed ulcerative colitis - a network meta-analysis of randomized trials"),
+  s("whatsnew-fc-surrogate", "43161252", 2026, "Alimentary Pharmacology & Therapeutics", "Meta-Analysis: Bayesian Treatment-Level Association Between Faecal Calprotectin Target Attainment and Endoscopic Outcomes in Ulcerative Colitis"),
+  s("whatsnew-infection-review", "43154926", 2026, "Infectious Disease Clinics of North America", "Infectious Complications of Advanced Therapies in Crohn's Disease and Ulcerative Colitis: Risk Assessment and Mitigation Strategies"),
 ];
 
 export function getSource(id: string): Source {

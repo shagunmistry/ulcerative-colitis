@@ -12,6 +12,7 @@ export * from "./glossary";
 export * from "./reviewers";
 export * from "./pages";
 export * from "./review";
+export * from "./whatsnew";
 // content.ts also exports a `Trial` (narrative summary), so the trials snapshot
 // type is re-exported as `ClinicalTrial`; import `Trial` from "./trials" directly.
 export {
