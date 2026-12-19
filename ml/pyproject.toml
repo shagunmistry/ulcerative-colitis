@@ -10,6 +10,7 @@ dependencies = [
     "numpy",
     "huggingface_hub",
     "kagglehub",
+    "pillow>=13.0.0",
 ]
 
 [dependency-groups]
