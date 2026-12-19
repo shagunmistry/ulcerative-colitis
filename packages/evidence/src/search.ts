@@ -1,6 +1,7 @@
 import { DATASETS } from "./datasets";
 import { LINKS } from "./links";
 import { TOPICS, URGENT, topicHref } from "./topics";
+import { DRUGS, drugHref } from "./drugs";
 
 export interface Hit {
   title: string;
@@ -37,6 +38,19 @@ const INDEX = [
     hit: { title: t.title, href: topicHref(t), snippet: t.plain, kind: "topic" as const },
     title: fold(t.title),
     body: fold([t.title, t.plain, t.caveat, ...t.science].join(" ")),
+  })),
+  ...DRUGS.map((d) => ({
+    hit: { title: d.title, href: drugHref(d), snippet: d.onset.fact, kind: "topic" as const },
+    title: fold(d.title),
+    body: fold(
+      [
+        d.title,
+        d.onset.fact,
+        ...d.monitoring.map((m) => m.fact),
+        ...(d.tapering ? [d.tapering.fact] : []),
+        ...(d.vaccines ? [d.vaccines.fact] : []),
+      ].join(" "),
+    ),
   })),
   ...LINKS.map((l) => ({
     hit: { title: l.title, href: l.url, snippet: `${l.publisher}, ${l.kind}`, kind: "link" as const },

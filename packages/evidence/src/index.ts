@@ -1,4 +1,5 @@
 export * from "./sources";
+export * from "./drugs";
 export * from "./content";
 export * from "./medicines";
 export * from "./links";

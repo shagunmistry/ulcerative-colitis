@@ -92,6 +92,21 @@ export const SOURCES: Source[] = [
   s("elevate-etrasimod", "36871574", 2023, "The Lancet", "Etrasimod as induction and maintenance therapy for ulcerative colitis (ELEVATE)"),
   s("artemis-tulisokibart", "39321363", 2024, "New England Journal of Medicine", "Phase 2 Trial of Anti-TL1A Monoclonal Antibody Tulisokibart for Ulcerative Colitis"),
 
+  // Guidelines added for the per-drug guides
+  s("acg-2019", "30840605", 2019, "American Journal of Gastroenterology", "ACG Clinical Guideline: Ulcerative Colitis in Adults"),
+  s("aga-2020", "31945371", 2020, "Gastroenterology", "AGA Clinical Practice Guidelines on the Management of Moderate to Severe Ulcerative Colitis"),
+  s("bsg-2025", "40550582", 2025, "Gut", "British Society of Gastroenterology guidelines on inflammatory bowel disease in adults: 2025"),
+  s("core1-budesonide", "22892337", 2012, "Gastroenterology", "Once-Daily Budesonide MMX Extended-Release Tablets Induce Remission in Patients With Mild to Moderate Ulcerative Colitis: Results From the CORE I Study"),
+
+  // Drug pages and labels
+  web("nhs-mesalazine", "https://www.nhs.uk/medicines/mesalazine/", 2025, "NHS", "Mesalazine: a medicine to treat inflammatory bowel conditions including ulcerative colitis and Crohn's disease"),
+  web("nhs-sulfasalazine", "https://www.nhs.uk/medicines/sulfasalazine/", 2025, "NHS", "Sulfasalazine: a medicine for ulcerative colitis, Crohn's disease and rheumatoid arthritis"),
+  web("nhs-prednisolone", "https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/", 2025, "NHS", "Prednisolone: a steroid that treats swelling (inflammation) and can calm the immune system"),
+  web("nhs-adalimumab", "https://www.nhs.uk/medicines/adalimumab/", 2025, "NHS", "Adalimumab"),
+  web("fda-rinvoq", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095", 2026, "DailyMed (U.S. National Library of Medicine)", "Rinvoq (upadacitinib) prescribing information"),
+  web("fda-zeposia", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=93ce2fab-edfb-4804-8074-963071de51e4", 2026, "DailyMed (U.S. National Library of Medicine)", "Zeposia (ozanimod) prescribing information"),
+  web("fda-velsipity", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65171e4a-d136-4abc-b08c-c40c1b486ff6", 2026, "DailyMed (U.S. National Library of Medicine)", "Velsipity (etrasimod) prescribing information"),
+
   // 5-ASA and complementary approaches
   s("cochrane-5asa-induction", "32786164", 2020, "Cochrane Database of Systematic Reviews", "Oral 5-aminosalicylic acid for induction of remission in ulcerative colitis"),
   s("cochrane-5asa-maintenance", "32856298", 2020, "Cochrane Database of Systematic Reviews", "Oral 5-aminosalicylic acid for maintenance of remission in ulcerative colitis"),

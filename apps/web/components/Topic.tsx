@@ -1,11 +1,14 @@
 import {
   GLOSSARY,
   definitionSources,
+  drugsForTopic,
+  drugHref,
   getSource,
   linksFor,
   splitTerms,
   type Topic as TopicData,
 } from "@uc/evidence";
+import Link from "next/link";
 import { External } from "./External";
 import { Glossary } from "./Glossary";
 import { Cite } from "./Page";
@@ -29,6 +32,7 @@ function gloss(text: string): React.ReactNode {
 export function Topic({ topic }: { topic: TopicData }) {
   const links = linksFor(topic.id);
   const definitions = definitionSources([topic.plain, ...topic.science]).filter((id) => !topic.sourceIds.includes(id));
+  const guides = topic.group === "medicine" ? drugsForTopic(topic.id) : [];
   return (
     <article id={topic.id} className="grid scroll-mt-32 gap-x-10 gap-y-2 py-8 md:grid-cols-[16rem_1fr]">
       <div>
@@ -46,7 +50,7 @@ export function Topic({ topic }: { topic: TopicData }) {
             ))}
           </ul>
         </details>
-        <details className="border-t border-[var(--rule)]">
+        <details className="mt-4 border-t border-[var(--rule)]">
           <summary className={summary}>Sources and further reading</summary>
           <div className="pb-3">
             <Cite ids={topic.sourceIds} />
@@ -54,6 +58,20 @@ export function Topic({ topic }: { topic: TopicData }) {
               <>
                 <h4 className="slug mt-4">Definitions</h4>
                 <Cite ids={definitions} />
+              </>
+            )}
+            {guides.length > 0 && (
+              <>
+                <h4 className="slug mt-4">Full guide</h4>
+                <ul className="mt-1 space-y-1">
+                  {guides.map((drug) => (
+                    <li key={drug.id} className="text-sm">
+                      <Link href={drugHref(drug)} className="text-[var(--source)] underline-offset-4 hover:underline">
+                        {drug.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </>
             )}
             {links.length > 0 && (
