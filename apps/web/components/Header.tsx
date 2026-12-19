@@ -14,6 +14,7 @@ const MENU = [
   { href: "/journal", label: "Journal" },
   { href: "/tools/tracker", label: "Tools" },
   { href: "/about", label: "About" },
+  { href: "/research", label: "Research" },
   { href: "/search", label: "Search" },
 ];
 
