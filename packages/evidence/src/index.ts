@@ -12,3 +12,16 @@ export * from "./glossary";
 export * from "./reviewers";
 export * from "./pages";
 export * from "./review";
+// content.ts also exports a `Trial` (narrative summary), so the trials snapshot
+// type is re-exported as `ClinicalTrial`; import `Trial` from "./trials" directly.
+export {
+  ACTIVE_STATUSES,
+  PHASES,
+  activeTrials,
+  activeTrialsIn,
+  allTrials,
+  byPhase,
+  byPhaseIn,
+  snapshotDate,
+} from "./trials";
+export type { Trial as ClinicalTrial, Snapshot as TrialSnapshot } from "./trials";
