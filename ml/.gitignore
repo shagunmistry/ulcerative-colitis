@@ -1,0 +1,13 @@
+# Datasets and model artifacts never enter git; only cards/ (model cards) are tracked.
+data/
+!data/manifest.json
+models/
+!models/.gitkeep
+!models/cards/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+uv.lock
+.venv/
