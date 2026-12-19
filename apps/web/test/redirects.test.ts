@@ -15,8 +15,11 @@ describe("redirects", () => {
       ["/terms", "/disclaimer"],
       ["/resources/emergency", "/disclaimer"],
       ["/resources/:path*", "/"],
-      ["/tools/:path*", "/"],
     ]);
+  });
+
+  it("does not redirect /tools so real tools can ship", () => {
+    expect(REDIRECTS.some((r) => r.source.startsWith("/tools/"))).toBe(false);
   });
 
   it("is permanent and never chains", () => {

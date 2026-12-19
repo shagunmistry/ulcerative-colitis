@@ -8,5 +8,5 @@ export const REDIRECTS = [
   ...to("/understand", "/learn", "/learn/about-uc", "/learn/living-with-uc"),
   ...to("/treatments", "/learn/treatments"),
   ...to("/disclaimer", "/terms", "/resources/emergency"),
-  ...to("/", "/resources/:path*", "/tools/:path*"),
+  ...to("/", "/resources/:path*"),
 ];
