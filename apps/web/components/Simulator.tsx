@@ -1,10 +1,19 @@
 "use client";
 
-import { DEFAULT_SCENARIO, DEFAULT_STRENGTH, simulate, THERAPIES, type TherapyId, type Treatment } from "@uc/sim";
+import {
+  DEFAULT_SCENARIO,
+  DEFAULT_STRENGTH,
+  decodeScenario,
+  encodeScenario,
+  simulate,
+  THERAPIES,
+  type TherapyId,
+  type Treatment,
+} from "@uc/sim";
 import { describeColon, montrealExtent } from "@uc/viz3d";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { events, once } from "@/analytics";
 import { SIM_UI } from "@/simulator-settings";
 import { Mucosa } from "./Mucosa";
@@ -57,12 +66,67 @@ export function Simulator() {
   const [segment, setSegment] = useState<string | null>(null);
   // Counted once per visit, when someone first runs or changes the starting scenario.
   const [countRun] = useState(() => once(() => events.simulatorRun("default")));
+  const [linkCopied, setLinkCopied] = useState(false);
+
+  // Encoding of the URL param this component was mounted from (if any), so we
+  // only rewrite the address bar when the scenario actually moves away from it.
+  const sourceRef = useRef<string | null>(null);
 
   const days = DEFAULT_SCENARIO.days;
   const result = useMemo(
     () => simulate({ days, susceptibility, triggers: [{ day: triggerDay, size: triggerSize }], treatments }),
     [days, susceptibility, triggerDay, triggerSize, treatments],
   );
+
+  // On mount, adopt the scenario from ?s= if it decodes; garbage is ignored.
+  useEffect(() => {
+    const param = new URLSearchParams(window.location.search).get("s");
+    if (!param) return;
+    const decoded = decodeScenario(param);
+    if (!decoded) return;
+    setSusceptibility(decoded.susceptibility);
+    if (decoded.triggers.length > 0) {
+      setTriggerDay(decoded.triggers[0]!.day);
+      setTriggerSize(decoded.triggers[0]!.size);
+    }
+    setTreatments(decoded.treatments);
+    sourceRef.current = param;
+  }, []);
+
+  // Keep ?s= in sync (debounced) whenever the scenario state changes.
+  useEffect(() => {
+    const encoded = encodeScenario({
+      days,
+      susceptibility,
+      triggers: [{ day: triggerDay, size: triggerSize }],
+      treatments,
+    });
+    if (encoded === sourceRef.current) return;
+    const timer = setTimeout(() => {
+      window.history.replaceState(null, "", `?s=${encoded}`);
+      sourceRef.current = encoded;
+    }, 300);
+    return () => clearTimeout(timer);
+  }, [days, susceptibility, triggerDay, triggerSize, treatments]);
+
+  const share = async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+    } catch {
+      // Clipboard API unavailable (older browsers, insecure context): fall back.
+      const area = document.createElement("textarea");
+      area.value = window.location.href;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      document.execCommand("copy");
+      document.body.removeChild(area);
+    }
+    setLinkCopied(true);
+    setTimeout(() => setLinkCopied(false), 2500);
+  };
 
   useEffect(() => {
     if (!playing) return;
@@ -283,6 +347,12 @@ export function Simulator() {
           <button className="button mt-2 w-full" onClick={reset}>
             Reset everything
           </button>
+          <button className="button mt-2 w-full" onClick={share}>
+            Share this setup
+          </button>
+          <p aria-live="polite" className="mt-2 text-center text-sm text-[var(--signal)]">
+            {linkCopied ? "Link copied" : ""}
+          </p>
         </section>
       </aside>
     </div>

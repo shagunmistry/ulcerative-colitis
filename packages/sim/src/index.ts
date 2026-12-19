@@ -13,6 +13,8 @@
  *   E  extent: how far up the colon from the rectum
  */
 
+export { encodeScenario, decodeScenario } from "./scenario";
+
 export type TherapyId = "aminosalicylate" | "corticosteroid" | "cytokine" | "trafficking" | "microbial";
 
 export interface Treatment {
