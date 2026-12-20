@@ -1,3 +1,15 @@
+---
+license: cc-by-4.0
+library_name: sklearn
+tags:
+- medical-imaging
+- endoscopy
+- ulcerative-colitis
+- educational
+datasets:
+- hyper-kvasir
+---
+
 # Model Card: hyper-kvasir-baseline
 
 Logistic-regression baseline for gastrointestinal endoscopy images (pathological vs
