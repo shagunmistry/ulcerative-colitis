@@ -1,4 +1,4 @@
-import { getPage, getSource, sourceUrl } from "@uc/evidence";
+import { getPage, getSource, sourceUrl, LAST_CHECKED } from "@uc/evidence";
 import { External } from "./External";
 import { Helpful } from "./Helpful";
 import { ReviewBadge } from "./ReviewBadge";
@@ -7,12 +7,15 @@ export function Page({
   title,
   intro,
   content,
+  evidence = false,
   children,
 }: {
   title: string;
   intro: string;
   /** the page's path in PAGES, when it makes medical or scientific claims */
   content?: string;
+  /** pages that cite sources but are not (yet) tracked in PAGES: show the checked-on footer */
+  evidence?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -31,6 +34,12 @@ export function Page({
         </p>
       )}
       {content && <Helpful key={content} path={content} />}
+      {evidence && (
+        <p className="slug mt-12 text-[var(--ink-soft)]">
+          Checked against the cited sources on <span className="timecode">{LAST_CHECKED}</span>. Clinical review: not
+          done yet.
+        </p>
+      )}
     </div>
   );
 }

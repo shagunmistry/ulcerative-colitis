@@ -2,12 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { activeTrials, snapshotDate } from "@uc/evidence";
 import { Page } from "@/components/Page";
+import { ogImage } from "@/og-pages";
 
 export const metadata: Metadata = {
   title: "Research",
   openGraph: {
     title: "Ulcerative colitis research",
-    images: [{ url: "/og?title=Ulcerative%20colitis%20research", width: 1200, height: 630 }],
+    images: [ogImage("research")],
   },
 };
 

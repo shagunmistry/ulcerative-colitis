@@ -2,12 +2,13 @@ import { EATING, type EatingSection } from "@uc/evidence";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Cite, Page } from "@/components/Page";
+import { ogImage } from "@/og-pages";
 
 export const metadata: Metadata = {
   title: "Eating",
   openGraph: {
     title: "Eating with ulcerative colitis",
-    images: [{ url: "/og?title=Eating%20with%20ulcerative%20colitis", width: 1200, height: 630 }],
+    images: [ogImage("eating")],
   },
 };
 

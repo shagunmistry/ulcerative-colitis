@@ -376,7 +376,7 @@ export function Simulator() {
                       setTreatments((list) =>
                         active
                           ? list.filter((t) => t.id !== link.therapy)
-                          : [...list, { id: link.therapy, strength: DEFAULT_STRENGTH, startDay: START_DAY }],
+                          : [...list, { id: link.therapy, strength: DEFAULT_STRENGTH, startDay: SIM_UI.startDay }],
                       )
                     }
                     className="rounded-full border px-3 py-1 text-sm text-[var(--signal)] transition-colors"

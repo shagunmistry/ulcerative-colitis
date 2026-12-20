@@ -3,12 +3,13 @@ import Link from "next/link";
 import { DIGEST, getSource, sourceUrl, type Digest } from "@uc/evidence";
 import { External } from "@/components/External";
 import { Page } from "@/components/Page";
+import { ogImage } from "@/og-pages";
 
 export const metadata: Metadata = {
   title: "What's new",
   openGraph: {
     title: "What's new in ulcerative colitis research",
-    images: [{ url: "/og?title=What%27s%20new", width: 1200, height: 630 }],
+    images: [ogImage("whats-new")],
   },
 };
 

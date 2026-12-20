@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { External } from "@/components/External";
 import { Page } from "@/components/Page";
+import { ogImage } from "@/og-pages";
 
 const byId = new Map(DRUGS.map((d) => [d.id, d]));
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     title,
     openGraph: {
       title,
-      images: [{ url: `/og?title=${encodeURIComponent(title)}`, width: 1200, height: 630 }],
+      images: [ogImage("treatment")],
     },
   };
 }

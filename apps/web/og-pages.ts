@@ -3,6 +3,11 @@ export const OG_TITLES = {
   understand: "Understand ulcerative colitis",
   medicines: "Medicines for ulcerative colitis",
   other: "Supplements, microbes and diet",
+  eating: "Eating with ulcerative colitis",
+  research: "Ulcerative colitis research",
+  trials: "Active ulcerative colitis trials",
+  "whats-new": "What's new in UC research",
+  treatment: "How ulcerative colitis medicines work",
 } as const;
 
 export type OgPage = keyof typeof OG_TITLES;

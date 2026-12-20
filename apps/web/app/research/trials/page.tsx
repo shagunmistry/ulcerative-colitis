@@ -4,12 +4,13 @@ import { External } from "@/components/External";
 import { Page } from "@/components/Page";
 import { MechanismMap } from "@/components/research/MechanismMap";
 import { PhaseChart } from "@/components/research/PhaseChart";
+import { ogImage } from "@/og-pages";
 
 export const metadata: Metadata = {
   title: "Active trials",
   openGraph: {
     title: "Active ulcerative colitis trials",
-    images: [{ url: "/og?title=Active%20ulcerative%20colitis%20trials", width: 1200, height: 630 }],
+    images: [ogImage("trials")],
   },
 };
 
