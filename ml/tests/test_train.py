@@ -134,16 +134,19 @@ def test_load_real_dataset_from_zip(tmp_path):
     archive = tmp_path / "a.zip"
     with zipfile.ZipFile(archive, "w") as zf:
         for name in [
-            "x/hyper-kvasir/labeled-images/lower-gi-tract/normal-findings/n1.jpg",
-            "x/hyper-kvasir/labeled-images/lower-gi-tract/pathological-findings/p1.jpg",
-            "x/hyper-kvasir/labeled-images/other/landmarks/l1.jpg",  # must be skipped
+            "x/hyper-kvasir/labeled-images/lower-gi-tract/anatomical-landmarks/cecum/n1.jpg",
+            "x/hyper-kvasir/labeled-images/lower-gi-tract/quality-of-mucosal-views/bbps-0-1/q1.jpg",
+            "x/hyper-kvasir/labeled-images/lower-gi-tract/pathological-findings/polyps/p1.jpg",
+            "x/hyper-kvasir/labeled-images/lower-gi-tract/therapeutic-interventions/dyed-lifted-polyps/t1.jpg",  # skipped
+            "x/hyper-kvasir/labeled-images/upper-gi-tract/pathological-findings/esophagitis-a/u1.jpg",  # skipped
+            "x/hyper-kvasir/labeled-images/lower-gi-tract/other/landmarks/l1.jpg",  # skipped
         ]:
             buf = io.BytesIO()
             Image.new("RGB", (40, 40), (10, 200, 10)).save(buf, format="JPEG")
             zf.writestr(name, buf.getvalue())
     X, y = load_real_dataset(None, archive)
-    assert X.shape == (2, FEATURE_SIZE * FEATURE_SIZE + 2 * FEATURE_SIZE)
-    assert sorted(y.tolist()) == [0, 1]
+    assert X.shape == (3, FEATURE_SIZE * FEATURE_SIZE + 2 * FEATURE_SIZE)
+    assert sorted(y.tolist()) == [0, 0, 1]
 
 
 def test_train_writes_model_json(tmp_path):

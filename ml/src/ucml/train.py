@@ -29,8 +29,12 @@ MANIFEST_PATH = ML_DIR / "data" / "manifest.json"
 DEFAULT_OUT = ML_DIR / "models" / "hyper-kvasir-baseline"
 FEATURE_SIZE = 32  # -> 32*32 + 64 = 1088 features
 
+# HyperKvasir labeled-image layout as it exists on disk (Simula zip): there is
+# no "normal-findings" folder — normal findings are the anatomical-landmarks
+# and quality-of-mucosal-views categories (Borgli et al. 2020, Fig. 3).
+LOWER_GI_MARKER = "lower-gi-tract"
 POSITIVE_MARKER = "pathological-findings"
-NEGATIVE_MARKER = "normal-findings"
+NEGATIVE_MARKERS = ("anatomical-landmarks", "quality-of-mucosal-views")
 
 
 def load_manifest() -> dict:
@@ -106,7 +110,9 @@ def _vector_from_image(img, feature_size: int) -> np.ndarray:
 def load_real_dataset(data_dir: Path | None, archive: Path | None = None) -> tuple[np.ndarray, np.ndarray]:
     """Read labelled HyperKvasir images, label from folder names (or zip member paths).
 
-    Binary task: pathological findings (label 1) vs normal findings (label 0).
+    Binary task, lower-GI tract only (UC-relevant): pathological findings
+    (label 1) vs normal findings — anatomical landmarks and quality of
+    mucosal views (label 0).
     Images can come from an extracted directory or be streamed from the kagglehub
     zip archive without extracting it.
     """
@@ -124,19 +130,22 @@ def load_real_dataset(data_dir: Path | None, archive: Path | None = None) -> tup
     labels: list[int] = []
     for rel, loader in iterator:
         rel_lower = rel.lower()
+        if LOWER_GI_MARKER not in rel_lower:
+            continue  # upper-GI categories are outside the UC-relevant binary task
         if POSITIVE_MARKER in rel_lower:
             label = 1
-        elif NEGATIVE_MARKER in rel_lower:
+        elif any(m in rel_lower for m in NEGATIVE_MARKERS):
             label = 0
         else:
-            continue  # landmarks etc. are not part of the binary task
+            continue  # therapeutic-interventions etc. are not part of the binary task
         with loader() as img:
             vectors.append(_vector_from_image(img, FEATURE_SIZE))
         labels.append(label)
     if not vectors:
         raise SystemExit(
-            "error: no labelled images found (looked for '*pathological-findings*' "
-            "and '*normal-findings*' paths)."
+            "error: no labelled images found (looked for lower-GI "
+            "'*pathological-findings*' and normal-finding categories "
+            "'*anatomical-landmarks*' / '*quality-of-mucosal-views*')."
         )
     return np.vstack(vectors), np.asarray(labels)
 
