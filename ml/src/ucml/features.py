@@ -30,6 +30,12 @@ def feature_names(size: int) -> list[str]:
     return names
 
 
+def image_to_vector_arr(gray: np.ndarray) -> np.ndarray:
+    """Pre-loaded grayscale image array -> 1-D feature vector (pixels + row mean/std)."""
+    means, stds = row_summary_stats(gray)
+    return np.concatenate([gray.flatten(), np.asarray(means), np.asarray(stds)])
+
+
 def image_to_vector(image_path: Path | str, size: int = 32) -> tuple[np.ndarray, list[str]]:
     """Image -> 1-D feature vector: flattened pixels + per-row mean/std.
 

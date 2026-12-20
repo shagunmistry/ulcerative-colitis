@@ -67,31 +67,76 @@ def stratified_split(X: np.ndarray, y: np.ndarray, seed: int) -> dict:
     return {"X_train": X_train, "X_test": X_test, "y_train": y_train, "y_test": y_test}
 
 
-def load_real_dataset(data_dir: Path) -> tuple[np.ndarray, np.ndarray]:
-    """Read images from the fetched HyperKvasir layout, label from folder names.
+def _iter_images(data_dir: Path):
+    """Yield (relative posix path, loader) for each labelled image."""
+    for img_path in sorted(data_dir.rglob("*.jpg")):
+        yield img_path.relative_to(data_dir).as_posix(), lambda p=img_path: _read_image(p)
+
+
+def _read_image(path: Path):
+    from PIL import Image
+
+    return Image.open(path)
+
+
+def _iter_zip_images(archive: Path):
+    """Stream labelled images straight out of a zip archive, in memory (no extraction)."""
+    import zipfile
+
+    with zipfile.ZipFile(archive) as zf:
+        for name in sorted(n for n in zf.namelist() if n.lower().endswith(".jpg")):
+            yield name, lambda zf=zf, n=name: _open_bytes(zf.read(n))
+
+
+def _open_bytes(data: bytes):
+    import io
+
+    from PIL import Image
+
+    return Image.open(io.BytesIO(data))
+
+
+def _vector_from_image(img, feature_size: int) -> np.ndarray:
+    from ucml.features import image_to_vector_arr
+
+    gray = np.asarray(img.convert("L").resize((feature_size, feature_size)), dtype=float) / 255.0
+    return image_to_vector_arr(gray)
+
+
+def load_real_dataset(data_dir: Path | None, archive: Path | None = None) -> tuple[np.ndarray, np.ndarray]:
+    """Read labelled HyperKvasir images, label from folder names (or zip member paths).
 
     Binary task: pathological findings (label 1) vs normal findings (label 0).
+    Images can come from an extracted directory or be streamed from the kagglehub
+    zip archive without extracting it.
     """
-    from ucml.features import image_to_vector
+    if archive is not None:
+        iterator = _iter_zip_images(archive)
+    elif data_dir is not None and data_dir.is_dir():
+        iterator = _iter_images(data_dir)
+    else:
+        raise SystemExit(
+            "error: no HyperKvasir data available. Run scripts/fetch_dataset.py "
+            "hyper-kvasir (or pass --archive pointing at the downloaded zip)."
+        )
 
     vectors: list[np.ndarray] = []
     labels: list[int] = []
-    for img_path in sorted(data_dir.rglob("*.jpg")):
-        rel = img_path.relative_to(data_dir).as_posix().lower()
-        if POSITIVE_MARKER in rel:
+    for rel, loader in iterator:
+        rel_lower = rel.lower()
+        if POSITIVE_MARKER in rel_lower:
             label = 1
-        elif NEGATIVE_MARKER in rel:
+        elif NEGATIVE_MARKER in rel_lower:
             label = 0
         else:
             continue  # landmarks etc. are not part of the binary task
-        vec, _ = image_to_vector(img_path, FEATURE_SIZE)
-        vectors.append(vec)
+        with loader() as img:
+            vectors.append(_vector_from_image(img, FEATURE_SIZE))
         labels.append(label)
     if not vectors:
         raise SystemExit(
-            f"error: no labelled images found under {data_dir} "
-            f"(looked for '*{POSITIVE_MARKER}*' and '*{NEGATIVE_MARKER}*' subfolders). "
-            "Run scripts/fetch_dataset.py hyper-kvasir first."
+            "error: no labelled images found (looked for '*pathological-findings*' "
+            "and '*normal-findings*' paths)."
         )
     return np.vstack(vectors), np.asarray(labels)
 
@@ -114,6 +159,9 @@ def main(argv: list[str] | None = None) -> int:
         "--fixture",
         action="store_true",
         help="train on seeded synthetic vectors instead of real data",
+    )
+    parser.add_argument(
+        "--archive", type=Path, default=None, help="train on labelled images inside a zip archive"
     )
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT, help="output directory")
@@ -142,14 +190,15 @@ def main(argv: list[str] | None = None) -> int:
         trained_on = "fixture"
     else:
         data_dir = ML_DIR / "data" / dataset_id
-        if not data_dir.is_dir():
+        if args.archive is None and not data_dir.is_dir():
             print(
                 f"error: {data_dir} does not exist. "
-                f"Run: uv run python scripts/fetch_dataset.py {dataset_id}",
+                f"Run: uv run python scripts/fetch_dataset.py {dataset_id} "
+                "(or pass --archive pointing at the downloaded zip)",
                 file=sys.stderr,
             )
             return 3
-        X, y = load_real_dataset(data_dir)
+        X, y = load_real_dataset(data_dir if data_dir.is_dir() else None, args.archive)
         trained_on = "data"
 
     metrics, model = train_and_evaluate(X, y, args.seed)

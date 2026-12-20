@@ -122,6 +122,30 @@ def test_features_summary_stats():
     assert means[0] == pytest.approx(1.5)
 
 
+def test_load_real_dataset_from_zip(tmp_path):
+    """Real-mode loading must work streaming from a zip archive without extraction."""
+    import io
+    import zipfile
+
+    from PIL import Image
+
+    from ucml.train import FEATURE_SIZE, load_real_dataset
+
+    archive = tmp_path / "a.zip"
+    with zipfile.ZipFile(archive, "w") as zf:
+        for name in [
+            "x/hyper-kvasir/labeled-images/lower-gi-tract/normal-findings/n1.jpg",
+            "x/hyper-kvasir/labeled-images/lower-gi-tract/pathological-findings/p1.jpg",
+            "x/hyper-kvasir/labeled-images/other/landmarks/l1.jpg",  # must be skipped
+        ]:
+            buf = io.BytesIO()
+            Image.new("RGB", (40, 40), (10, 200, 10)).save(buf, format="JPEG")
+            zf.writestr(name, buf.getvalue())
+    X, y = load_real_dataset(None, archive)
+    assert X.shape == (2, FEATURE_SIZE * FEATURE_SIZE + 2 * FEATURE_SIZE)
+    assert sorted(y.tolist()) == [0, 1]
+
+
 def test_train_writes_model_json(tmp_path):
     run_fixture_train(tmp_path, extra=["--with-model"])
     model = json.loads((tmp_path / "model.json").read_text())
