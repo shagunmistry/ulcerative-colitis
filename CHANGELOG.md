@@ -2,6 +2,16 @@
 
 What changed on the [live site](https://ulcerative-colitis.vercel.app), newest first.
 
+## 2026-12-20
+
+### Changed
+
+- The top bar is regrouped into six items: Understand and Eating sit under a Learn
+  menu, and Simulator, Tracker, Journal and Data sit under a Tools menu, with menus
+  that open on hover or keyboard focus; a phone keeps every link as a plain list
+- The theme switch is now text the size of the other links, level with them, instead
+  of a boxed button that hung below the row
+
 ## 2026-11-30
 
 ### Added
