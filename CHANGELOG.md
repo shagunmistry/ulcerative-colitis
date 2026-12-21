@@ -6,6 +6,9 @@ What changed on the [live site](https://ulcerative-colitis.vercel.app), newest f
 
 ### Changed
 
+- [When to get help now](/urgent) now speaks to US readers: call 911 and go to the ER in an
+  emergency, and your doctor's office, a nurse advice line or urgent care for same-day advice,
+  instead of the UK's 999, A&E and 111
 - The top bar is regrouped into six items: Understand and Eating sit under a Learn
   menu, and Simulator, Tracker, Journal and Data sit under a Tools menu, with menus
   that open on hover or keyboard focus; a phone keeps every link as a plain list
