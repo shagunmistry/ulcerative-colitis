@@ -8,6 +8,7 @@ export const OG_TITLES = {
   trials: "Active ulcerative colitis trials",
   "whats-new": "What's new in UC research",
   treatment: "How ulcerative colitis medicines work",
+  lab: "Model lab",
 } as const;
 
 export type OgPage = keyof typeof OG_TITLES;

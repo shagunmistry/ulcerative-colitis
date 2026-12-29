@@ -24,6 +24,7 @@ const NAV: (NavLink | NavGroup)[] = [
       { href: "/tools/tracker", label: "Tracker" },
       { href: "/journal", label: "Journal" },
       { href: "/data", label: "Data" },
+      { href: "/lab", label: "Model lab" },
     ],
   },
   { href: "/research", label: "Research" },

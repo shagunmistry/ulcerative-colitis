@@ -2,6 +2,19 @@
 
 What changed on the [live site](https://ulcerative-colitis.vercel.app), newest first.
 
+## 2026-12-29
+
+### Added
+
+- [Model lab](/lab): a small model trained on a public dataset of endoscopy images,
+  shown openly with the numbers it scored on images it never saw, its own stated limits,
+  and six sample images from the dataset — including two it gets wrong. It runs only on
+  those committed samples and never on an image you bring
+
+### Changed
+
+- The top bar's Tools menu gains Model lab
+
 ## 2026-12-20
 
 ### Changed

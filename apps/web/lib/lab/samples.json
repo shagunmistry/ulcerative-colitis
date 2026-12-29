@@ -1,0 +1,62 @@
+[
+  {
+    "id": "uc-grade-2",
+    "datasetLabel": "ulcerative colitis, grade 2",
+    "side": "pathological",
+    "member": "labeled-images/lower-gi-tract/pathological-findings/ulcerative-colitis-grade-2/8cf24faf-c690-45fd-ba30-85cb2fd85842.jpg",
+    "image": "/lab/samples/uc-grade-2.webp",
+    "pixels": "/lab/samples/uc-grade-2-32.png",
+    "pixelsSha256": "563b7995394e6c36677bb87cc9f5f12de955d61cb7f65112c741efb466995838",
+    "size": 32
+  },
+  {
+    "id": "uc-grade-1",
+    "datasetLabel": "ulcerative colitis, grade 1",
+    "side": "pathological",
+    "member": "labeled-images/lower-gi-tract/pathological-findings/ulcerative-colitis-grade-1/1d08e05a-28de-4d61-8aee-47fec09f04c1.jpg",
+    "image": "/lab/samples/uc-grade-1.webp",
+    "pixels": "/lab/samples/uc-grade-1-32.png",
+    "pixelsSha256": "035c46ee2fea4c4de24fc1dca4b22f8e1cbe5d80f048afe53a48d2e19530faca",
+    "size": 32
+  },
+  {
+    "id": "polyp",
+    "datasetLabel": "polyp",
+    "side": "pathological",
+    "member": "labeled-images/lower-gi-tract/pathological-findings/polyps/2bf7f8f3-5579-417a-8693-f44e86c6d81b.jpg",
+    "image": "/lab/samples/polyp.webp",
+    "pixels": "/lab/samples/polyp-32.png",
+    "pixelsSha256": "abbaaca913791253ca33e57fa2b65ebc9b33e9c9239821b8a74a359e586d8189",
+    "size": 32
+  },
+  {
+    "id": "retroflex-1",
+    "datasetLabel": "anatomical landmark: retroflex rectum",
+    "side": "normal",
+    "member": "labeled-images/lower-gi-tract/anatomical-landmarks/retroflex-rectum/d8cc9e0f-3bc8-4304-93c5-48f3051d7bbf.jpg",
+    "image": "/lab/samples/retroflex-1.webp",
+    "pixels": "/lab/samples/retroflex-1-32.png",
+    "pixelsSha256": "b3080636e6a921ae23f141f8f555f7164e85729882d3c236713f68661d7d6505",
+    "size": 32
+  },
+  {
+    "id": "retroflex-2",
+    "datasetLabel": "anatomical landmark: retroflex rectum",
+    "side": "normal",
+    "member": "labeled-images/lower-gi-tract/anatomical-landmarks/retroflex-rectum/e21d84ac-5b40-46af-a71a-24533f37e09c.jpg",
+    "image": "/lab/samples/retroflex-2.webp",
+    "pixels": "/lab/samples/retroflex-2-32.png",
+    "pixelsSha256": "f820fe6ab8cbb658c4be201f41d8b8e70a6d5d1ce91f2524bc94054591d4e68f",
+    "size": 32
+  },
+  {
+    "id": "ileum",
+    "datasetLabel": "anatomical landmark: ileum",
+    "side": "normal",
+    "member": "labeled-images/lower-gi-tract/anatomical-landmarks/ileum/aaf8bbb9-4e74-43b9-ac8b-3f1720022678.jpg",
+    "image": "/lab/samples/ileum.webp",
+    "pixels": "/lab/samples/ileum-32.png",
+    "pixelsSha256": "083548bf4a74bd44882ef9f1e8878412d83ecdedd010cc697cebfc6ac81ec16d",
+    "size": 32
+  }
+]

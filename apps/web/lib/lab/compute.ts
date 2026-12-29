@@ -5,7 +5,7 @@
  * and nothing to fetch. Everything here is pure: given the same weights and the same
  * feature vector it returns the same number, on a server, in a test or in a tab.
  */
-import { featureNames, sizeFromFeatureNames, vectorLength } from "./features";
+import { sizeFromFeatureNames } from "./features";
 import type { LabModel, LabResult } from "./model";
 
 /** The class the model's number always refers to: the dataset's abnormal side. */
@@ -91,6 +91,3 @@ export function score(model: LabModel, vector: readonly number[]): LabResult | n
     citation: model.datasetCitation,
   };
 }
-
-/** The feature names for a given edge length — re-exported so callers need one import. */
-export { featureNames, vectorLength };
