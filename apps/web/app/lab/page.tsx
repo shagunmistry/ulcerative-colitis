@@ -149,7 +149,7 @@ export default function Lab() {
         </p>
         <p className="slug mt-6 max-w-prose text-[var(--ink-soft)]">
           These weights were exported from the training artifact whose sha256 is{" "}
-          <span className="timecode">{model.sourceArtifactHash}</span>. Every percentage on this page is recomputed
+          <span className="timecode break-all">{model.sourceArtifactHash}</span>. Every percentage on this page is recomputed
           from them and the committed images, not saved from the training run.
         </p>
       </section>
