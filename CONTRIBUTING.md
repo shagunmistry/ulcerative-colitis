@@ -27,6 +27,15 @@ npm run check:citations  # broken citation links and missing checked dates; runs
 pnpm verify:links     # cited sources, further reading and dataset addresses (needs network)
 ```
 
+The `ml/` workspace is separate and needs `uv` (Python 3.12+):
+
+```sh
+cd ml
+uv sync               # create the environment
+uv run pytest         # fixtures only, no network
+uv run ruff check src tests scripts
+```
+
 ## Add or update a topic
 
 1. Add each source to `packages/evidence/src/sources.ts` (format below).
@@ -115,7 +124,10 @@ A pull request being merged does not make a page clinically reviewed.
   Licence and access always come from the original. If a copy is partial or converted,
   say how in its `note`.
 - Set `checkedOn` to the day you read the pages, and run `pnpm verify:links`.
-- Link to data; never add dataset files or abstracts to this repository.
+- Link to data; never add dataset files or abstracts to this repository. The one exception is
+  the handful of small HyperKvasir images in `apps/web/public/lab/samples/`, committed under
+  CC BY 4.0 with attribution so the model lab needs no network; do not add more without the
+  same licence and attribution.
 
 ## Patient tools
 
@@ -141,6 +153,31 @@ A pull request being merged does not make a page clinically reviewed.
 - Monthly digest curation: run `pnpm fetch:whats-new` to get a PubMed shortlist,
   then hand-pick at most 10 items into `packages/evidence/src/whatsnew.ts`, each with
   a takeaway in sentences of 22 words or fewer and sources that are real PMIDs.
+
+## The model lab (`ml/`)
+
+The pipeline is `fetch → train → card → publish → export → lab`, and every step runs by
+hand: the trained artifact stays out of git, and the site only ever reads the exported JSON.
+
+```sh
+cd ml
+uv run python scripts/fetch_dataset.py hyper-kvasir      # needs Kaggle/HF credentials
+uv run python src/ucml/train.py --dataset hyper-kvasir \
+  --archive data/hyper-kvasir/hyper-kvasir-labeled-images.zip --with-model
+uv run python scripts/export_web.py                      # -> apps/web/lib/lab/model.json
+uv run python scripts/export_samples.py                  # sample images + parity fixtures
+uv run python scripts/publish_hf.py                      # needs HF_TOKEN
+```
+
+- Only datasets with a verifiable licence train a model. `ml/data/manifest.json` marks the
+  rest `blocked`, and the trainer refuses them: that is a hard stop, not a workaround.
+- The lab page is cohort-level, never a personal prediction. It runs only on committed
+  samples, it never accepts a visitor's image, every number carries the dataset citation,
+  and every output carries the standing sentence and a link to `/disclaimer`.
+- Run `pnpm -C apps/web test` after an export. The web tests check the JSON's shape and
+  hashes and the Python/TS feature parity, so a stale export fails loudly.
+- Do not add a runtime dependency for this: the model is a dot product, so it is plain
+  arithmetic, and the PNG reader is a few dozen lines of TypeScript.
 
 ## Licensing
 

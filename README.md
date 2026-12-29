@@ -25,6 +25,9 @@ monthly what's-new digest.
 - A [comparison of vedolizumab and infliximab](https://ulcerative-colitis.vercel.app/treatments/compare)
   covering earlier treatment, side effects and Medicare payment limits
 - A 3D teaching simulator with a [model card](https://ulcerative-colitis.vercel.app/simulator/model)
+- A [model lab](https://ulcerative-colitis.vercel.app/lab): a small model trained on a public
+  endoscopy image dataset, with its published cohort metrics, its limits and sample images
+  it gets wrong
 - A library of open datasets, and live search of trials, papers and Hugging Face
 - [Clinical review status](https://ulcerative-colitis.vercel.app/reviewers) shown on every content page
 - [My UC Journal](https://ulcerative-colitis.vercel.app/journal), a prototype that keeps entries on
@@ -78,22 +81,28 @@ On Vercel, set the project's root directory to `apps/web`.
 | `apps/web/app/research` | Research hub |
 | `apps/web/app/research/trials` | Snapshot of active CTG trials with a mechanism map |
 | `apps/web/app/research/whats-new` | Monthly digest of recent PubMed items |
+| `apps/web/app/lab` | Model lab: runs the published model on committed sample images |
 | `packages/sim` | The disease model |
 | `packages/viz3d` | Colon anatomy logic and the 3D scene |
 | `packages/evidence` | Sources, topics, trial figures, datasets, review records, further reading and search |
 | `packages/evidence/data` | Committed snapshot data, refreshed by `pnpm fetch:trials` (and `pnpm fetch:whats-new`) |
 | `pipelines` | Scripts that check or fetch data |
 | `spec` | Open formats, starting with consent terms |
-| `ml` | Python workspace: public-dataset ML pipeline (fetch → train → card → export → lab); not wired into turbo |
+| `ml` | Python workspace: public-dataset ML pipeline (fetch → train → card → publish → export → lab); not wired into turbo |
+| `apps/web/lib/lab` | The published weights, sample list and browser arithmetic the lab page runs |
 | `docs` | Design notes and the clinical review checklist |
 
-Planned, not yet built: a model lab on top of `ml/`. See `docs/superpowers`.
+The model lab is live at [`/lab`](https://ulcerative-colitis.vercel.app/lab). Its weights are
+generated from the `ml/` workspace by hand; see [`ml/README.md`](ml/README.md) for the steps.
+The stage 4 plan is in `docs/superpowers`.
 
 ## Data sources
 
-We link to datasets and do not host or copy them. The details below were read on each
-host's pages on 2026-11-25. **Check each dataset's own terms before you use it.** The
-full records, with citations, are in
+We link to datasets and do not host or copy them. The one exception is six small, attributed
+HyperKvasir images in `apps/web/public/lab/samples/`, which the model lab runs on so that it
+needs no network at all (licence and credit in that folder's `ATTRIBUTION.md`). The details
+below were read on each host's pages on 2026-11-25. **Check each dataset's own terms before
+you use it.** The full records, with citations, are in
 [`datasets.ts`](packages/evidence/src/datasets.ts) and at
 [`/data/datasets.json`](https://ulcerative-colitis.vercel.app/data/datasets.json).
 
@@ -116,8 +125,10 @@ ulcerative colitis. Results are not reviewed by us.
 ## Roadmap
 
 Where the project is going, a patient-governed IBD data commons, is set out at
-[`/commons`](https://ulcerative-colitis.vercel.app/commons). Also planned: a model lab
-(`ml/`, Python training linked to Hugging Face and Kaggle). See `docs/superpowers`.
+[`/commons`](https://ulcerative-colitis.vercel.app/commons). The model lab
+([`/lab`](https://ulcerative-colitis.vercel.app/lab)) is the first step: a small model trained
+in `ml/`, published on Hugging Face and shown with its own limits. Next: more public datasets,
+and models that are useful to patients rather than merely visible. See `docs/superpowers`.
 
 ## Settings
 
