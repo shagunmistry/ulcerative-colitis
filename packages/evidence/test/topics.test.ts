@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CAUSES, COMPLEMENTARY, SOURCES, TOPICS, URGENT, topicHref, topicsIn } from "../src";
+import { CAUSES, COMPLEMENTARY, SOURCES, TOPICS, URGENT, getSource, topicHref, topicsIn } from "../src";
 
 const ids = (group: Parameters<typeof topicsIn>[0]) => topicsIn(group).map((t) => t.id);
 
@@ -24,6 +24,7 @@ describe("topics", () => {
     expect(ids("cause")).toEqual(CAUSES.map((c) => c.id));
     expect(ids("medicine")).toEqual(["aminosalicylate", "corticosteroid", "cytokine", "trafficking"]);
     expect(ids("other")).toEqual(COMPLEMENTARY.map((c) => c.id));
+    expect(ids("research")).toEqual(["subspecies"]);
   });
 
   it("keeps plain summaries in short sentences", () => {
@@ -73,5 +74,29 @@ describe("topic citations", () => {
   ])("%s cites the sources that support it", (id, required) => {
     const topic = TOPICS.find((t) => t.id === id)!;
     expect(topic.sourceIds).toEqual(expect.arrayContaining(required));
+  });
+});
+
+describe("strain-level microbiome topic", () => {
+  const topic = TOPICS.find((t) => t.id === "subspecies")!;
+
+  it("sits with the basics page, under newer research", () => {
+    expect(topic.group).toBe("research");
+    expect(topicHref(topic)).toBe("/understand#subspecies");
+  });
+
+  it("says plainly that the paper studied colorectal cancer, not ulcerative colitis", () => {
+    expect(topic.caveat).toContain("colorectal cancer");
+    expect(topic.caveat).toContain("not ulcerative colitis");
+    expect(topic.science.join(" ")).toContain("did not study ulcerative colitis");
+    expect(topic.science.join(" ")).toMatch(/not a clinical test|research-grade/);
+  });
+
+  it("cites the paper, the data and both code repositories", () => {
+    expect(topic.sourceIds).toEqual(
+      expect.arrayContaining(["humsub-paper", "humsub-data", "humsub-code", "humsub-query"]),
+    );
+    expect(getSource("humsub-paper").pmid).toBe("40812187");
+    expect(getSource("humsub-paper").journal).toBe("Cell Host & Microbe");
   });
 });

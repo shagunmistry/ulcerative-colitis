@@ -69,6 +69,12 @@ export const SOURCES: Source[] = [
   s("environment-2019", "31014995", 2019, "Gastroenterology", "Environmental Risk Factors for Inflammatory Bowel Diseases: An Umbrella Review of Meta-analyses"),
   s("upf-2024", "37632227", 2024, "Nutrition Reviews", "The association of ultra-processed food consumption with adult inflammatory bowel disease risk: a systematic review and dose-response meta-analysis"),
 
+  // Gut bacteria below species level
+  s("humsub-paper", "40812187", 2025, "Cell Host & Microbe", "Subspecies of the human gut microbiota carry implicit information for in-depth microbiome research"),
+  web("humsub-data", "https://zenodo.org/records/15862096", 2025, "Zenodo", "HuMSub: the subspecies catalogue and simulated test samples"),
+  web("humsub-code", "https://github.com/trajkovski-lab/humsub", undefined, "GitHub, the Trajkovski lab", "humsub: the code used in the HuMSub paper"),
+  web("humsub-query", "https://github.com/SilasK/use_subspecies_catalog", undefined, "GitHub, Silas Kieser", "use_subspecies_catalog: counting subspecies in metagenomic samples"),
+
   // Medicine comparison: labels, prices and cost help
   web("label-entyvio", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e94621c-1a95-4af9-98d1-52b9e6f1949c", 2026, "US Food and Drug Administration label, DailyMed", "ENTYVIO (vedolizumab) prescribing information"),
   web("label-remicade", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257", 2025, "US Food and Drug Administration label, DailyMed", "REMICADE (infliximab) prescribing information"),

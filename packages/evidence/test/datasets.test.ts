@@ -46,6 +46,18 @@ describe("datasets", () => {
     expect(DATASETS.find((d) => d.id === "gse109142")?.summary).toContain("without ulcerative colitis");
   });
 
+  it("lists the HuMSub catalogue with its non-commercial terms and its paper", () => {
+    const dataset = DATASETS.find((d) => d.id === "humsub")!;
+    expect(dataset.url).toBe("https://zenodo.org/records/15862096");
+    expect(dataset.types).toEqual(["microbiome"]);
+    expect(dataset.access).toBe("open");
+    expect(dataset.licence).toContain("Non-commercial");
+    expect(dataset.accessNote).toContain("Commercial use is prohibited");
+    expect(dataset.size).toContain("HuMSub_51_1000.sbt.zip");
+    expect(dataset.citation).toContain("10.1016/j.chom.2025.07.015");
+    expect(dataset.summary).toContain("colorectal cancer");
+  });
+
   it("builds copy addresses and load code", () => {
     const hf: Copy = { host: "Hugging Face", id: "org/name", original: false, checkedOn: "2026-11-25" };
     expect(copyUrl(hf)).toBe("https://huggingface.co/datasets/org/name");
@@ -66,6 +78,7 @@ describe("datasets", () => {
 
   it("keeps datasets in topic further reading", () => {
     expect(linksFor("butyrate").some((l) => l.id === "ibdmdb")).toBe(true);
+    expect(linksFor("subspecies").some((l) => l.id === "humsub")).toBe(true);
   });
 });
 

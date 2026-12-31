@@ -2,6 +2,16 @@
 
 What changed on the [live site](https://ulcerative-colitis.vercel.app), newest first.
 
+## 2026-12-31
+
+### Added
+
+- [Newer research](/understand#subspecies): a topic on gut bacteria at the strain, or subspecies,
+  level — what the 2025 HuMSub catalogue measures, and why the paper behind it studied colorectal
+  cancer rather than ulcerative colitis
+- [Data library](/data#humsub): the HuMSub subspecies catalogue, with its non-commercial academic
+  terms and the paper it belongs to
+
 ## 2026-12-29
 
 ### Added

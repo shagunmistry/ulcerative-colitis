@@ -198,6 +198,27 @@ export const DATASETS: Dataset[] = [
     paper:
       "Vancamelbeke M, Vanuytsel T, Farré R, et al. Genetic and Transcriptomic Bases of Intestinal Epithelial Barrier Dysfunction in Inflammatory Bowel Disease. Inflamm Bowel Dis. 2017;23:1718-1729. https://doi.org/10.1097/MIB.0000000000001246.",
   }),
+  {
+    id: "humsub",
+    title: "HuMSub: subspecies catalogue of the human gut microbiome",
+    publisher: "Zenodo",
+    url: "https://zenodo.org/records/15862096",
+    termsUrl: "https://zenodo.org/records/15862096",
+    summary:
+      "Sourmash indexes that sort gut metagenomic reads into subspecies rather than species, built from the HumGut catalogue of gut genomes, with simulated samples for testing a pipeline. The paper built on them analysed colorectal cancer, not inflammatory bowel disease.",
+    types: ["microbiome"],
+    size:
+      "HuMSub_51_1000.sbt.zip, 132 MB; HuMSub_21_1000.sbt.zip, 115 MB; two archives of ten simulated samples, 20.6 GB and 20.7 GB",
+    licence: "Non-commercial academic research only: custom terms, not an open licence",
+    access: "open",
+    accessNote:
+      "The record says the data are owned by the Research Development Foundation and are available for non-commercial academic research only. Commercial use is prohibited, redistribution or derivative works must be disclosed to the lead contact, reverse engineering is prohibited, and users must cite the paper. The authors also note a pending patent filing and warn that the catalogue keeps some genomes from outside the gut, to be read with care.",
+    citation:
+      "Trickovic M, Kieser SD, Zdobnov EM, Trajkovski M. Subspecies of the human gut microbiota carry implicit information for in-depth microbiome research. Cell Host Microbe. 2025;33:1446-1458.e4. https://doi.org/10.1016/j.chom.2025.07.015. Data: Zenodo. https://doi.org/10.5281/zenodo.15862096",
+    topics: ["data", "subspecies"],
+    copies: [],
+    checkedOn: "2026-12-31",
+  },
 ];
 
 const COPY_BASE: Record<Copy["host"], string> = {

@@ -2,7 +2,7 @@ import { CAUSES, COMPLEMENTARY } from "./content";
 
 export interface Topic {
   id: string;
-  group: "basics" | "cause" | "medicine" | "other";
+  group: "basics" | "cause" | "medicine" | "other" | "research";
   title: string;
   /** how firm the evidence is, or a verdict */
   badge?: string;
@@ -168,6 +168,31 @@ const MEDICINES: Topic[] = [
   },
 ];
 
+/** Research-grade work that a reader may hear about, but that is not part of care. */
+const RESEARCH: Topic[] = [
+  {
+    id: "subspecies",
+    group: "research",
+    title: "Gut bacteria at the strain level",
+    badge: "Research only",
+    plain:
+      "Bacteria are grouped into species. Inside one species, strains differ in their genes, and so in what they do. A 2025 catalogue sets out to measure strains, not just species.",
+    caveat:
+      "This is research, not a test. The paper studied colorectal cancer, not ulcerative colitis, so its relevance to your disease is indirect.",
+    science: [
+      "Bacteria are named by species, such as E. coli. Within a species, a subspecies or strain is a group whose genomes differ slightly but consistently from the rest. The genes one strain has and another lacks can change what the bacterium makes.",
+      "Most microbiome studies report species, and how much of a sample each one makes up. A species figure adds its strains together, so two people with the same species can carry different strains. The authors say this can hide real associations and makes studies harder to compare.",
+      "HuMSub is a reference catalogue of the human gut microbiome below species level, built from HumGut, a public catalogue of genomes recovered from gut samples. The paper calls each entry an operational subspecies unit, and its authors report that this resolution holds across the populations they studied.",
+      "It is released as two sourmash indexes. One, with k-mer length 51, is for counting subspecies in general. The other, k-mer length 21, is for querying the Mastiff database, which records where subspecies have been found.",
+      "The paper's disease analysis is in colorectal cancer. It found subspecies associated with colorectal cancer that their sibling subspecies, or their species, did not show, and a machine-learning test built on subspecies beat one built on species.",
+      "That is an association, not a cause. The paper does not show that any subspecies causes cancer, and it did not study ulcerative colitis or inflammatory bowel disease.",
+      "Strain-level work in inflammatory bowel disease is separate. One trial found the probiotic strain E. coli Nissle 1917 kept remission about as well as mesalazine. That is a result about one strain used as a treatment, not about profiling.",
+      "Profiling needs sequencing of a stool sample in a research laboratory, so it is research-grade and not a clinical test. The catalogue's authors also warn that it keeps some genomes from outside the gut, which should be read with care.",
+    ],
+    sourceIds: ["humsub-paper", "humsub-data", "humsub-code", "humsub-query", "nissle-2004"],
+  },
+];
+
 export const TOPICS: Topic[] = [
   ...BASICS,
   ...CAUSES.map((c): Topic => ({
@@ -191,6 +216,7 @@ export const TOPICS: Topic[] = [
     science: [c.summary],
     sourceIds: c.sourceIds,
   })),
+  ...RESEARCH,
 ];
 
 export const topicsIn = (group: Topic["group"]) => TOPICS.filter((t) => t.group === group);
@@ -200,6 +226,7 @@ const PAGES: Record<Topic["group"], string> = {
   cause: "/understand",
   medicine: "/treatments",
   other: "/treatments/other",
+  research: "/understand",
 };
 
 export const topicHref = (topic: Topic) => `${PAGES[topic.group]}#${topic.id}`;
