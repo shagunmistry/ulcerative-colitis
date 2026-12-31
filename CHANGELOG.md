@@ -11,6 +11,19 @@ What changed on the [live site](https://ulcerative-colitis.vercel.app), newest f
   cancer rather than ulcerative colitis
 - [Data library](/data#humsub): the HuMSub subspecies catalogue, with its non-commercial academic
   terms and the paper it belongs to
+- [Strain-level lab](/lab/subspecies): one public stool sample from a person with ulcerative colitis,
+  read below the level of species with the HuMSub pipeline — the 32 most abundant subspecies, the
+  sample's public provenance, and what one sample cannot show
+
+### Changed
+
+- The [model lab](/lab) and the strain-level lab share tabs, and the top bar's Tools menu gains
+  Strain-level lab
+
+### Fixed
+
+- [Eating with ulcerative colitis](/eating) now shows its review status and last-checked date, like
+  the other pages that cite sources
 
 ## 2026-12-29
 

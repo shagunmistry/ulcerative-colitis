@@ -23,6 +23,7 @@ pnpm test
 pnpm typecheck
 pnpm build
 pnpm verify:evidence  # cited titles and figures against PubMed (needs network)
+pnpm verify:subspecies # the lab's trimmed table still matches its full CSV
 npm run check:citations  # broken citation links and missing checked dates; runs on pull requests
 pnpm verify:links     # cited sources, further reading and dataset addresses (needs network)
 ```

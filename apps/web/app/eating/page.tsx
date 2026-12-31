@@ -59,7 +59,7 @@ function EatingArticle({ section }: { section: EatingSection }) {
 export default function Eating() {
   return (
     <Page
-      evidence
+      content="/eating"
       title="Eating with ulcerative colitis"
       intro="Food affects how you feel day to day, but it does not cause or heal colitis. What helps during a flare differs from what helps in remission. Keep prescribed treatment going either way."
     >

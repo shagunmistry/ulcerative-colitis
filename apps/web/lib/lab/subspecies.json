@@ -1,0 +1,465 @@
+{
+  "source": {
+    "table": "uc3011_annotated.csv",
+    "tableSha256": "65df747c905610cd0ae22b74d25b6d2e5aab00865fb23411855b42fccd0ae3ea",
+    "rows": 256,
+    "csvHeader": [
+      "name",
+      "species",
+      "f_unique_weighted",
+      "intersect_bp",
+      "query_containment_ani"
+    ],
+    "pipeline": "sourmash 4.10.0 gather against HuMSub_51_1000.sbt.zip",
+    "thresholdBp": 15000
+  },
+  "sample": {
+    "run": "SRR5935887",
+    "biosample": "SAMN07509588",
+    "sampleName": "C3003C9",
+    "pipelineName": "uc-3011C9",
+    "subject": "3003",
+    "sex": "female",
+    "age": 29,
+    "condition": "ulcerative colitis",
+    "bodySite": "stool",
+    "assay": "whole-genome shotgun metagenomics",
+    "cohort": "HMP2 / Integrative Human Microbiome Project (iHMP) IBD cohort",
+    "collectedOn": "2014-08-28",
+    "country": "USA",
+    "platform": "Illumina HiSeq 2000",
+    "readPairs": 8976262,
+    "archiveBytes": 864804390,
+    "catalogueSignatures": 3099,
+    "overlappingSignatures": 574,
+    "subspecies": 256,
+    "assignedFraction": 0.4577355242485372,
+    "labeled": 127,
+    "unlabeled": 129,
+    "genusOnly": 7,
+    "labeledFraction": 0.1673999388147696,
+    "unlabeledFraction": 0.29033558543376753
+  },
+  "rows": [
+    {
+      "cluster": "0001001001",
+      "species": null,
+      "fraction": 0.07898079924503648,
+      "intersectBp": 2458000,
+      "ani": 0.9253611684639729
+    },
+    {
+      "cluster": "0186001001",
+      "species": null,
+      "fraction": 0.027195020144459365,
+      "intersectBp": 1384000,
+      "ani": 0.914998068018288
+    },
+    {
+      "cluster": "1196001001",
+      "species": null,
+      "fraction": 0.024204462373675833,
+      "intersectBp": 3391000,
+      "ani": 0.9312180531270668
+    },
+    {
+      "cluster": "0286001001",
+      "species": "Bacteroides sp007097645",
+      "fraction": 0.02260872045090404,
+      "intersectBp": 963000,
+      "ani": 0.9085142625053189
+    },
+    {
+      "cluster": "0161001003",
+      "species": null,
+      "fraction": 0.02159631229356466,
+      "intersectBp": 1350000,
+      "ani": 0.9145519221323325
+    },
+    {
+      "cluster": "0029001001",
+      "species": "Gemmiger qucibialis",
+      "fraction": 0.02088853399150666,
+      "intersectBp": 2208000,
+      "ani": 0.9234170360219299
+    },
+    {
+      "cluster": "0067001001",
+      "species": "Blautia_A obeum",
+      "fraction": 0.016059826710982748,
+      "intersectBp": 2533000,
+      "ani": 0.92590668190639
+    },
+    {
+      "cluster": "0192001001",
+      "species": "Bacteroides sp002491635",
+      "fraction": 0.015611307860228045,
+      "intersectBp": 486000,
+      "ani": 0.8964135567317852
+    },
+    {
+      "cluster": "0014001001",
+      "species": "Faecalibacterium prausnitzii_C",
+      "fraction": 0.011723712387935101,
+      "intersectBp": 1337000,
+      "ani": 0.914378419502503
+    },
+    {
+      "cluster": "0018001003",
+      "species": null,
+      "fraction": 0.011446304775040574,
+      "intersectBp": 482000,
+      "ani": 0.8962683053898753
+    },
+    {
+      "cluster": "0044001002",
+      "species": null,
+      "fraction": 0.011166304567633014,
+      "intersectBp": 2050000,
+      "ani": 0.9220736757924526
+    },
+    {
+      "cluster": "0154001001",
+      "species": null,
+      "fraction": 0.008240561659675303,
+      "intersectBp": 623000,
+      "ani": 0.9007891710478069
+    },
+    {
+      "cluster": "0262001003",
+      "species": null,
+      "fraction": 0.007700005703707929,
+      "intersectBp": 258000,
+      "ani": 0.8853519216246066
+    },
+    {
+      "cluster": "0050001001",
+      "species": "Faecalibacterium prausnitzii_A",
+      "fraction": 0.007422598090813401,
+      "intersectBp": 908000,
+      "ani": 0.9074672418705939
+    },
+    {
+      "cluster": "0183001001",
+      "species": null,
+      "fraction": 0.0072787090953400704,
+      "intersectBp": 541000,
+      "ani": 0.8982999522207803
+    },
+    {
+      "cluster": "0065001001",
+      "species": null,
+      "fraction": 0.00634926396241775,
+      "intersectBp": 1388000,
+      "ani": 0.9150498476970202
+    },
+    {
+      "cluster": "0035001002",
+      "species": null,
+      "fraction": 0.006328523206313486,
+      "intersectBp": 508000,
+      "ani": 0.8971920663446438
+    },
+    {
+      "cluster": "0389001002",
+      "species": null,
+      "fraction": 0.006290930585874508,
+      "intersectBp": 1422000,
+      "ani": 0.9154841592774186
+    },
+    {
+      "cluster": "0051001002",
+      "species": null,
+      "fraction": 0.00584759692414587,
+      "intersectBp": 505000,
+      "ani": 0.8970878746493547
+    },
+    {
+      "cluster": "0024001004",
+      "species": null,
+      "fraction": 0.005137226027574836,
+      "intersectBp": 294000,
+      "ani": 0.8876223735782013
+    },
+    {
+      "cluster": "0065001005",
+      "species": null,
+      "fraction": 0.004841670253089077,
+      "intersectBp": 384000,
+      "ani": 0.8922826216103861
+    },
+    {
+      "cluster": "0183001003",
+      "species": null,
+      "fraction": 0.00457463301824668,
+      "intersectBp": 367000,
+      "ani": 0.8914907538666292
+    },
+    {
+      "cluster": "1643001001",
+      "species": "Bacteroides congonensis",
+      "fraction": 0.004224632758987229,
+      "intersectBp": 535000,
+      "ani": 0.8981035360715716
+    },
+    {
+      "cluster": "0222001001",
+      "species": "Bacteroides caecimuris",
+      "fraction": 0.0038487065545974477,
+      "intersectBp": 506000,
+      "ani": 0.8971226724836099
+    },
+    {
+      "cluster": "0047001001",
+      "species": "g__Blautia_A",
+      "fraction": 0.0038448176628278984,
+      "intersectBp": 1000000,
+      "ani": 0.909186132071355
+    },
+    {
+      "cluster": "1248001001",
+      "species": "Bacteroides bouchesdurhonensis",
+      "fraction": 0.003255002411112897,
+      "intersectBp": 414000,
+      "ani": 0.8935996819284717
+    },
+    {
+      "cluster": "0037001003",
+      "species": "Bariatricus comes",
+      "fraction": 0.0030540763363528416,
+      "intersectBp": 948000,
+      "ani": 0.9082346450882831
+    },
+    {
+      "cluster": "0013001002",
+      "species": "Faecalibacterium prausnitzii",
+      "fraction": 0.002841483586284138,
+      "intersectBp": 724000,
+      "ani": 0.9034467887700882
+    },
+    {
+      "cluster": "0262001001",
+      "species": null,
+      "fraction": 0.002692409401784742,
+      "intersectBp": 409000,
+      "ani": 0.8933868059765929
+    },
+    {
+      "cluster": "0041001001",
+      "species": "Faecalibacterium sp900539885",
+      "fraction": 0.002626298241702401,
+      "intersectBp": 463000,
+      "ani": 0.8955618138642114
+    },
+    {
+      "cluster": "0413001001",
+      "species": "Bacteroides ndongoniae",
+      "fraction": 0.0024318536532249285,
+      "intersectBp": 251000,
+      "ani": 0.8848745393594134
+    },
+    {
+      "cluster": "1777001002",
+      "species": null,
+      "fraction": 0.002390372141016401,
+      "intersectBp": 658000,
+      "ani": 0.9017550945640526
+    },
+    {
+      "cluster": "0051001001",
+      "species": null,
+      "fraction": 0.0022464831455430707,
+      "intersectBp": 214000,
+      "ani": 0.8821118596903236
+    },
+    {
+      "cluster": "0157001003",
+      "species": "Lawsonibacter sp900066825",
+      "fraction": 0.0022374090647474553,
+      "intersectBp": 352000,
+      "ani": 0.8907615912715305
+    },
+    {
+      "cluster": "0136001001",
+      "species": null,
+      "fraction": 0.002230927578464873,
+      "intersectBp": 478000,
+      "ani": 0.8961218674371323
+    },
+    {
+      "cluster": "0018001004",
+      "species": null,
+      "fraction": 0.0022037053360780268,
+      "intersectBp": 464000,
+      "ani": 0.895599700409652
+    },
+    {
+      "cluster": "0085001001",
+      "species": null,
+      "fraction": 0.002046853368039532,
+      "intersectBp": 925000,
+      "ani": 0.9077973594611584
+    },
+    {
+      "cluster": "1809001001",
+      "species": null,
+      "fraction": 0.001890001400001037,
+      "intersectBp": 714000,
+      "ani": 0.9032004394912982
+    },
+    {
+      "cluster": "0492001001",
+      "species": null,
+      "fraction": 0.0018355569152273446,
+      "intersectBp": 102000,
+      "ani": 0.8693878979600085
+    },
+    {
+      "cluster": "0205001001",
+      "species": "g__Blautia_A",
+      "fraction": 0.0017681494578884872,
+      "intersectBp": 584000,
+      "ani": 0.8996480904973186
+    },
+    {
+      "cluster": "0117001001",
+      "species": null,
+      "fraction": 0.0017305568374495093,
+      "intersectBp": 82000,
+      "ani": 0.8656753179970623
+    },
+    {
+      "cluster": "0262001004",
+      "species": null,
+      "fraction": 0.0016968531087800805,
+      "intersectBp": 165000,
+      "ani": 0.8776257368650358
+    },
+    {
+      "cluster": "0005001002",
+      "species": "Faecalibacterium prausnitzii_D",
+      "fraction": 0.0016929642170105312,
+      "intersectBp": 297000,
+      "ani": 0.8877990866969304
+    },
+    {
+      "cluster": "0116001001",
+      "species": "Faecalibacterium sp003449675",
+      "fraction": 0.0014946307367635088,
+      "intersectBp": 781000,
+      "ani": 0.9047902689012909
+    },
+    {
+      "cluster": "0030001007",
+      "species": null,
+      "fraction": 0.001463519602607113,
+      "intersectBp": 257000,
+      "ani": 0.8852845072460288
+    },
+    {
+      "cluster": "1351001001",
+      "species": "Butyricimonas faecihominis",
+      "fraction": 0.0014505566300419483,
+      "intersectBp": 105000,
+      "ani": 0.8698821837861835
+    },
+    {
+      "cluster": "0127001001",
+      "species": null,
+      "fraction": 0.0014414825492463329,
+      "intersectBp": 299000,
+      "ani": 0.8879159258649355
+    },
+    {
+      "cluster": "0291001005",
+      "species": null,
+      "fraction": 0.0014012973342943217,
+      "intersectBp": 606000,
+      "ani": 0.9003006425278698
+    },
+    {
+      "cluster": "0276001001",
+      "species": "CAG-83 sp001916855",
+      "fraction": 0.0013961121452682557,
+      "intersectBp": 202000,
+      "ani": 0.8811142831860751
+    },
+    {
+      "cluster": "0011001005",
+      "species": "Fusicatenibacter saccharivorans",
+      "fraction": 0.0013364824714684974,
+      "intersectBp": 451000,
+      "ani": 0.895100811036697
+    },
+    {
+      "cluster": "4664001002",
+      "species": null,
+      "fraction": 0.0013364824714684974,
+      "intersectBp": 252000,
+      "ani": 0.8849435301363322
+    },
+    {
+      "cluster": "0160001001",
+      "species": "KLE1615 sp900066985",
+      "fraction": 0.001335186174211981,
+      "intersectBp": 382000,
+      "ani": 0.8921912645254735
+    },
+    {
+      "cluster": "1591001001",
+      "species": "g__Parabacteroides",
+      "fraction": 0.0013053713373121017,
+      "intersectBp": 231000,
+      "ani": 0.8834350103860741
+    },
+    {
+      "cluster": "0002001010",
+      "species": null,
+      "fraction": 0.0013027787427990687,
+      "intersectBp": 42000,
+      "ani": 0.854393018212056
+    },
+    {
+      "cluster": "0001001002",
+      "species": null,
+      "fraction": 0.001276852797668739,
+      "intersectBp": 75000,
+      "ani": 0.8641620306597145
+    },
+    {
+      "cluster": "0079001003",
+      "species": null,
+      "fraction": 0.0012522231497949258,
+      "intersectBp": 254000,
+      "ani": 0.8850807101296972
+    },
+    {
+      "cluster": "0157001001",
+      "species": null,
+      "fraction": 0.0012275935019211124,
+      "intersectBp": 372000,
+      "ani": 0.8917273275727621
+    },
+    {
+      "cluster": "0108001002",
+      "species": null,
+      "fraction": 0.0011446304775040573,
+      "intersectBp": 265000,
+      "ani": 0.8858167707596315
+    },
+    {
+      "cluster": "0023001001",
+      "species": null,
+      "fraction": 0.0011264823159128265,
+      "intersectBp": 142000,
+      "ani": 0.8750462451761324
+    },
+    {
+      "cluster": "1817001001",
+      "species": "AF33-28 sp003477885",
+      "fraction": 0.0010124081573393757,
+      "intersectBp": 428000,
+      "ani": 0.8941825904517847
+    }
+  ]
+}

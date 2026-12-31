@@ -75,6 +75,10 @@ export const SOURCES: Source[] = [
   web("humsub-code", "https://github.com/trajkovski-lab/humsub", undefined, "GitHub, the Trajkovski lab", "humsub: the code used in the HuMSub paper"),
   web("humsub-query", "https://github.com/SilasK/use_subspecies_catalog", undefined, "GitHub, Silas Kieser", "use_subspecies_catalog: counting subspecies in metagenomic samples"),
 
+  // The public sample read on the strain-level lab page
+  s("ihmp-2019", "31142855", 2019, "Nature", "Multi-omics of the gut microbial ecosystem in inflammatory bowel diseases"),
+  web("sra-srr5935887", "https://www.ncbi.nlm.nih.gov/sra/?term=SRR5935887", 2017, "NCBI Sequence Read Archive", "Stool sample C3003C9, run SRR5935887 (iHMP IBD cohort)"),
+
   // Medicine comparison: labels, prices and cost help
   web("label-entyvio", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e94621c-1a95-4af9-98d1-52b9e6f1949c", 2026, "US Food and Drug Administration label, DailyMed", "ENTYVIO (vedolizumab) prescribing information"),
   web("label-remicade", "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a0a046c1-056d-45a9-bfd9-13b47c24f257", 2025, "US Food and Drug Administration label, DailyMed", "REMICADE (infliximab) prescribing information"),

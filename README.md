@@ -28,6 +28,9 @@ monthly what's-new digest.
 - A [model lab](https://ulcerative-colitis.vercel.app/lab): a small model trained on a public
   endoscopy image dataset, with its published cohort metrics, its limits and sample images
   it gets wrong
+- A [strain-level lab](https://ulcerative-colitis.vercel.app/lab/subspecies): one public
+  ulcerative colitis stool sample, read below the level of species with HuMSub, with its
+  provenance and what one sample cannot show
 - A library of open datasets, and live search of trials, papers and Hugging Face
 - [Clinical review status](https://ulcerative-colitis.vercel.app/reviewers) shown on every content page
 - [My UC Journal](https://ulcerative-colitis.vercel.app/journal), a prototype that keeps entries on
@@ -82,6 +85,7 @@ On Vercel, set the project's root directory to `apps/web`.
 | `apps/web/app/research/trials` | Snapshot of active CTG trials with a mechanism map |
 | `apps/web/app/research/whats-new` | Monthly digest of recent PubMed items |
 | `apps/web/app/lab` | Model lab: runs the published model on committed sample images |
+| `apps/web/app/lab/subspecies` | Strain-level lab: charts one public UC stool sample below species level |
 | `packages/sim` | The disease model |
 | `packages/viz3d` | Colon anatomy logic and the 3D scene |
 | `packages/evidence` | Sources, topics, trial figures, datasets, review records, further reading and search |

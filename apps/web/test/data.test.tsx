@@ -144,6 +144,7 @@ describe("ways to the data library", () => {
       "Journal",
       "Data",
       "Model lab",
+      "Strain-level lab",
       "Research",
       "About",
       "Search",

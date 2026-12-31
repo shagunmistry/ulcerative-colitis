@@ -4,6 +4,7 @@ import Link from "next/link";
 import { External } from "@/components/External";
 import { Page } from "@/components/Page";
 import { CohortMetrics } from "@/components/lab/CohortMetrics";
+import { LabNav } from "@/components/lab/LabNav";
 import { SampleResult } from "@/components/lab/SampleResult";
 import { StandingNote } from "@/components/lab/StandingNote";
 import { featureSize, score, validateModel } from "@/lib/lab/compute";
@@ -47,6 +48,7 @@ function Empty() {
       title="Model lab"
       intro="A small model trained on a public dataset, shown openly so the process is visible."
     >
+      <LabNav current="model" />
       <p className="mt-8 max-w-prose border-l-2 border-[var(--signal)] pl-4 text-[var(--signal)]">
         The published model file is missing or not in the shape this page expects, so nothing is shown. The page hides
         the demo rather than display numbers that cannot be traced back to a published model.
@@ -73,6 +75,7 @@ export default function Lab() {
       title="Model lab"
       intro="A small model trained on a public dataset of colonoscopy images, shown here so the process is visible: the data it learned from, the numbers it scored, and the samples it still gets wrong."
     >
+      <LabNav current="model" />
       <section>
         <h2 className={h2}>What this is</h2>
         <p className={prose}>

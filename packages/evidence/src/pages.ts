@@ -26,6 +26,7 @@ export const PAGES: ContentPage[] = [
   { path: "/treatments/other", slug: "other-approaches", title: "Supplements, microbes and diet", checkedOn: LAST_CHECKED, review: unreviewed() },
   { path: "/simulator", slug: "simulator", title: "Simulator", checkedOn: LAST_CHECKED, review: unreviewed() },
   { path: "/simulator/model", slug: "model-card", title: "Simulator model card", checkedOn: "2026-11-27", review: unreviewed() },
+  { path: "/lab/subspecies", slug: "subspecies-lab", title: "Strain-level lab", checkedOn: "2026-12-31", review: unreviewed() },
   { path: "/data", slug: "data", title: "Data library", checkedOn: "2026-11-25", review: unreviewed() },
   { path: "/eating", slug: "eating", title: "Eating with ulcerative colitis", checkedOn: LAST_CHECKED, review: unreviewed() },
 ];
